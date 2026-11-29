@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2026-11-28T19:57:59.969400+00:00",
+    "generated": "2026-11-29T07:16:31.454194+00:00",
     "mode": "live",
     "sources": [
       "OFAC Sanctions List Service",
@@ -12,7 +12,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-11-28T19:56:13.303071+00:00",
+    "issued_at": "2026-11-29T07:14:45.124420+00:00",
     "horizon": "0-30 days",
     "classification": "sanctions-expansion-pressure-not-designation-probability",
     "score": 21.9,
@@ -257,17 +257,6 @@
       }
     ],
     "history": [
-      {
-        "timestamp": "2026-09-27T11:58:00.409502+00:00",
-        "score": 5.0,
-        "level": "BASELINE",
-        "components": {
-          "ofac_action_velocity": 0.0,
-          "sdn_delta_breadth": 0.0,
-          "official_posture_shift": 0.0,
-          "energy_market_dislocation": 24.9
-        }
-      },
       {
         "timestamp": "2026-09-27T16:55:35.017068+00:00",
         "score": 5.0,
@@ -2228,6 +2217,17 @@
       },
       {
         "timestamp": "2026-11-28T19:56:13.303071+00:00",
+        "score": 21.9,
+        "level": "BASELINE",
+        "components": {
+          "ofac_action_velocity": 12.0,
+          "sdn_delta_breadth": 0.0,
+          "official_posture_shift": 51.0,
+          "energy_market_dislocation": 24.9
+        }
+      },
+      {
+        "timestamp": "2026-11-29T07:14:45.124420+00:00",
         "score": 21.9,
         "level": "BASELINE",
         "components": {
@@ -120912,15 +120912,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "UK sanctions Yemen’s Houthi group and four of its top officials",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdnlBcmtMUUUzZGFJenl5aEJRT2pueHpMbTBhY3VRaDIyeE9Jc0tSeF9JcnRlYkpXUUtodlpxdjg3MFBDdDd1c21wYVFwZFBzcFY3RTB2aDI0N2dtbDZNSXBrQjJ2anNiZ21YOWVlTlBFTTlwOTlUVU5zZzE4cWNzZ2tUd09adVdLUDJia0I2TjJueS1fV0V2ZUFKcmvSAaIBQVVfeXFMTkowNVB6ZDhHTEdRVE5QS1BsZ1BxZk5PNDBEMHdTeERIMEloaXFjU1piakRYQVhZUlJQLTVkMHpjY0t0RTg1ZXp2U3dpSG1WdzNZQ0hoUFZBeFlXcWRDb2NieGMyVFF4MF9STEI1Qjd0SUF2cnlNUTJ3dE45MUYzdFd1UjZnQXcyQ0h4YUZxQVVFZEEwa3BpclFqd29Bemp3V1dn?oc=5",
-        "domain": "aljazeera",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261124T170320Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "OFAC sanctions Iran-linked money services businesses",
         "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZDNSejlibGVIeXhyMENOdDk0MjFnM05tVGh2OUtwS2JQNFBXalpZUURleWxIVFJJTl85dEY4YzR1SmxpbnhncVZGb1pMMVJkUUlTOGlNb0RXSXlSMndIUUg0LVRxbVFCSmhzQjdvVTR1ZV9qYUY0R1phSzZwazUyVg?oc=5",
         "domain": "jdsupra",
@@ -120930,12 +120921,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "New EU Sanctions Plan Targets Umar Kremlev, Who Paid For Trump Jr.'s Post-Wedding Party",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZ3Y2UC1xOF9NSk5qbmxHbldRa256VXUtZ1pUb2dabHhnWHg2OXRKczZEX1hsT25vaEl3WUNiWFpOeW9Kc3locmlHNGstWHowTmZGblJna1NuNTZxQ25ocjRDZnRMX3YtbXZfeFB2YTVwMkVCdmNTVVhhQ0RFbXVqSjhlMGxXWGJNR0HSAYoBQVVfeXFMT2d2NlAtcThfTUpOam5sR25XUWtuelV1LWdaVG9nWmx4Z1h4Njl0SnM2RF9YbE9ub2hJd1lDYlhaTnlvSnN5aHJpRzRrLVh6ME5mRm5SZ2tTbjU2cUNuaHI0Q2Z0TF92LW12X3hQdmE1cDJFQnZjU1VYYUNERW11ako4ZTBsV1hiTUdB?oc=5",
-        "domain": "radiofreeeuroperadioliberty",
+        "title": "UK sanctions Yemen’s Houthi group and four of its top officials",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdnlBcmtMUUUzZGFJenl5aEJRT2pueHpMbTBhY3VRaDIyeE9Jc0tSeF9JcnRlYkpXUUtodlpxdjg3MFBDdDd1c21wYVFwZFBzcFY3RTB2aDI0N2dtbDZNSXBrQjJ2anNiZ21YOWVlTlBFTTlwOTlUVU5zZzE4cWNzZ2tUd09adVdLUDJia0I2TjJueS1fV0V2ZUFKcmvSAaIBQVVfeXFMTkowNVB6ZDhHTEdRVE5QS1BsZ1BxZk5PNDBEMHdTeERIMEloaXFjU1piakRYQVhZUlJQLTVkMHpjY0t0RTg1ZXp2U3dpSG1WdzNZQ0hoUFZBeFlXcWRDb2NieGMyVFF4MF9STEI1Qjd0SUF2cnlNUTJ3dE45MUYzdFd1UjZnQXcyQ0h4YUZxQVVFZEEwa3BpclFqd29Bemp3V1dn?oc=5",
+        "domain": "aljazeera",
         "language": "",
         "tone": 0,
-        "seendate": "20261125T174425Z",
+        "seendate": "20261124T170320Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "UK Foreign Office Updates Consolidated Sanctions List and Libya Export Compliance Guidance",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdmlRczM1STUwUWgyRlNRNmJiWmZMVDZTWTc2R2o0R2VoamFQcFJKTjg2VW56TVE5dTlBQ0ZoR3IyNGlzcUJWd0JvVkpSNVRTMWJydmQ3S0RhaDB5SUpLNDNBV0hYZk5mN0FITkI2cEhURnpVYXVQTjMwQkNlcVRtN1NuS01ENWctU3BFSEdWVkdnQVdQRjBrTWNua1ZIMjhjaTN5dw?oc=5",
+        "domain": "casrai",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261128T220311Z",
         "source": "GoogleNews"
       },
       {
@@ -120945,15 +120945,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20261126T105608Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "UK FCDO Chemical Weapons Sanctions Rules 2026",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdmFSSUEwZmxOcmJTdGhLdk5NdUVWeGd3RURuX2ptY1BHRF9aY1RXMkU4Y2RiYjVUUmtlWV9uVDZETEozTlJMZWg2WjdNeGpzazlnQ1ZQZzJ1VTRQSS1DaUxRaklYbGxpSDN5TmVZcFpnY3lIQ0NjUGlpQnJ3Zi10REFpMnMzbDBnMFJ4YUZfdHdsQ1V6ZWZHWXRJOFEtQTdyTHJmckNzT3M?oc=5",
-        "domain": "casrai",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261126T182733Z",
         "source": "GoogleNews"
       },
       {
@@ -120984,57 +120975,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "US chip curbs stall $6.6B Bridge loan, freeze Asia AI lending",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUWJ0cnJhSDF6U2tVcnl1S1ZhaWY4NGRZQmE0c3YyYUdEN2h1SDM2Sm1CVWtQWjd0WUxKUERUNjc0VTNqVkwtVUlQX3BWcDBsemVkSDBGRVFiM2VXUEc1MTJpaVAwbFJ1V1diRmQyd3R6amRnQnB1OWctZUFtR19nTGVWZmRZZktQYzMtQTJMOXNiTzNPU0doWg?oc=5",
-        "domain": "dealroom",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261126T053248Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "U.K. Sanctions Yemen’s Houthis Over Attacks on Saudi Arabia and Shipping",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ3A0LXhOVDZKQjZyZGIxUlpHN2ZKOVF2S2tmcmpsdkpQQ0VKcVhveHRQRFpIblg5Q3JlN3ptcV9hN3ljWjduTHZ4b05GUHMwVjRZczJuajVfNnVIZl9rMWhPcVVSYlZPLU1lOTVhRVc4V3VPZzZLMUh3YVE4Y3p5TUgyb0RtSTZiU3VGa0E2TVZYOXdlNVQ5QXZFdmF6Qkg0T3pVTkhEaHZ2SXM?oc=5",
-        "domain": "wsj",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261125T124600Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "As US Tightens Chip Export Controls, Lenders Reportedly Freeze Multi-Billion USD AI Financing Involving ByteDance, BABA, TENCENT",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd2dLT3Q0RHp1OHQ0ZmswNzZIdGt4enlBbFRETkQ5T01vT3ByQUhOOUNRakpNdkhwVE5RQXNwXzJ6cF9tVlNyTlM2VUNGSExYTlp1dlNRczYwU1FRYVhpYVNHd0lBdUoyY0lJaUh4eGs0elEzdzZnc1dTRWRtRE5TVDNGLXl3cVE?oc=5",
         "domain": "aastocks",
         "language": "",
         "tone": 0,
         "seendate": "20261126T033500Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Enforcing Foreign Judgments Switzerland: 2026 Guide",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaWNCV2VkclJoZjR3d3NvSzRrY2ZTYzVxbnRJeVdPMW1lX0RSR09WSHVka1hJM2tHanY2NVZnd1hHZWZVSlI0WlAwak5sSnphQkdnaEY4ZHZ1UndvcTZaamJtc21PUTgtZXRVMGJEdFdIRUQ5aXFIQTctQWtnb0kwLXdXeFlMOGsxVENveDFLa3g4VGVKRGNJSUFnYjQ?oc=5",
-        "domain": "globaladvisoryexperts",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261125T074441Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Nvidia halts AI server shipments to Southeast Asia amid US export controls",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeUl2ZVYxbEVRay0tbDc5anFxUi1ZMVNrYlJRdFBsM1oxNm1EMVU0WUlESGFfMzBRMHRWOWNiUUdaOXhSd1dwYW81MEh0X0hPbGZ5RkZwbnB6QnBRRmtxcm55TU9EN1FQSUtfT1N4R2o2R19lT0I5SlpwU0pweXdFWDlkQUFlZkR1eHpCVnc3SFN6MDVnQy1UUG9TYmVRdUN2SG42Qg?oc=5",
-        "domain": "cryptobriefing",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261128T080757Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "EU adds Rinaldo Nazzaro founder of “The Base” to its terrorist sanctions list",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMGNkNjZlMWxFY0F3Zm1SQWYzUUQ0eTNwVGFzc1RkZWxXTDc2aGE4Y2FyZE1RUHpNY2NOOElCajdRWUs5X2pIQWcybExPTlpPUW9KRlNnNHJQMnFGUkx4VE9FZHQ4WnhCYXAzcFNTbXh4SS1kRjI0N0xqbVJRYXE1NzN6UDFEQ2prMFFrYWVjSnRXMmpPWmozNnJZUEpyejBOWWtyZENVdw?oc=5",
-        "domain": "wtaq",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261123T144350Z",
         "source": "GoogleNews"
       },
       {
@@ -121056,57 +121002,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Britain imposes sanctions on Houthi leaders over renewed attacks and torture",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORzhfaUN2MzdsaE1RTHQ0MlowV0lqNkhqbG1PRkFOcElSVE1CQU12TXdaNjhTMEtNcHhEWWluVWxJUnN6OGUzaF9ZNDFLRXVyR3FQeTg3NlNNVUtXQzN3MHRycUR1QjlXUW12RHMzR1VUbjBtTlhQVDVVeXlsVGo4SVF3QjlqWkVmdXBUN2NZZGd1bHZ4X3FkYWdPbE4waHQ3VFVXSjBiU1NOSXhVSkFRajVyM1Y?oc=5",
-        "domain": "thenational",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261124T132146Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "UK sanctions Houthis, 4 officials over 'renewed aggression'",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOHU2VTNZS2N0RFBZNkYtcjlJMDBqYWcyRHQ4N3pVMnNvdkxqd3o0cWMxWWpaMGl2dlN2OTg4WjFPVi10RnFBMnZNZ3NlcVRvODZHb2VSOE5oWHVjM3BPNXQ1VmlxOVVTX3Rrb18yMjJmR1otcWo5bEVkdVdyT202VG9OTDN5ZWhjS3ZHaU9OdkFMVmdjc2JDVGw3bw?oc=5",
-        "domain": "anadoluajans",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261124T120247Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Nvidia Reportedly Freezes AI Chip Shipments to Southeast Asian Countries",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdUh3MXpvTENyanZLczZzd29RNVFPTDh4aHVvcVA5OHNOREd1WWQtdk85YU9jbElGRllubnN6c1poTWRtQ2JoMk83Q2xKWWg5YzIxQmY5LTVXVkZXRFFSWS1QUUVmQUxLTzhzU0hqeWFSY193akwtR0ZRVTFTUG9YNXdzQ0NmM3BGUjNoeHpLVlBfRnliSXpUM2hWaG1xajB2MGZjZklB?oc=5",
-        "domain": "gizmodo",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261126T152442Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "UK Imposes New Sanctions on Houthis for Human Rights Abuses",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45eTA1S1FMRnMzRldIRXFJSUVNZFVGVUlOYWstQjh6S3RmWDdkaVFYcnlaRzRDRXN3aG5yZmpEMFZUU1BZSEhuOEdDa2NBb0hOamVsaGFQRjIwRnlybXBLc3E5b0E0Sk1RRE5nbTBmTlRzUVVoTURfMmRmUkxVUQ?oc=5",
-        "domain": "globalbankingfinancereview",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261124T120710Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Doughty to Asharq Al-Awsat: Houthi Escalation Prompted Broad Punitive Measures",
         "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbTlGcVRmbGl6c3pVNHduam9YRk1zMlZNVTBydTl5bFJZZVFuUHJzWkI0eUJfUXR6RHl6S3c4SVlNbkFHWFpRVG04ZjFENFVJeXhacFVjZFZfU0RwUGxpNXNlOGVHSU54azE4Wll0cGFHVTRXTGNHVzV0V1c1dldUVGF6ZTkwQnZxdWhoZDBiS01UeDF3R0s5M3VDZkJxZ0dGZjAtTXE0dXo0QWlHRUpfS2tsaXVNRUZMN1E2Qg?oc=5",
         "domain": "asharqal-awsatenglish",
         "language": "",
         "tone": 0,
         "seendate": "20261125T055540Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "UK imposes sanctions on Houthis and four senior officials",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04OXFsLUQxSXBycmM3YXdxV2ttNExkZzRiYjVxQXZWNXdVV0M4RW1WSlB0S2NWejQ0UXBqbzRPSjRUNHpCOFdNa2h5WlFhNWJ1MlZzR3h3?oc=5",
-        "domain": "24",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261124T134658Z",
         "source": "GoogleNews"
       },
       {
@@ -121119,12 +121020,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "UK sanctions Houthi leaders over alleged torture and rape in Yemen",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU1lGak5RMTZrNW1IVWpiZ1FqM3ByUWZBWG0wQlZvei0yYmZ1UG5QT0ZNMFFoYk56NU5SYUVXRDdFNVVveVJyX3g3bnFibXRVVDgwc21zdVlkemlSZ3MxNi1qWHZYckpkZkVoM3dzU1lmQjZrVHJlWlZOSHVveElvNUxoQVlYTkJUQ1hsb1k3MmdsTWJWNExNRg?oc=5",
-        "domain": "theindependent",
+        "title": "UK FCDO Chemical Weapons Sanctions Rules 2026",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdmFSSUEwZmxOcmJTdGhLdk5NdUVWeGd3RURuX2ptY1BHRF9aY1RXMkU4Y2RiYjVUUmtlWV9uVDZETEozTlJMZWg2WjdNeGpzazlnQ1ZQZzJ1VTRQSS1DaUxRaklYbGxpSDN5TmVZcFpnY3lIQ0NjUGlpQnJ3Zi10REFpMnMzbDBnMFJ4YUZfdHdsQ1V6ZWZHWXRJOFEtQTdyTHJmckNzT3M?oc=5",
+        "domain": "casrai",
         "language": "",
         "tone": 0,
-        "seendate": "20261124T125000Z",
+        "seendate": "20261126T182733Z",
         "source": "GoogleNews"
       },
       {
@@ -121137,12 +121038,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Justin Sun accuses World Liberty Financial of investor fraud, calls for WLFI and USD1 delisting",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeEtUeDFBLVRSdDlQWXdZSWI1OXpTTXJlOXlibEhVbzZVZ09idjQ0RldmRjMwbXdQQzFVcjVsRktiSXYwcEtuOVlxRjJoNTRDMlI2bGRHSzRpTkNKU3AyV251QmM2UTVQRGNhcy10NTJCSUJWbHFjLWpWSUFuQVg5X1V3?oc=5",
-        "domain": "cryptobriefing",
+        "title": "UK steps up response to renewed Houthi aggression",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa3FJZXl3Sk44Qm4tVkNYbU04YTJVR0taeUt0M1NmY25GZlRRcmN4ZDJmNmxoMnBZZ1Y0djVGQi13ZHJOVFI2UjcyQVpxRWt0RmtBUzE2QWFRVGhLYmhjd1NaUURnX0x0emk2UWxyaXdzOUNkaWtFUlByTzVlX1NKYmZGNHJCZmpYQXpTUA?oc=5",
+        "domain": "gov.uk",
         "language": "",
         "tone": 0,
-        "seendate": "20261128T074848Z",
+        "seendate": "20261124T112921Z",
         "source": "GoogleNews"
       },
       {
@@ -121155,21 +121056,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "UK sanctions Houthis, four officials over Yemen conflict",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOX2RGdkVtSERkMlczWlhfQkVHV2RmUW02N2d6VE5adWJCcFBKZC04dElXQjRaQkRIXzRNa29zckU2TmpPSk5namhBbXRIamNEVWJQRl8xODVRU1pPdUwzLTZ1NnprMldHckNFLVRKb0NYOG54aHFkWEJjVWNLWG5zSk1zT0pWM0tvXzFtNk55N2k0dDg4d2c?oc=5",
-        "domain": "egyptiangazette",
+        "title": "Switzerland's frozen Russian assets rise 15% to $10.2 billion — Bloomberg",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSFhrTUNRWHZ3SXRFMmVrR0toLXlfNmpGc3cwLThlQU5kZnduSUg1TmZGT3lERVBVdEtGWllDT0otSDZWZWNVVkx5WG84NUM0UGJrLXlBSkxzRFVrc1ZFVTIxaXZnTk4wRzdZakE4LXZWZE14QWNUaEZFa181MkhSYjJERmFTUnh3TFFRQXFjVDdXdko4MWV2YlJnZ9IBlAFBVV95cUxOX3pwNUY4SmN5dmZiY180ck9nQTZNeDRGaDk4MHlldVl2bVY5YVl2eFlZWEdJZ0dvTm5GMEpJYloyZ3U1cmQzcGlGOUpzalV2UDA0bXRVZ0pTdzVzR0dxTVBmaXRBN3JfUVlVaTBjZXlaUUxQMDBpancySnZGWVdOX2YzdElJdFI2M2ZtRzd6eGVDclBw?oc=5",
+        "domain": "thenewvoiceofukraine",
         "language": "",
         "tone": 0,
-        "seendate": "20261124T112009Z",
+        "seendate": "20261125T121900Z",
         "source": "GoogleNews"
       },
       {
-        "title": "UK steps up response to renewed Houthi aggression",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa3FJZXl3Sk44Qm4tVkNYbU04YTJVR0taeUt0M1NmY25GZlRRcmN4ZDJmNmxoMnBZZ1Y0djVGQi13ZHJOVFI2UjcyQVpxRWt0RmtBUzE2QWFRVGhLYmhjd1NaUURnX0x0emk2UWxyaXdzOUNkaWtFUlByTzVlX1NKYmZGNHJCZmpYQXpTUA?oc=5",
-        "domain": "gov.uk",
+        "title": "UK sanctions Houthis, 4 officials over 'renewed aggression'",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOHU2VTNZS2N0RFBZNkYtcjlJMDBqYWcyRHQ4N3pVMnNvdkxqd3o0cWMxWWpaMGl2dlN2OTg4WjFPVi10RnFBMnZNZ3NlcVRvODZHb2VSOE5oWHVjM3BPNXQ1VmlxOVVTX3Rrb18yMjJmR1otcWo5bEVkdVdyT202VG9OTDN5ZWhjS3ZHaU9OdkFMVmdjc2JDVGw3bw?oc=5",
+        "domain": "anadoluajans",
         "language": "",
         "tone": 0,
-        "seendate": "20261124T112921Z",
+        "seendate": "20261124T120247Z",
         "source": "GoogleNews"
       },
       {
@@ -121191,102 +121092,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Switzerland's frozen Russian assets rise 15% to $10.2 billion — Bloomberg",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSFhrTUNRWHZ3SXRFMmVrR0toLXlfNmpGc3cwLThlQU5kZnduSUg1TmZGT3lERVBVdEtGWllDT0otSDZWZWNVVkx5WG84NUM0UGJrLXlBSkxzRFVrc1ZFVTIxaXZnTk4wRzdZakE4LXZWZE14QWNUaEZFa181MkhSYjJERmFTUnh3TFFRQXFjVDdXdko4MWV2YlJnZ9IBlAFBVV95cUxOX3pwNUY4SmN5dmZiY180ck9nQTZNeDRGaDk4MHlldVl2bVY5YVl2eFlZWEdJZ0dvTm5GMEpJYloyZ3U1cmQzcGlGOUpzalV2UDA0bXRVZ0pTdzVzR0dxTVBmaXRBN3JfUVlVaTBjZXlaUUxQMDBpancySnZGWVdOX2YzdElJdFI2M2ZtRzd6eGVDclBw?oc=5",
-        "domain": "thenewvoiceofukraine",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261125T121900Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "EU Council adds 15 Russian entities to export restriction list and removes one",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTm9TRjU0QmZVZGNMUGtCWDJ2ZXhfNVhnUXhnR2htaC1ZZ0pXcDRxZU9ldGZ5cVQxanhjdFJWOE5TcHE3R05mLXRPNjFsbXhtdDUtWWpvQkl0MVRTV0M3dnRJZGFxRXR5emlHa3J0WF9iT3dmTlVOZHI2LWRHWjZKR2d2aHN1X1dqbUkwWV9nelpKTGoyTjR0ZEY4eERUYU15cFduaUlMQ3AzellUZ2Q2aGZEcm8?oc=5",
         "domain": "cyprusinform",
         "language": "",
         "tone": 0,
         "seendate": "20261125T102034Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Wildberries CEO steps down days after EU sanctions",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zMk9hYjViRmNnNm45RXVsT3gwSG5MRkpfMmJqcVFDQUY2SFhxVTBCZC1jbnMteUVIRVpiYldyT2RUM0pUZEJDS0E1cXM1aVVib2tZbDhadl9ia1plOFppQlZWa0dmNnZv?oc=5",
-        "domain": "www.daily-sun.com",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261122T180000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "South Korea proposes stricter crypto security and trading rules",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTER2Tm9HMzJlMEdHTjhGRWJXblI4X2ZhT1dLSk05SS1Rc3g1S2lvQTNKdG0wU3JhRmNqQzhkdVdIdkRQcWxyTFpNRXljdlRXdE5tUWJZdmtZNDhPMU1BSkh3NUdlSmZPQ1NVd2gtbWFXSmVFTW9LdU0yVTVJZ0lwQdIBlAFBVV95cUxOcVFrWDh2R1VacWJCMnRIZ29LSWhiTFpYemdJUkYwUUFXRFhfUWxiYXlxT0ZwVHdXVXF0SE1iSlVTaHlQRnMzYWE3RVpoRnpnZkRINGNhVzdEQ3hFQ2NISTlWSVg3cm9DM05QZmo1VW1qaEdVZy1PUXJ6ZkJRSDRRMVItaWxkVEdyUnc1U1lJcHdhNmtZ?oc=5",
-        "domain": "chosunbiz",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261124T060000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "EU boosts terror sanctions as founder of extremist group faces travel ban",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaGhIaTk5MjFPejN4RFAwdmg2d3RsSWE2X0VUQVhQNGhfSmE2a1loWk02bWdtR0E3MER3Y0ZyblNPU0lGRmVvdzJ2bjhvcS1idFRfNVhWZHJTVjJILXRONTNDSlkydEtKTzNESUVQaUoyVkJvN0lHUjZmc240bTVNaTA2d0M1X2E2MTJFRlB5dG82UVlHLXBVNEprZWhNYkFySlRBaXJreWxNRkdPMVUxcC12dHlUQ1U1bVZFMWExcw?oc=5",
-        "domain": "thebrusselstimes",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261124T175105Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "UK Sanctions Houthis and Four Senior Officials Over Attacks, Prisoner Abuse",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaWlUQWNfMFFFQU1tMndhWU1aTkdhNGVOOVpGSk5ia3plenNOMmttVlNoaU1iMFFJZ1huMm9vUEpLaHR2cUNTa2VucTVFMm1iaE1vdlY4Z1FuNVkyMkdfLU9OdHhtOHZwUXh1cnVwMk5FNEhtem9CWE9PQ2VWcTdmdjc0NW9XS2QwSVhFNkp0Y2FJdzQ?oc=5",
-        "domain": "thediplomaticinsight",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261124T120121Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Korean crypto exchanges can freeze transfers for 12 hours over suspected hacks",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOTZFb0xlM0cxWjlrSG9QRVBJLU9qVTJJSC0wWVA3X25taWlMWTFhTWZhQVZjemxBelNWTTg3ZURHbG5zRi12NndpUGRzTmpLeDFvQ042VGd6OVVHNXNUWmdINjZrcGdKbkxqd2duX0ZnZ0VVd08zZXVEeHZRWmJrUNIBlAFBVV95cUxQcmdFazMtZEJWWHIxeUxveHVfWnlhclVEdXByUjE0YWtROFVDU3Q0SlZTTGR4Qjl4THRUcDdWVkxteU5JUEdhZ3Nta2xnX0NhWkpTUnB2b3NPRWFnMm0tNnUybWdxYUF5TEFudmttc2liT0VfazczZV9SSlpCajhhRWVRWHVXVjJzWWZXeng0Z2Z4eG5y?oc=5",
-        "domain": "chosunbiz",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261125T014900Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Is Nvidia The Next Enron?",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOFIzUkx4cWFnY0NsR05yTkFMdUNpSEszY21URkV0S3lVcERMY3J0SC0wOXJkcGNKS1c5OXg3VTlYc3dWNXBJcmc2R3VuRDhrcUUzV3BtYTFqTTRDbUVDQkZRSXB5dzRGWFpLQnhzRzY5aW9sbUwyblR0NmF2TVZSTENJXzZPR3lYSUdRbFh3Mjd6RzE5eW0ta1YzN2NoanhIclE1Mw?oc=5",
-        "domain": "thetechbuzz",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261127T090212Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Canada among 14 countries that ‘acknowledge’ ICJ ruling on Rohingya ‘genocide’",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeWQxR0dkMlRWRnY0WlZBdWlLUzBOWVRiTTRNY2hranlkbUFwM3hmWmRnYmZiZHh5Z3g4RzlNX3FkSFZSSW1lanhwTEVBejlaZWhpZVBkYlZtcnpyU18xYlFHVUZkV2F2MXlXYml4d2h5VDRWd3FQOTNvSjBvTFVwVDhtSVlYMExkb1B3Yk1mM2hsV3U5QV9wWW05SS0zNVFmSThVeHAydTlWUTlyQ05OVWZn?oc=5",
-        "domain": "ctvnews",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261123T220400Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "EU’s 22nd Sanctions Package Cuts 60 Russian Banks From SWIFT And Targets Crypto Platforms",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ3ZYR0JhUXM3X3VwMmc1bGF3U2pFQjBOTjBJWjg1T3VmTnNNc0NJb1FBX3RsZTNCZU9paW8tZ0hEQng3ZS1UQWUzMkFDNF8tMzBpM3JCZVp2RC15QzV3MndPcERsbFpkanpTWTBZVFRSenZKM1FkVk4zSGRxVHJRRDUxdWFRRUJET0gtOWJFY21RcS15RVEtSFpleHBrWHJjVG0wRGVVSGgzOEFlQXFrREFTeXpyU0NyZmViQjA3a3RFU2dqUlJIcw?oc=5",
-        "domain": "onebullex",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261127T091445Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Nurses’ union calls for resignation of HSE board over ‘extremely dangerous’ recruitment embargo",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcUxDT0hZQTRIaWRydkx3MVZ5RzZodjZvV1B6WndxMDJTT0g2ZHphNUV0UG90SWdaY1BCOVpZdWoyOVNSYkxwa3hzMGtOMW5UTGFydkYtTTBvc0RWNXhHVFVJZVYyOVF0WGRXWTdVTTFjNVJ5cHljT0FKU0hCUldLUG52UDNJT3ZPenBvRmFoZFNqSWFqb05RUHRLbFNOUFljNHZyaXRYaDFWT2RxYVRHUkRJYVAyRHVnM1hkaUlia1hHbXJaakRnbHg5TFRIWVVyc1FZOEJfbmtoNllBUEFQbk1NYTJBdjFQR0E?oc=5",
-        "domain": "irishindependent",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261122T053000Z",
         "source": "GoogleNews"
       },
       {
@@ -121305,6 +121116,15 @@
         "language": "",
         "tone": 0,
         "seendate": "20261126T075300Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "House Bill Seeks to Restore West Bank Sanctions",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdWNvdTdGUkV1cGVHSldIbG5yT3FubnNFTnc4SlNwT3hHTzhCSnBIVjBSay1QMEU1OTdFeWs5aDB1Z2VFdk93NzNKTC0tSVlOSkwyQk5KczZNZHVKbFdTVTY4WUJWWWFyNlJYQjl4RlhtS0VQbWlwb1pGSUN5QkI2VFFxYWVEeDZpWVFtc0ROQWJLZ2c?oc=5",
+        "domain": "wisevoter",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261129T021405Z",
         "source": "GoogleNews"
       },
       {
