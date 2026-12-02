@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2026-12-01T01:53:51.593301+00:00",
+    "generated": "2026-12-02T02:09:44.121269+00:00",
     "mode": "live",
     "sources": [
       "OFAC Sanctions List Service",
@@ -12,7 +12,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-01T01:52:05.092745+00:00",
+    "issued_at": "2026-12-02T02:07:57.925838+00:00",
     "horizon": "0-30 days",
     "classification": "sanctions-expansion-pressure-not-designation-probability",
     "score": 5.0,
@@ -28,10 +28,10 @@
         "releases_considered": 98,
         "current_7d_designation_releases": 0,
         "current_7d_all_releases": 0,
-        "prior_7d_designation_releases": 8,
+        "prior_7d_designation_releases": 6,
         "baseline_weeks": 12,
         "baseline_weekly_median": 4.0,
-        "anomaly_z": -1.8,
+        "anomaly_z": -2.7,
         "themes": [],
         "evidence": [],
         "retained": false
@@ -128,7 +128,7 @@
         "current_7d_releases": 0,
         "current_weighted_term_rate": 0.0,
         "baseline_weeks": 12,
-        "anomaly_z": -1.99,
+        "anomaly_z": -2.1,
         "matched_release_count": 0,
         "relief_release_count": 0,
         "evidence": [],
@@ -209,17 +209,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-09-28T13:46:19.716338+00:00",
-        "score": 5.0,
-        "level": "BASELINE",
-        "components": {
-          "ofac_action_velocity": 0.0,
-          "sdn_delta_breadth": 0.0,
-          "official_posture_shift": 0.0,
-          "energy_market_dislocation": 24.9
-        }
-      },
       {
         "timestamp": "2026-09-28T23:13:24.866346+00:00",
         "score": 5.0,
@@ -2180,6 +2169,17 @@
       },
       {
         "timestamp": "2026-12-01T01:52:05.092745+00:00",
+        "score": 5.0,
+        "level": "BASELINE",
+        "components": {
+          "ofac_action_velocity": 0.0,
+          "sdn_delta_breadth": 0.0,
+          "official_posture_shift": 0.0,
+          "energy_market_dislocation": 24.9
+        }
+      },
+      {
+        "timestamp": "2026-12-02T02:07:57.925838+00:00",
         "score": 5.0,
         "level": "BASELINE",
         "components": {
@@ -120855,12 +120855,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "UK sanctions Yemen’s Houthi group and four of its top officials",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdnlBcmtMUUUzZGFJenl5aEJRT2pueHpMbTBhY3VRaDIyeE9Jc0tSeF9JcnRlYkpXUUtodlpxdjg3MFBDdDd1c21wYVFwZFBzcFY3RTB2aDI0N2dtbDZNSXBrQjJ2anNiZ21YOWVlTlBFTTlwOTlUVU5zZzE4cWNzZ2tUd09adVdLUDJia0I2TjJueS1fV0V2ZUFKcmvSAaIBQVVfeXFMTkowNVB6ZDhHTEdRVE5QS1BsZ1BxZk5PNDBEMHdTeERIMEloaXFjU1piakRYQVhZUlJQLTVkMHpjY0t0RTg1ZXp2U3dpSG1WdzNZQ0hoUFZBeFlXcWRDb2NieGMyVFF4MF9STEI1Qjd0SUF2cnlNUTJ3dE45MUYzdFd1UjZnQXcyQ0h4YUZxQVVFZEEwa3BpclFqd29Bemp3V1dn?oc=5",
-        "domain": "aljazeera",
+        "title": "Human Rights: Council renews EU sanctions regime for five years",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYk5lODROTUNJYVNfT3BLd3pQMGZYN01ZTk5Fa1lFVlVlUGg2WEVNZXRlVUpjU1V2OTUwdzBKRHNrR1hjZjBIQVB4RWVJdlc4OUF4Y3dFLWdEclIyTDJkRzZXbUJnczdzMGtDR2pFQkNlNFY3Mm1LbUR4SzNjLUt3QlM2WU9mQ1RFR1VhemNMTjVVVzlrMHlaeHcybTZvMUV3em1naERIYUNMQzItRG9LRUNZZXM1THptRHE0d0x2dDBva3dRMnVxRmhR?oc=5",
+        "domain": "councileuropeanunion",
         "language": "",
         "tone": 0,
-        "seendate": "20261124T170320Z",
+        "seendate": "20261201T145815Z",
         "source": "GoogleNews"
       },
       {
@@ -120882,39 +120882,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Nvidia Halts Sales to Southeast Asia as U.S. Tightens China Restrictions",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSHM3RHJjQzd5X25CS3B2YkpjVm9fa092SkJjUmlWLS1xRi1EaFZNam9wTi1lbUpmTXdPeVRaYXdjM2hnT2dLenQyQXVtOHZzcDJ5SkZSeGdlS0ZCZHMtMUNfclhqT3VJVUNmNy1yUmtNMnlnRkhvd1ZWV2FKdVQ1QmtB?oc=5",
-        "domain": "thenewyorktimes",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261126T120402Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Life on the blacklist: 'When sanctions hit, I realized we must be doing something right'",
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQzVTdGZOTFVmcVlkYWR0VEFGdERfRXdtci0wRWNsU2N6MGpXTTh3YmVyY1puVDBxWUZpd1pDdUZxajE4ZWVWdXF0THJLb3k5SHlJNmx4X2l3VFBjUVRzakFfVE1GMFktcWJDdDBFdUVDN1FnbjlfTEJlTDd1T0duQ0FoVDRXcXB1MWVzUDl3bzczUS1jRUNNV1dWVFN4a3JrTEVLNHMtNmNSdGdMY0FURHBvdkYzaDZiZHN4bDZQdVdNQQ?oc=5",
         "domain": "israelhayom",
         "language": "",
         "tone": 0,
         "seendate": "20261127T211954Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "UK sanctions Houthis, 4 officials over 'renewed aggression'",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOHU2VTNZS2N0RFBZNkYtcjlJMDBqYWcyRHQ4N3pVMnNvdkxqd3o0cWMxWWpaMGl2dlN2OTg4WjFPVi10RnFBMnZNZ3NlcVRvODZHb2VSOE5oWHVjM3BPNXQ1VmlxOVVTX3Rrb18yMjJmR1otcWo5bEVkdVdyT202VG9OTDN5ZWhjS3ZHaU9OdkFMVmdjc2JDVGw3bw?oc=5",
-        "domain": "anadoluajans",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261124T120247Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Japan sanctions 35 Russia-linked vessels in new crackdown on Moscow",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPajZzTGU1bjJ0V09zZENELWVzaUQyMHZQN2tRNGtTZGtxRC1xX0w5eHNqZ1pLRGxNRDZtLXhFUGhHUTNSbjV5Tk1DNkl0OGthOEJSLXVvVEx2TWEzSnFTcU0xX3d2TS0zSFRLcWpuWFZxOFROYmRxVFd0SVRrR1hsMi1kSmRuejgxYlk2aEw5UXNrQ1BCaTlCeWc5ejlhZk9qcEd1a2IwWHF3V002cFhkRGstbjIwRDB0NG5GM3o2UQ?oc=5",
-        "domain": "shippingtelegraph",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261126T080000Z",
         "source": "GoogleNews"
       },
       {
@@ -120945,21 +120918,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Enforcing Foreign Judgments Switzerland: 2026 Guide",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaWNCV2VkclJoZjR3d3NvSzRrY2ZTYzVxbnRJeVdPMW1lX0RSR09WSHVka1hJM2tHanY2NVZnd1hHZWZVSlI0WlAwak5sSnphQkdnaEY4ZHZ1UndvcTZaamJtc21PUTgtZXRVMGJEdFdIRUQ5aXFIQTctQWtnb0kwLXdXeFlMOGsxVENveDFLa3g4VGVKRGNJSUFnYjQ?oc=5",
-        "domain": "globaladvisoryexperts",
+        "title": "Bank Sepah International PLC: How UN Sanctions Threaten Its Survival",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56VnVtWUVfN25HalNVSlQ3YmljSVFkS1BJYi10N3N3bzR2VjVodEgxNTdFQjdzdXBqTTNKU0paMW5VOExJUUVrVWZMSzV0SUY4TUxDX2dzS0F2anFyUDRBZXdFR2xYT2JNQzZvV3ItOUR5czg?oc=5",
+        "domain": "diplomacyandlaw",
         "language": "",
         "tone": 0,
-        "seendate": "20261125T074441Z",
+        "seendate": "20261130T211744Z",
         "source": "GoogleNews"
       },
       {
-        "title": "UK sanctions Houthis and 4 top officials over attacks, prisoner abuse",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQanltOVpOX0x1NTdtMXFTY0tDN1h3WHprZ3Z4V2wxaG5Od3lPd2RjOHNxSE9TQ00tT2tVNVBZaXA1VGluZVVMNUtfeldfUTc2S2RCMTEtQ2pEaXc1SU01Q3ZKV3BqemlBQTIxQ2d1QWNUSWdoa291dnd0TnpTenVWVm1IOEJPcjIybnh3bWZFQXBCbFlic1pmWUdLZ2VkVjI0TVJaMVlPTVNWLVpLUU1YR1ZYZw?oc=5",
-        "domain": "arabnews",
+        "title": "Nvidia halts AI server shipments to Southeast Asia amid US export controls",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeUl2ZVYxbEVRay0tbDc5anFxUi1ZMVNrYlJRdFBsM1oxNm1EMVU0WUlESGFfMzBRMHRWOWNiUUdaOXhSd1dwYW81MEh0X0hPbGZ5RkZwbnB6QnBRRmtxcm55TU9EN1FQSUtfT1N4R2o2R19lT0I5SlpwU0pweXdFWDlkQUFlZkR1eHpCVnc3SFN6MDVnQy1UUG9TYmVRdUN2SG42Qg?oc=5",
+        "domain": "cryptobriefing",
         "language": "",
         "tone": 0,
-        "seendate": "20261124T113031Z",
+        "seendate": "20261128T080757Z",
         "source": "GoogleNews"
       },
       {
@@ -120972,57 +120945,30 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Doughty to Asharq Al-Awsat: Houthi Escalation Prompted Broad Punitive Measures",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbTlGcVRmbGl6c3pVNHduam9YRk1zMlZNVTBydTl5bFJZZVFuUHJzWkI0eUJfUXR6RHl6S3c4SVlNbkFHWFpRVG04ZjFENFVJeXhacFVjZFZfU0RwUGxpNXNlOGVHSU54azE4Wll0cGFHVTRXTGNHVzV0V1c1dldUVGF6ZTkwQnZxdWhoZDBiS01UeDF3R0s5M3VDZkJxZ0dGZjAtTXE0dXo0QWlHRUpfS2tsaXVNRUZMN1E2Qg?oc=5",
-        "domain": "asharqal-awsatenglish",
+        "title": "Sanctioned at Home: New Docuseries Puts Britain’s Sanctions Machine on Trial",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVGx6MG93UFI0VVZkNWs1RTJWMkNXa2x2ckV2akExVWh3aXBGT3RZeU9CRG53MmRjLTd4TWsxaVJtMVl4cC1BazRNczNfUWQ3cmpCU1h5UGZ5Vlpnb01Ebmladi0yTUlvWHByNXlDakVhMWVybVRJNkU5WXd3MTloaUpGODdmak1LRnFuSDhhdU02LXFtOWo2QVg5Mm5pdHJsWUoydjh1M2V1UzIweWxFZDUwYjlTYmNSZ0FiU0p0UW0?oc=5",
+        "domain": "foreignpolicyjournal",
         "language": "",
         "tone": 0,
-        "seendate": "20261124T180707Z",
+        "seendate": "20261130T202254Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Nvidia reportedly freezes AI-server shipments to four Southeast Asian countries",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORFdwVWxIWmoxUUNSYm0yT3BUQnhiSGNXbFAtbVF1R1lTODNoaFhBaWI4TnZyajRpTHZ2SVBISFdKUV9Cclo1a3ZRdU5IRS1BS19JeTlqYldoNldVekhoeVlZaWt0OUJVWDFZMm9KcFFOdmQtQVdheFI5XzdZLWoyeXlrWTJSUFBMQTB2eFNkNWl5OGRKdHZTVThDTkVxTHpiZFBCXzZmb2VEa2NGLVd5dmh0dw?oc=5",
-        "domain": "superpowerdaily",
+        "title": "An Alert Is Not A Freeze: What The SMB’s New Guidance Means For CASPs",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNXFJTmQwR1IwU1lwZ2pzN01SSnNLeElYREhPRnp4QkxtUFVuT28wbnQxMDNtMFZrZWN5VURBTmJpTjAxSXNEOE5XYmdfREhrWlVkWW8zNTUtaHY3SVRBaDNyeTgwbjNEYkI4Rmx6ZEdyN2d6Q1VOWHp6bGlhTHoyMWZoczZNZlpQYVdIYWU4WEVwT2VCRXIzSkJ6cW51eEVDRk5sSTIzQXBCSE93d2duU190R01FN1FDVnB5NHQwbkpEbmw1cFg3MFQ3Z2lPbVo0RDZZ?oc=5",
+        "domain": "legal500",
         "language": "",
         "tone": 0,
-        "seendate": "20261126T080547Z",
+        "seendate": "20261130T183546Z",
         "source": "GoogleNews"
       },
       {
-        "title": "UK Imposes New Sanctions on Houthis Over Renewed Attacks and Human Rights Abuses",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9vSS1UQ2J2SVAtcmZHT01kNHBOTDFNNHYwVldyM0pNWUJBdDkyd2xTdDI0WWdDNGV4ZVNjMVJxcUU3RUdlakw0SmVJTjQ2bm0x?oc=5",
-        "domain": "www.sabanew.net",
+        "title": "UK FCDO Chemical Weapons Sanctions Rules 2026",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdmFSSUEwZmxOcmJTdGhLdk5NdUVWeGd3RURuX2ptY1BHRF9aY1RXMkU4Y2RiYjVUUmtlWV9uVDZETEozTlJMZWg2WjdNeGpzazlnQ1ZQZzJ1VTRQSS1DaUxRaklYbGxpSDN5TmVZcFpnY3lIQ0NjUGlpQnJ3Zi10REFpMnMzbDBnMFJ4YUZfdHdsQ1V6ZWZHWXRJOFEtQTdyTHJmckNzT3M?oc=5",
+        "domain": "casrai",
         "language": "",
         "tone": 0,
-        "seendate": "20261124T135210Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "UK slaps sanctions on Yemeni Houthi group, four top officials",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE92ODJWZ2RaZnhnd0o5UmZxSUVUSjZCRVk5djR4RkhFb3JJcHI2aEdwaHhCOGlsQmVUWHFlUkZBc096cVJYMTUtRHpwV1VnMUpmR3J1c0Z3WQ?oc=5",
-        "domain": "bangladeshsangbadsangsthabss",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261124T125901Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "UK steps up response to renewed Houthi aggression",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa3FJZXl3Sk44Qm4tVkNYbU04YTJVR0taeUt0M1NmY25GZlRRcmN4ZDJmNmxoMnBZZ1Y0djVGQi13ZHJOVFI2UjcyQVpxRWt0RmtBUzE2QWFRVGhLYmhjd1NaUURnX0x0emk2UWxyaXdzOUNkaWtFUlByTzVlX1NKYmZGNHJCZmpYQXpTUA?oc=5",
-        "domain": "gov.uk",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261124T112921Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "UK Sanctions Houthis and Four Senior Officials Over Attacks, Prisoner Abuse",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaWlUQWNfMFFFQU1tMndhWU1aTkdhNGVOOVpGSk5ia3plenNOMmttVlNoaU1iMFFJZ1huMm9vUEpLaHR2cUNTa2VucTVFMm1iaE1vdlY4Z1FuNVkyMkdfLU9OdHhtOHZwUXh1cnVwMk5FNEhtem9CWE9PQ2VWcTdmdjc0NW9XS2QwSVhFNkp0Y2FJdzQ?oc=5",
-        "domain": "thediplomaticinsight",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261124T120121Z",
+        "seendate": "20261126T182733Z",
         "source": "GoogleNews"
       },
       {
@@ -121035,33 +120981,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Ed Miliband sanctions the Houthis and senior officials after renewed attacks",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWGJCb0R3THMzSEdRcF9nV0JzVnZRX3hLQUZac191RVlUZkoxRE1INnpqRXdZLUM3eTY4Vkl6cFZ2SDlqU3NkVi1VMnFqQWxvdGZ2WTB4dHFfRFhHd3JzMmsycVlvSEt5VE5PSnY2X1VsTWlOd2hhMU4zVXFzZ0FGRjhxVjdfR3ZHek5KdHdRVFVjdFVGTHo0ZFY2bU9HeFFoRjF2ek5FLVo?oc=5",
-        "domain": "www.labourhome.co.uk",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261125T091735Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "EU Council adds 15 Russian entities to export restriction list and removes one",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTm9TRjU0QmZVZGNMUGtCWDJ2ZXhfNVhnUXhnR2htaC1ZZ0pXcDRxZU9ldGZ5cVQxanhjdFJWOE5TcHE3R05mLXRPNjFsbXhtdDUtWWpvQkl0MVRTV0M3dnRJZGFxRXR5emlHa3J0WF9iT3dmTlVOZHI2LWRHWjZKR2d2aHN1X1dqbUkwWV9nelpKTGoyTjR0ZEY4eERUYU15cFduaUlMQ3AzellUZ2Q2aGZEcm8?oc=5",
-        "domain": "cyprusinform",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261125T102034Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Korean crypto exchanges can freeze transfers for 12 hours over suspected hacks",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOTZFb0xlM0cxWjlrSG9QRVBJLU9qVTJJSC0wWVA3X25taWlMWTFhTWZhQVZjemxBelNWTTg3ZURHbG5zRi12NndpUGRzTmpLeDFvQ042VGd6OVVHNXNUWmdINjZrcGdKbkxqd2duX0ZnZ0VVd08zZXVEeHZRWmJrUNIBlAFBVV95cUxQcmdFazMtZEJWWHIxeUxveHVfWnlhclVEdXByUjE0YWtROFVDU3Q0SlZTTGR4Qjl4THRUcDdWVkxteU5JUEdhZ3Nta2xnX0NhWkpTUnB2b3NPRWFnMm0tNnUybWdxYUF5TEFudmttc2liT0VfazczZV9SSlpCajhhRWVRWHVXVjJzWWZXeng0Z2Z4eG5y?oc=5",
-        "domain": "chosunbiz",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261125T014900Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Journalist Kriukova files lawsuit against Ukraine with ECHR over sanctions",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT2pGWHM1U1lSMl8yd3RoN1YzTThiU09XQ29LTXJRYkZMdXhPQnNKWUpVVkdVb25TbnFGNGFaaUFNNHI4TmZWNU1zZ2VaNmdDbkFoSEVvTTRnMlBpRjR2b3NGS1FpNjZoeFhLSEJVRU9iWmtybjRjTG1kdEJ1U1NpZlYyVGlCMzBiMUs4WTJoWXhyeVFvZGZTS21Ja2R2NmFSZWRlRHVVVGpFczYyNWVLMml6ZTV2WVFuS2luUlBR0gHDAUFVX3lxTE1hOXRRYWc0LVZ6elRiSi1JUDEwZW5qOWpjME9CbThMSVl4MmFXQlM1b0FnaDdkNXVpVFNpZlp1aG5fVHdFdk0xVEphalJ4S1RkOFdZSTJneTZYNm95X29YNURrcFNyemNQMHBBQlR1MnJ3aTFhcUhHRFppOWU2M1JJdnhRV3dwQUpMX2lfSVdqbllJa0JzRUYwQTVycUM0Y214dFJkODFTVDRoenozaXAySkhpc0hvNWpmOThjSFcyWUN5NA?oc=5",
         "domain": "ukranews",
@@ -121071,30 +120990,30 @@
         "source": "GoogleNews"
       },
       {
-        "title": "EU’s 22nd Sanctions Package Cuts 60 Russian Banks From SWIFT And Targets Crypto Platforms",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ3ZYR0JhUXM3X3VwMmc1bGF3U2pFQjBOTjBJWjg1T3VmTnNNc0NJb1FBX3RsZTNCZU9paW8tZ0hEQng3ZS1UQWUzMkFDNF8tMzBpM3JCZVp2RC15QzV3MndPcERsbFpkanpTWTBZVFRSenZKM1FkVk4zSGRxVHJRRDUxdWFRRUJET0gtOWJFY21RcS15RVEtSFpleHBrWHJjVG0wRGVVSGgzOEFlQXFrREFTeXpyU0NyZmViQjA3a3RFU2dqUlJIcw?oc=5",
-        "domain": "onebullex",
+        "title": "Justin Sun accuses World Liberty Financial of investor fraud, calls for WLFI and USD1 delisting",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeEtUeDFBLVRSdDlQWXdZSWI1OXpTTXJlOXlibEhVbzZVZ09idjQ0RldmRjMwbXdQQzFVcjVsRktiSXYwcEtuOVlxRjJoNTRDMlI2bGRHSzRpTkNKU3AyV251QmM2UTVQRGNhcy10NTJCSUJWbHFjLWpWSUFuQVg5X1V3?oc=5",
+        "domain": "cryptobriefing",
         "language": "",
         "tone": 0,
-        "seendate": "20261127T091445Z",
+        "seendate": "20261128T074848Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Nvidia Blackwell chips found in China as Trump floats US stake",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcWRQT2FDQlRCdHFCa0s2Um9EakcyVzI0RWZPVVUyUFp3bWozd0sxeTAyOUNyVDI4cVYzMUFVeVZjSElzc2hFM0o3WVY2UHJoTnVuWkQ4b1BlcXFEeHBBY2ZFeS1pSV9STHR4VHNHWnlaZXBqckM1RGx4UWpaWjNmSmtocDZEeXh0V24wbEMteDZZZWZQSzlvMQ?oc=5",
-        "domain": "cryptopolitan",
+        "title": "Q11: Will Freeports Simply Cause Businesses To Relocate From Other Areas, Rather Than Generate New Activity? (Video)",
+        "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQYV9lM2tBX1ZCbUlHbzRFaW9pZjZMT28xVVFMQkNFUk9PSzl0bXNLR003ZWNlYTR1Y0hCMmNqRF9MNFJndnpJdkVtODVrbHc3bWkyeWhBTWpIMlNtOUpHbFNwSHRPMDhkaHlVbVQ0cFBHd2t1WXhGTkxIVUstNE5sS2FPQW13U1pRdkMwWmQzUTdqZ3BZb0s1QW4zRHlFUFRPN01lNVp6dDc5bm5SQXpVbHk3OUp0Q3BTVlF2d1hISDlSVzRIWHFoeUJ0QWdoU0NORnpqa01wdUxTcnBwZ0Z0ajltMEs0N0EzQ3VReGR5U3k4ajRLcWZXV0psdnhtYXRqUWEzcV8zTVA3TzFVcUw0?oc=5",
+        "domain": "legal500",
         "language": "",
         "tone": 0,
-        "seendate": "20261127T212517Z",
+        "seendate": "20261201T082224Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Nvidia halts server shipments to Malaysia, Singapore, Thailand and Indonesia amid US export curbs",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNnRBS3pYVjQ3S1VjczB2anY2aDlPQlp0VUJPdFB5elFWQXdxYWFrLV9mYnZuRzJHSF83NXY3TnhFamQ0dWR1RFFwWGZlbWJUUzJCRFpINVR1NWJoTGlYV3F2aXpDd3hUdllOTVFVeUZNWlpWaEc4NVAwbnFxQTRHdGVzSkdVZVhTWHc4YzlmVGdSZVNqbVlFNHZSY21Yei1hTTE1cl9Zd3lqQWZmNE5rOE9RUmVVNXJsa2F6Mjc2Um9NQ1R2R1ByZnZsaUNza0NLekJ30gHPAUFVX3lxTFA4cmZtNGN3V0k0alNBVTJfaFM0TW9HcWczYldFTWo1anYwZUZ4NUhuN3Uya20ya2s5cGlQQWs3LUdyYjlBZVFwNDRKZF9Ham1fLXRXMVQxd3Voa1oyY2tjcm01QV94TUp2b2xpWTNCVFQ2RG5OdTlkZ2RycXNMQjJhWmh3ZlMyY3cyMGdGMUJZOWNENVl2amRVbmZ5OHRkUGpSSFQxaWQtMkEwa25YaGpXSDhJZ2NRQ1Q0b1RhWGdtUEgxZkwwRVM0aDdwTkNrcw?oc=5",
-        "domain": "thenewsinternational",
+        "title": "Treasury OFAC Issues Blocking Sanctions Designation Under Executive Order 14059 Authority",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVGpHUUNLZzJxVUJTV1hha1A2Sk4yZnEtZVdWREZpcFhMVnVGOTFTTmJRNlphdHhfcUxjY25hOGl1NkdLOGNsXzQ1bzIwSHRtcXp3SjdFWVZTTHJGTWZlbkFjSkI2dWxjVDhCOVVTZ3FGTmxlQU5iY280dkd5THM2WS00UWhPRHZnR0o3cnJjS0M3eFZReDFnM05aU1ZWc1NUbmk2cHQ5X2luTU9GZS1GYWlnZU8?oc=5",
+        "domain": "casrai",
         "language": "",
         "tone": 0,
-        "seendate": "20261126T075300Z",
+        "seendate": "20261130T133845Z",
         "source": "GoogleNews"
       },
       {
@@ -121107,21 +121026,21 @@
         "source": "GoogleNews"
       },
       {
+        "title": "EU adds 218 listings under its 21st Russia sanctions package: Compliance requirements explained",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHYUIzalZ3WDhCMThHSF9LY2w2cWNYaktBSnZRZ1c4eXgzYVJxVWI2dEJJOUxsMTI5c2xCRVhvMlBESC12V3JiMzBxbk5LbTlHc20wakdsMm5WMVFScTFNbFZYZ250VU0wX0dNUk5KNS1wYmt6QUdv?oc=5",
+        "domain": "regtechtimes",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261201T071123Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Nvidia freezes pending AI server orders to 4 Southeast Asian nations: Report",
         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNN2c1aTBoYktna1pzUmk5VVYtTnFXeURqdTZpYjMxOHJxVXNxekNlcTFuR1gxdHdxLWFtSmliUmlPRXgwelNtcDAxcEVzR0MwZ2RmM0x3eDZkdVUxUlZ1aUdlcktkM3BveFZPb19BSGFyaVFOanE0WHVKZ3dMU1NFSFJWbktfYWY4bHVIbk5PRUJrMG5ycHRDWnFzRXh4eTlQMlNXSm9jaUZzWlNDRTNRSHRTN0FuWUhSMkEtVEZPOXZoYWo0WFpR0gHOAUFVX3lxTE13VGFBa3hWMml1V09BVTBRSkF5b3NRY25BTTNZNlFaRVNQM3MxbEgwYWVoenBCOFpDejdNV29fdFVSQmdSSUR1VG5RQTI3cjNmUGF5MFhzeERlVEN1MlJKR1ZYbENKSjk3ZGJSbHpoWExDVGwxR2lQZW1mdUJFTWZYTWFZRkswRFRpdnZoajN5MXo2cG8yV3RlelVxTENhQWJ1bnU0bmhoQ1dhZERTU2Z0QTVYTDRkTVYtZk5OOTFsSVE1NlZTUi1OenhlOC1n?oc=5",
         "domain": "thefinancialexpress",
         "language": "",
         "tone": 0,
         "seendate": "20261126T163459Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Nvidia freezes AI server shipments to Southeast Asia amid new US chip crackdown",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVlZISUNnaWV0STRKd2NrV1FjRnpELV9rV216eFhSYllwUnR2cm9kZ1o0YlF1SFMwM2pVeVdZUWtEMU1ZWnhNaEVpWnJ3Z0dxbVBhQ0szS0Q3UXg2cTZ0SlE1ekZZdEJXQzIxY1BERzljdjRYaVJCa0ZGUXlXTTVEbTMxR0RBWVJMclktX19SZzBsNjVKUnNiMDN2bjhuTmJKS3dmZHdvT2JMZWlWNThpaWtnQQ?oc=5",
-        "domain": "jang",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261126T185033Z",
         "source": "GoogleNews"
       },
       {
