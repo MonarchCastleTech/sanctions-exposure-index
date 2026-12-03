@@ -1,21 +1,23 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2026-12-02T02:09:44.121269+00:00",
+    "generated": "2026-12-03T07:03:09.741485+00:00",
     "mode": "live",
     "sources": [
       "OFAC Sanctions List Service",
       "OFAC press releases",
       "FRED Brent/WTI"
     ],
-    "source_notes": [],
+    "source_notes": [
+      "Context news unavailable; retained last accepted snapshot."
+    ],
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-02T02:07:57.925838+00:00",
+    "issued_at": "2026-12-03T07:01:23.093047+00:00",
     "horizon": "0-30 days",
     "classification": "sanctions-expansion-pressure-not-designation-probability",
-    "score": 5.0,
+    "score": 21.2,
     "level": "BASELINE",
     "confidence": "HIGH",
     "confidence_score": 96.2,
@@ -24,30 +26,50 @@
         "id": "ofac_action_velocity",
         "label": "OFAC action velocity",
         "available": true,
-        "score": 0.0,
-        "releases_considered": 98,
-        "current_7d_designation_releases": 0,
-        "current_7d_all_releases": 0,
-        "prior_7d_designation_releases": 6,
+        "score": 12.0,
+        "releases_considered": 100,
+        "current_7d_designation_releases": 1,
+        "current_7d_all_releases": 1,
+        "prior_7d_designation_releases": 2,
         "baseline_weeks": 12,
-        "baseline_weekly_median": 4.0,
-        "anomaly_z": -2.7,
-        "themes": [],
-        "evidence": [],
+        "baseline_weekly_median": 3.5,
+        "anomaly_z": -1.12,
+        "themes": [
+          "iran"
+        ],
+        "evidence": [
+          {
+            "title": "Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank",
+            "url": "https://home.treasury.gov/news/press-releases/sb0702/",
+            "action_title": "Iran-related Designation",
+            "action_url": "https://ofac.treasury.gov/recent-actions/20261202",
+            "date": "2026-12-02",
+            "source": "OFAC/Treasury",
+            "posture_terms": [
+              "economic outcast",
+              "targets"
+            ],
+            "relief_terms": [],
+            "themes": [
+              "iran"
+            ],
+            "designation_signal": true
+          }
+        ],
         "retained": false
       },
       {
         "id": "sdn_delta_breadth",
         "label": "Exact SDN list delta",
         "available": true,
-        "score": 0.0,
-        "current_count": 19629,
+        "score": 2.5,
+        "current_count": 19630,
         "previous_count": 19629,
-        "added_count": 0,
+        "added_count": 1,
         "removed_count": 0,
-        "changed": false,
-        "publish_date": "2026-11-20",
-        "sha256": "89b2a6d6d825d3a0a5033c9d523ef8a5e05a0b766ccff1ad934aea7436da49b9",
+        "changed": true,
+        "publish_date": "2026-12-01",
+        "sha256": "f97466c0c602c0924a403d139887fd76aa636c352ad9863f45e5823e47ad8a08",
         "top_programs": [
           {
             "program": "RUSSIA-EO14024",
@@ -63,7 +85,7 @@
           },
           {
             "program": "IRAN-EO13902",
-            "count": 1070
+            "count": 1071
           },
           {
             "program": "GLOMAG",
@@ -105,7 +127,7 @@
           },
           {
             "type": "individual",
-            "count": 7573
+            "count": 7574
           },
           {
             "type": "vessel",
@@ -116,7 +138,14 @@
             "count": 342
           }
         ],
-        "added": [],
+        "added": [
+          {
+            "id": "59177",
+            "name": "BUTT, Omer Farooq",
+            "type": "individual",
+            "program": "IRAN-EO13902"
+          }
+        ],
         "removed": [],
         "retained": false
       },
@@ -124,14 +153,32 @@
         "id": "official_posture_shift",
         "label": "Official coercive-language shift",
         "available": true,
-        "score": 0.0,
-        "current_7d_releases": 0,
-        "current_weighted_term_rate": 0.0,
-        "baseline_weeks": 12,
-        "anomaly_z": -2.1,
-        "matched_release_count": 0,
+        "score": 45.9,
+        "current_7d_releases": 1,
+        "current_weighted_term_rate": 4.5,
+        "baseline_weeks": 11,
+        "anomaly_z": 1.69,
+        "matched_release_count": 1,
         "relief_release_count": 0,
-        "evidence": [],
+        "evidence": [
+          {
+            "title": "Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank",
+            "url": "https://home.treasury.gov/news/press-releases/sb0702/",
+            "action_title": "Iran-related Designation",
+            "action_url": "https://ofac.treasury.gov/recent-actions/20261202",
+            "date": "2026-12-02",
+            "source": "OFAC/Treasury",
+            "posture_terms": [
+              "economic outcast",
+              "targets"
+            ],
+            "relief_terms": [],
+            "themes": [
+              "iran"
+            ],
+            "designation_signal": true
+          }
+        ],
         "terms": {
           "unprecedented": 3.5,
           "maximum pressure": 3.5,
@@ -203,23 +250,22 @@
     ],
     "concurrence": {
       "active": false,
-      "official_components": [],
+      "official_components": [
+        "official_posture_shift"
+      ],
       "market_component_elevated": false,
       "score_bonus": 0.0
     },
-    "alerts": [],
-    "history": [
+    "alerts": [
       {
-        "timestamp": "2026-09-28T23:13:24.866346+00:00",
-        "score": 5.0,
-        "level": "BASELINE",
-        "components": {
-          "ofac_action_velocity": 0.0,
-          "sdn_delta_breadth": 0.0,
-          "official_posture_shift": 0.0,
-          "energy_market_dislocation": 24.9
-        }
-      },
+        "id": "official_posture_shift",
+        "title": "Official coercive-language shift",
+        "score": 45.9,
+        "level": "WATCH",
+        "why": "Coercive language in official OFAC-linked release titles shifted above its recent baseline."
+      }
+    ],
+    "history": [
       {
         "timestamp": "2026-09-29T05:38:23.628233+00:00",
         "score": 5.0,
@@ -2188,11 +2234,22 @@
           "official_posture_shift": 0.0,
           "energy_market_dislocation": 24.9
         }
+      },
+      {
+        "timestamp": "2026-12-03T07:01:23.093047+00:00",
+        "score": 21.2,
+        "level": "BASELINE",
+        "components": {
+          "ofac_action_velocity": 12.0,
+          "sdn_delta_breadth": 2.5,
+          "official_posture_shift": 45.9,
+          "energy_market_dislocation": 24.9
+        }
       }
     ],
     "data_health": {
-      "sdn_entries": 19629,
-      "ofac_releases": 98,
+      "sdn_entries": 19630,
+      "ofac_releases": 100,
       "market_series_available": 2,
       "available_components": 4,
       "retained_components": [
@@ -2252,17 +2309,17 @@
   "stats": [
     {
       "label": "Expansion Pressure",
-      "value": "5.0/100",
+      "value": "21.2/100",
       "delta": "BASELINE"
     },
     {
       "label": "Official SDN Entries",
-      "value": "19,629",
-      "delta": "+0 since accepted snapshot"
+      "value": "19,630",
+      "delta": "+1 since accepted snapshot"
     },
     {
       "label": "Official Releases",
-      "value": "98",
+      "value": "100",
       "delta": "rolling official baseline"
     },
     {
@@ -2273,9 +2330,9 @@
   ],
   "live_data": {
     "ofac_sdn": {
-      "publish_date": "2026-11-20",
-      "sha256": "89b2a6d6d825d3a0a5033c9d523ef8a5e05a0b766ccff1ad934aea7436da49b9",
-      "count": 19629,
+      "publish_date": "2026-12-01",
+      "sha256": "f97466c0c602c0924a403d139887fd76aa636c352ad9863f45e5823e47ad8a08",
+      "count": 19630,
       "entries": [
         {
           "id": "36",
@@ -119950,6 +120007,12 @@
           "program": "SDGT"
         },
         {
+          "id": "59177",
+          "name": "BUTT, Omer Farooq",
+          "type": "individual",
+          "program": "IRAN-EO13902"
+        },
+        {
           "id": "59178",
           "name": "ROYAH ALTAHABIA TRADING L.L.C",
           "type": "",
@@ -120057,6 +120120,14 @@
     "ofac_releases": {
       "releases": [
         {
+          "title": "Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank",
+          "url": "https://home.treasury.gov/news/press-releases/sb0702/",
+          "action_title": "Iran-related Designation",
+          "action_url": "https://ofac.treasury.gov/recent-actions/20261202",
+          "date": "2026-12-02",
+          "source": "OFAC/Treasury"
+        },
+        {
           "title": "Operation Economic Outcast Disrupts Iran's Global Shadow Banking Networks",
           "url": "https://home.treasury.gov/news/press-releases/sb0699/",
           "action_title": "Iran-related Designations",
@@ -120145,6 +120216,14 @@
           "source": "OFAC/Treasury"
         },
         {
+          "title": "Treasury Targets Global Scam Networks and the Corporate Infrastructure That Enables Them",
+          "url": "https://home.treasury.gov/news/press-releases/sb0683/",
+          "action_title": "Cyber-related and Transnational Criminal Organizations Designations; Cuba Designations; Publication of Cuba-related Determination",
+          "action_url": "https://ofac.treasury.gov/recent-actions/20261105",
+          "date": "2026-11-05",
+          "source": "OFAC/Treasury"
+        },
+        {
           "title": "Further Sanctions on the Cuban Regime's Foreign Military Support and Illicit Revenue Networks",
           "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/further-sanctions-on-the-cuban-regimes-foreign-military-support-and-illicit-revenue-networks-fact-sheet/",
           "action_title": "Cyber-related and Transnational Criminal Organizations Designations; Cuba Designations; Publication of Cuba-related Determination",
@@ -120153,11 +120232,11 @@
           "source": "OFAC/Treasury"
         },
         {
-          "title": "Treasury Targets Global Scam Networks and the Corporate Infrastructure That Enables Them",
-          "url": "https://home.treasury.gov/news/press-releases/sb0683/",
-          "action_title": "Cyber-related and Transnational Criminal Organizations Designations; Cuba Designations; Publication of Cuba-related Determination",
-          "action_url": "https://ofac.treasury.gov/recent-actions/20261105",
-          "date": "2026-11-05",
+          "title": "Disrupting Iran's Pursuit of Man-Portable Air-Defense Systems",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/disrupting-irans-pursuit-of-man-portable-air-defense-systems-fact-sheet/",
+          "action_title": "Iran-related Designations; Updates to Certain Iran-related Listings; Publication of Iran-related OFAC Alert; Issuance of Amended Venezuela-related General License and Frequently Asked Question",
+          "action_url": "https://ofac.treasury.gov/recent-actions/20261104",
+          "date": "2026-11-04",
           "source": "OFAC/Treasury"
         },
         {
@@ -120171,14 +120250,6 @@
         {
           "title": "Operation Economic Outcast Targets Global Maritime Fraud Network Supporting Iranian Regime",
           "url": "https://home.treasury.gov/news/press-releases/sb0681/",
-          "action_title": "Iran-related Designations; Updates to Certain Iran-related Listings; Publication of Iran-related OFAC Alert; Issuance of Amended Venezuela-related General License and Frequently Asked Question",
-          "action_url": "https://ofac.treasury.gov/recent-actions/20261104",
-          "date": "2026-11-04",
-          "source": "OFAC/Treasury"
-        },
-        {
-          "title": "Disrupting Iran's Pursuit of Man-Portable Air-Defense Systems",
-          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/disrupting-irans-pursuit-of-man-portable-air-defense-systems-fact-sheet/",
           "action_title": "Iran-related Designations; Updates to Certain Iran-related Listings; Publication of Iran-related OFAC Alert; Issuance of Amended Venezuela-related General License and Frequently Asked Question",
           "action_url": "https://ofac.treasury.gov/recent-actions/20261104",
           "date": "2026-11-04",
@@ -120217,16 +120288,16 @@
           "source": "OFAC/Treasury"
         },
         {
-          "title": "Operation Economic Outcast Targets Iran’s International Financial Networks and Shadow Banking Architecture",
-          "url": "https://home.treasury.gov/news/press-releases/sb0660/",
+          "title": "Operation Economic Outcast Targets Iranian Regime’s Abuse of Religious Charity Networks",
+          "url": "https://home.treasury.gov/news/press-releases/sb0661/",
           "action_title": "Iran-related Designations; Cuba Designation; Issuance of New and Amended General Licenses and Frequently Asked Questions",
           "action_url": "https://ofac.treasury.gov/recent-actions/20261015",
           "date": "2026-10-15",
           "source": "OFAC/Treasury"
         },
         {
-          "title": "Operation Economic Outcast Targets Iranian Regime’s Abuse of Religious Charity Networks",
-          "url": "https://home.treasury.gov/news/press-releases/sb0661/",
+          "title": "Operation Economic Outcast Targets Iran’s International Financial Networks and Shadow Banking Architecture",
+          "url": "https://home.treasury.gov/news/press-releases/sb0660/",
           "action_title": "Iran-related Designations; Cuba Designation; Issuance of New and Amended General Licenses and Frequently Asked Questions",
           "action_url": "https://ofac.treasury.gov/recent-actions/20261015",
           "date": "2026-10-15",
@@ -120249,6 +120320,14 @@
           "source": "OFAC/Treasury"
         },
         {
+          "title": "Treasury Targets Cartel del Noreste's Horse Racing Enterprise and Expansive Criminal Network",
+          "url": "https://home.treasury.gov/news/press-releases/sb0656/",
+          "action_title": "Counter Narcotics and Counter Terrorism Designations",
+          "action_url": "https://ofac.treasury.gov/recent-actions/20261013",
+          "date": "2026-10-13",
+          "source": "OFAC/Treasury"
+        },
+        {
           "title": "PRESS CHART - Cartel del Noreste Facilitators Network - October 2026",
           "url": "https://ofac.treasury.gov/media/937211/download?inline",
           "action_title": "Counter Narcotics and Counter Terrorism Designations",
@@ -120265,16 +120344,16 @@
           "source": "OFAC/Treasury"
         },
         {
-          "title": "Operation Economic Outcast Sanctions on Iran's Shadow Fleet Network",
-          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/10/operation-economic-outcast-sanctions-on-irans-shadow-fleet-network/",
+          "title": "Operation Economic Outcast Neutralizes Iranian Regime's Remaining Shadow Fleet Network",
+          "url": "https://home.treasury.gov/news/press-releases/sb0653/",
           "action_title": "Iran-related Designations; Issuance of Iran-related General License; Issuance of Amended Russia-related General License",
           "action_url": "https://ofac.treasury.gov/recent-actions/20261008",
           "date": "2026-10-08",
           "source": "OFAC/Treasury"
         },
         {
-          "title": "Operation Economic Outcast Neutralizes Iranian Regime's Remaining Shadow Fleet Network",
-          "url": "https://home.treasury.gov/news/press-releases/sb0653/",
+          "title": "Operation Economic Outcast Sanctions on Iran's Shadow Fleet Network",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/10/operation-economic-outcast-sanctions-on-irans-shadow-fleet-network/",
           "action_title": "Iran-related Designations; Issuance of Iran-related General License; Issuance of Amended Russia-related General License",
           "action_url": "https://ofac.treasury.gov/recent-actions/20261008",
           "date": "2026-10-08",
@@ -120441,8 +120520,8 @@
           "source": "OFAC/Treasury"
         },
         {
-          "title": "Treasury Launches Unprecedented Campaign Against Iranian Regime on Economic D-Day",
-          "url": "https://home.treasury.gov/news/press-releases/sb0613/",
+          "title": "Rescission of Syria’s Designation as a State Sponsor of Terrorism",
+          "url": "https://www.state.gov/releases/office-of-the-spokesperson/2026/08/rescission-of-syrias-designation-as-a-state-sponsor-of-terrorism/",
           "action_title": "Removal of Syria's designation as a State Sponsor of Terrorism and Associated Sanctions List Updates; Iran-related Designations; Updates to Iran-related General Licenses",
           "action_url": "https://ofac.treasury.gov/recent-actions/20260824",
           "date": "2026-08-24",
@@ -120459,6 +120538,14 @@
         {
           "title": "United States Implements Operation Economic Outcast with Sanctions Targeting Iran's Military Activities and Procurements, and Petroleum and Petrochemical Product Traders",
           "url": "https://www.state.gov/releases/office-of-the-spokesperson/2026/08/United-States-Implements-Operation-Economic-Outcast-with-Sanctions-Targeting-Irans-Military-Activities-and-Procurements-and-Petroleum-and-Petrochemical-Product-Traders-fact-sheet",
+          "action_title": "Removal of Syria's designation as a State Sponsor of Terrorism and Associated Sanctions List Updates; Iran-related Designations; Updates to Iran-related General Licenses",
+          "action_url": "https://ofac.treasury.gov/recent-actions/20260824",
+          "date": "2026-08-24",
+          "source": "OFAC/Treasury"
+        },
+        {
+          "title": "Treasury Launches Unprecedented Campaign Against Iranian Regime on Economic D-Day",
+          "url": "https://home.treasury.gov/news/press-releases/sb0613/",
           "action_title": "Removal of Syria's designation as a State Sponsor of Terrorism and Associated Sanctions List Updates; Iran-related Designations; Updates to Iran-related General Licenses",
           "action_url": "https://ofac.treasury.gov/recent-actions/20260824",
           "date": "2026-08-24",
@@ -120825,14 +120912,6 @@
           "source": "OFAC/Treasury"
         },
         {
-          "title": "Economic Fury Disrupts Networks Supplying Weapons and UAV Components to Iran",
-          "url": "https://home.treasury.gov/news/press-releases/sb0496",
-          "action_title": "Non-Proliferation and Iran-related Designations and Designations Updates",
-          "action_url": "https://ofac.treasury.gov/recent-actions/20260508_33",
-          "date": "2026-05-08",
-          "source": "OFAC/Treasury"
-        },
-        {
           "title": "Disrupting Iran's Overseas Military Procurement Networks",
           "url": "https://www.state.gov/releases/office-of-the-spokesperson/2026/05/disrupting-irans-overseas-military-procurement-networks-2/",
           "action_title": "Non-Proliferation and Iran-related Designations and Designations Updates",
@@ -121056,6 +121135,14 @@
   },
   "events": [
     {
+      "title": "Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank",
+      "url": "https://home.treasury.gov/news/press-releases/sb0702/",
+      "action_title": "Iran-related Designation",
+      "action_url": "https://ofac.treasury.gov/recent-actions/20261202",
+      "date": "2026-12-02",
+      "source": "OFAC/Treasury"
+    },
+    {
       "title": "Operation Economic Outcast Disrupts Iran's Global Shadow Banking Networks",
       "url": "https://home.treasury.gov/news/press-releases/sb0699/",
       "action_title": "Iran-related Designations",
@@ -121144,14 +121231,6 @@
       "source": "OFAC/Treasury"
     },
     {
-      "title": "Further Sanctions on the Cuban Regime's Foreign Military Support and Illicit Revenue Networks",
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/further-sanctions-on-the-cuban-regimes-foreign-military-support-and-illicit-revenue-networks-fact-sheet/",
-      "action_title": "Cyber-related and Transnational Criminal Organizations Designations; Cuba Designations; Publication of Cuba-related Determination",
-      "action_url": "https://ofac.treasury.gov/recent-actions/20261105",
-      "date": "2026-11-05",
-      "source": "OFAC/Treasury"
-    },
-    {
       "title": "Treasury Targets Global Scam Networks and the Corporate Infrastructure That Enables Them",
       "url": "https://home.treasury.gov/news/press-releases/sb0683/",
       "action_title": "Cyber-related and Transnational Criminal Organizations Designations; Cuba Designations; Publication of Cuba-related Determination",
@@ -121160,16 +121239,16 @@
       "source": "OFAC/Treasury"
     },
     {
-      "title": "U.S. Sanctions Fraudulent Ship Registries and Aviation Support for Iranian Regime",
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/u-s-sanctions-fraudulent-ship-registries-and-aviation-support-for-iranian-regime/",
-      "action_title": "Iran-related Designations; Updates to Certain Iran-related Listings; Publication of Iran-related OFAC Alert; Issuance of Amended Venezuela-related General License and Frequently Asked Question",
-      "action_url": "https://ofac.treasury.gov/recent-actions/20261104",
-      "date": "2026-11-04",
+      "title": "Further Sanctions on the Cuban Regime's Foreign Military Support and Illicit Revenue Networks",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/further-sanctions-on-the-cuban-regimes-foreign-military-support-and-illicit-revenue-networks-fact-sheet/",
+      "action_title": "Cyber-related and Transnational Criminal Organizations Designations; Cuba Designations; Publication of Cuba-related Determination",
+      "action_url": "https://ofac.treasury.gov/recent-actions/20261105",
+      "date": "2026-11-05",
       "source": "OFAC/Treasury"
     },
     {
-      "title": "Operation Economic Outcast Targets Global Maritime Fraud Network Supporting Iranian Regime",
-      "url": "https://home.treasury.gov/news/press-releases/sb0681/",
+      "title": "Disrupting Iran's Pursuit of Man-Portable Air-Defense Systems",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/disrupting-irans-pursuit-of-man-portable-air-defense-systems-fact-sheet/",
       "action_title": "Iran-related Designations; Updates to Certain Iran-related Listings; Publication of Iran-related OFAC Alert; Issuance of Amended Venezuela-related General License and Frequently Asked Question",
       "action_url": "https://ofac.treasury.gov/recent-actions/20261104",
       "date": "2026-11-04",
