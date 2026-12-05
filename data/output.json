@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2026-12-04T20:45:14.002427+00:00",
+    "generated": "2026-12-05T07:36:44.261979+00:00",
     "mode": "live",
     "sources": [
       "OFAC Sanctions List Service",
@@ -12,7 +12,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-04T20:43:27.663883+00:00",
+    "issued_at": "2026-12-05T07:34:57.624879+00:00",
     "horizon": "0-30 days",
     "classification": "sanctions-expansion-pressure-not-designation-probability",
     "score": 21.8,
@@ -257,17 +257,6 @@
       }
     ],
     "history": [
-      {
-        "timestamp": "2026-09-29T22:11:22.214745+00:00",
-        "score": 55.4,
-        "level": "ELEVATED",
-        "components": {
-          "ofac_action_velocity": 81.7,
-          "sdn_delta_breadth": 100.0,
-          "official_posture_shift": 7.2,
-          "energy_market_dislocation": 24.9
-        }
-      },
       {
         "timestamp": "2026-09-30T05:26:36.361568+00:00",
         "score": 27.5,
@@ -2228,6 +2217,17 @@
       },
       {
         "timestamp": "2026-12-04T20:43:27.663883+00:00",
+        "score": 21.8,
+        "level": "BASELINE",
+        "components": {
+          "ofac_action_velocity": 12.0,
+          "sdn_delta_breadth": 0.0,
+          "official_posture_shift": 50.4,
+          "energy_market_dislocation": 24.9
+        }
+      },
+      {
+        "timestamp": "2026-12-05T07:34:57.624879+00:00",
         "score": 21.8,
         "level": "BASELINE",
         "components": {
@@ -120925,21 +120925,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "A guide to major U.S. sanctions imposed during Trump’s second term",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWWQta2toTUllZEdlQnYzaXlSSjcya09aN3lnYVpEUFJBd1JGVkgxcTA0VDhrSGY3MW95NVNNUEpVTENvbHJob3FLVm8xS1Q1WFFZci1UTzlLWFhmZlFneGM1UF9vc2lUQ1B2dEl3OWEtcW5kSVRFOUhKT0p5R3F6UDkyUlpGaVZFaElaWE5PdmE1ZGozREVZSVlzbXJmOTJp?oc=5",
-        "domain": "nbcnews",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261201T224148Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "US Chip Export Rules Hit Taiwan Suppliers (2026)",
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYkxaZzFtcnNQM2cwTXRjcEszS3o5YnVmb3VzbkRza0Z4RHNYcjdYbTJoVlM5U3ZTYjgtM2l2ZUs0UWE0V185a1dTck1lNjhpQi1tU1RWTEJ6STA0bXU5MjIxS3F6OWRNMENnVFM2eVQ4SjVJamQ0ZTJJa3FHMjhaN3k1MjY?oc=5",
         "domain": "casrai",
         "language": "",
         "tone": 0,
         "seendate": "20261203T004523Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "A guide to major U.S. sanctions imposed during Trump’s second term",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWWQta2toTUllZEdlQnYzaXlSSjcya09aN3lnYVpEUFJBd1JGVkgxcTA0VDhrSGY3MW95NVNNUEpVTENvbHJob3FLVm8xS1Q1WFFZci1UTzlLWFhmZlFneGM1UF9vc2lUQ1B2dEl3OWEtcW5kSVRFOUhKT0p5R3F6UDkyUlpGaVZFaElaWE5PdmE1ZGozREVZSVlzbXJmOTJp?oc=5",
+        "domain": "nbcnews",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261201T224148Z",
         "source": "GoogleNews"
       },
       {
@@ -120952,21 +120952,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Life on the blacklist: 'When sanctions hit, I realized we must be doing something right'",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQzVTdGZOTFVmcVlkYWR0VEFGdERfRXdtci0wRWNsU2N6MGpXTTh3YmVyY1puVDBxWUZpd1pDdUZxajE4ZWVWdXF0THJLb3k5SHlJNmx4X2l3VFBjUVRzakFfVE1GMFktcWJDdDBFdUVDN1FnbjlfTEJlTDd1T0duQ0FoVDRXcXB1MWVzUDl3bzczUS1jRUNNV1dWVFN4a3JrTEVLNHMtNmNSdGdMY0FURHBvdkYzaDZiZHN4bDZQdVdNQQ?oc=5",
-        "domain": "israelhayom",
+        "title": "Iran crypto evasion networks test US sanctions after 100-day Treasury drive",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zR1B4Zjh2Vll3ck40cEdHZkQ5bXBweW9OWmFycDk1RE1QZlFWZ29YVHZhcDN5aU1kWTIwSHRGSDVWREZxZzhfY09JeC1LaUxBMzgybzhiTTdreDRE?oc=5",
+        "domain": "thejerusalempost",
         "language": "",
         "tone": 0,
-        "seendate": "20261127T211954Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Iran’s Shadow Banking Exposes Gaps in the Fight Against Terrorist Financing",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNblMxS3ZjLThmSDR6ZEdZeUNvRmc5V1pJYS1vclNRRXljTzhVbjdyMkdKRmZxS3FoMFdBV3A0MHVOTkZvWEhic2gtSC12dkhEc1FJVk1xWlFrcEZSUnpUb2VhVGNManFyTmo0eFA1UFRCc1RMSEJCdXlSVnlONTdpTk1wT0d4OEwxRkp0U2xTeERXbDlrM0dac2VURHhMSFBuRmY2cEdLZVhmd2JUXzF3?oc=5",
-        "domain": "themedialine",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261203T114552Z",
+        "seendate": "20261205T004113Z",
         "source": "GoogleNews"
       },
       {
@@ -120988,21 +120979,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "SIBUR Sanctions Test Kazakhstan’s Petrochemical Ambitions",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSEhLMEI4TlM3SENHdXRvRXAzbzdsU2NvSkVES2p5UnNmYk5JdkR3cEZtZzFPZE5HNWloM2ZrRG9VM003Q3kzQ3FQam4yZ25MQldfUUZmNmNhX2NtamF3UXNZV3E4Z0JrRWFJaktUVFZXTnMyZmhoeDY0dkxVcXBmTE9CYw?oc=5",
-        "domain": "thetimesofcentralasia",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261130T094708Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "UK Sanctions Firms Behind Russia’s Starlink Rival Rassvet",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb2VSRVU3c2lfRlpnbkg4NEpBR0xRQnhzMXY0cTFPYkNXN01mZXhac0x2Vk5TQXRvS1lRSXFuZUpaZXFBbzRxZzFIU3o1cXoza2VnS2g1dVNHdEpISGZlazhia3NDRzVTS3ljVVg5U1dkdHoxMG1JYW1SMGNfYk5ma3VXUzBacC1tcUlPcGloaUdvS2Zpejg2YzhvazhFajk50gGgAUFVX3lxTE9vZVJFVTdzaV9GWmduSDg0SkFHTFFCeHMxdjRxMU9iQ1c3TWZleFpzTHZWTlNBdG9LWVFJcW5lSlplcUFvNHFnMUhTejVxejNrZWdLaDV1U0d0SkhIZmVrOGJrc0NHNVNLeWNVWDlTV2R0ejEwbUlhbVIwY19iTmZrdVdTMFpwLW1xSU9waWhpR29LZml6ODZjOG9rOEVqOTk?oc=5",
         "domain": "thedefensepost",
         "language": "",
         "tone": 0,
         "seendate": "20261202T182154Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "SIBUR Sanctions Test Kazakhstan’s Petrochemical Ambitions",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSEhLMEI4TlM3SENHdXRvRXAzbzdsU2NvSkVES2p5UnNmYk5JdkR3cEZtZzFPZE5HNWloM2ZrRG9VM003Q3kzQ3FQam4yZ25MQldfUUZmNmNhX2NtamF3UXNZV3E4Z0JrRWFJaktUVFZXTnMyZmhoeDY0dkxVcXBmTE9CYw?oc=5",
+        "domain": "thetimesofcentralasia",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261130T094708Z",
         "source": "GoogleNews"
       },
       {
@@ -121042,12 +121033,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Weekly Sanctions Update: December 1, 2026",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdEZLb1pzMkN2cmZ2VjMzRThBTGZBMTRRZlhhd1M2Yk1fWGdhanFHcV9mdTdlUVl2S1Nfd2pVenJmbHBTNlVrMkFqX3BacV94b00yeGcwX3ZRSUxDSGZuS1BXMjRBaVBidm9aUXBXM1phaGc0RjdlNDhJX2tEQmwzdjQ3UGxsV1QyaXI3XzI1dzVrS1VwOUNSaU5kS0dvc2xCUmpYdUh2M1liOG5lb2c?oc=5",
-        "domain": "legal500",
+        "title": "Frozen Crayfish Suppliers, Export Data & Price Trends | Global Market Overview 2026",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOdHBPNm9jZ0xFMTVFWWNUSVkwX2xRdmg2ZXplc3dQVGNMT2FxcWdTemFXQlhkMDlYekkwa0dJT2wyUzI0Zl81VVFPNVMzNHNfclNnN3Z3dXo1Q0hoV0NIQjM2YlE?oc=5",
+        "domain": "tridge",
         "language": "",
         "tone": 0,
-        "seendate": "20261201T080000Z",
+        "seendate": "20261129T080000Z",
         "source": "GoogleNews"
       },
       {
@@ -121069,21 +121060,21 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Treasury OFAC Issues Blocking Sanctions Designation Under Executive Order 14059 Authority",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVGpHUUNLZzJxVUJTV1hha1A2Sk4yZnEtZVdWREZpcFhMVnVGOTFTTmJRNlphdHhfcUxjY25hOGl1NkdLOGNsXzQ1bzIwSHRtcXp3SjdFWVZTTHJGTWZlbkFjSkI2dWxjVDhCOVVTZ3FGTmxlQU5iY280dkd5THM2WS00UWhPRHZnR0o3cnJjS0M3eFZReDFnM05aU1ZWc1NUbmk2cHQ5X2luTU9GZS1GYWlnZU8?oc=5",
+        "domain": "casrai",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261130T133845Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "OFAC Adds Lebanon Metals Entity to SDGT Sanctions",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSTFzTGg1RnNZSEg4dmN3MjhiM0tMdlR0SlY3UFpubnFUMUNFNkw3cGRiZ1M3SzZZV3htZ3l1dFNtWFY1dWJpdk5VVEtCSkhTLW1GeFZ0RG5UWnVYSXNSdEt2NGM5N3lLUDdmelpkRGZxNEQ2ZFI2d2ItOVgteDQ1RUdObEs3UVJHbUlSMUtHcElHMlVmVjdWeFZxVy1tMzNxMW5UeWhFaVZPT0hi?oc=5",
         "domain": "casrai",
         "language": "",
         "tone": 0,
         "seendate": "20261130T054328Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Frozen Crayfish Suppliers, Export Data & Price Trends | Global Market Overview 2026",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOdHBPNm9jZ0xFMTVFWWNUSVkwX2xRdmg2ZXplc3dQVGNMT2FxcWdTemFXQlhkMDlYekkwa0dJT2wyUzI0Zl81VVFPNVMzNHNfclNnN3Z3dXo1Q0hoV0NIQjM2YlE?oc=5",
-        "domain": "tridge",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261129T080000Z",
         "source": "GoogleNews"
       },
       {
@@ -121096,8 +121087,8 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Frozen Elderberry Suppliers, Export Data & Price Trends | Global Market Overview 2026",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zZENWQTVMcG4zUVd1QmVTNUQwMVJENmI0bzlOQmhJZ1VyYTY4Nl9STHRQbVdqZXp3dzFwUk9ORF82OWdvZXBsd0l3UmlyNHlBODh5TmZqWm9wei1sajFBSUNrV2JfeWM?oc=5",
+        "title": "Frozen Okra Suppliers, Export Data & Price Trends | Global Market Overview 2026",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hUjhzUUwtb3c5cnVZUnJCaWM1Q0lIUlg0N1J6MlVxcTYyR0gtSFQwb09keEh2enJkZ3lYWmdWcHQ0VnIzQUJDR1l1UmFnSUJkYVZEcVFhcHRPak5UbE84?oc=5",
         "domain": "tridge",
         "language": "",
         "tone": 0,
@@ -121150,8 +121141,8 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Frozen Dogfish Suppliers, Export Data & Price Trends | Global Market Overview 2026",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51VVRSVHJGc1huQUN6UmJMQUZhV1hXZndSZ0k4UkZaTHB3VmJDZG05VjR6QXhoU1Q3RVhkcDZsUWw0WUhhbG90aFVEN00wV1V1OUQwTzBITHJTWm1RTWJMX2pybw?oc=5",
+        "title": "Frozen Largehead Hairtail Suppliers, Export Data & Price Trends | Global Market Overview 2026",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE13Z09yN3pBOWZfcDhheC1ZeTFKdzhzT0V4RW4zWFY1ejdkZlY1SklsbUw4VlJVZkpBcDBGcUQ5VzJPbFR3ZXRKZGYxbXo4clNJcjFkQ3draGZsQm4tWDhXSEluMy03Y1RTYVBSQ3MzWlRSdw?oc=5",
         "domain": "tridge",
         "language": "",
         "tone": 0,
@@ -121159,12 +121150,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Business And Trade",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNXzVDRFJNRGJQeldUblhCTlBQdGZfd3JEZ2hIbHFPYnloQUE3cG9faExlZW5jVlNqRVM0UUdjbEFCVlpaS3JPcGRhcm5sQmNEYWhma2Vmc3JfZEdZZzdQSHJMa05BazlzdDF6SFRJaW42aTQ0NmRZQlpJa2hlU3R0bGFRTElGN0s5V0drSmlJN09JXzA?oc=5",
-        "domain": "legal500",
+        "title": "Frozen Dogfish Suppliers, Export Data & Price Trends | Global Market Overview 2026",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51VVRSVHJGc1huQUN6UmJMQUZhV1hXZndSZ0k4UkZaTHB3VmJDZG05VjR6QXhoU1Q3RVhkcDZsUWw0WUhhbG90aFVEN00wV1V1OUQwTzBITHJTWm1RTWJMX2pybw?oc=5",
+        "domain": "tridge",
         "language": "",
         "tone": 0,
-        "seendate": "20261201T110010Z",
+        "seendate": "20261129T080000Z",
         "source": "GoogleNews"
       },
       {
@@ -121186,12 +121177,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Saudi Arabia urges UN to brand Houthis a terrorist organisation",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZHdwbExzdFRNM2lmMWJYTjcwY0R3V0lEdV9feFpDalNoYXgzX1Fwbk5QTFBRUXplQnZRVGNFdUFRaFp1MVVITjVlNElJczg0YVlZTExaRVJmRURCc1lnQXdnLXJzWFNhN011bkJKaGR2MEZYYy1yaHdnSi1fRG1lOU9ESUFTYU00akc3SXFjRU1wY202NVZjRUprU1RkaEVs?oc=5",
-        "domain": "egyptiangazette",
+        "title": "In Depth: After a Funding Frenzy, China’s Humanoid-Robot Makers Face a Freeze",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaG5ldkNVSEhQaGxMeE9ya3hQeDQwRjJBMUVxOEcya19nOWUwM2NCbU1pUi13ZDgyZEFZYkxyaGJmbUZkWU1jNGhLcjJVQ1ViSlNraV8ycFVXQVlEaXFNaUlvZzJ1dFlpVkhxT3MyLU1VVTBaQUxoYzl2VkRNNVJydlhWYVNVX0pzT29wNXlOSWFhb2NHaWxfNFFYWGU4VkZkTGxQbWxOZUpOaDhEcjRJQ2l1QUhhUE14MVhPZnh4WjEwLWlva2d1eA?oc=5",
+        "domain": "caixinglobal",
         "language": "",
         "tone": 0,
-        "seendate": "20261202T213423Z",
+        "seendate": "20261204T052300Z",
         "source": "GoogleNews"
       },
       {
@@ -121201,15 +121192,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20261203T030218Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "In Depth: After a Funding Frenzy, China’s Humanoid-Robot Makers Face a Freeze",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaG5ldkNVSEhQaGxMeE9ya3hQeDQwRjJBMUVxOEcya19nOWUwM2NCbU1pUi13ZDgyZEFZYkxyaGJmbUZkWU1jNGhLcjJVQ1ViSlNraV8ycFVXQVlEaXFNaUlvZzJ1dFlpVkhxT3MyLU1VVTBaQUxoYzl2VkRNNVJydlhWYVNVX0pzT29wNXlOSWFhb2NHaWxfNFFYWGU4VkZkTGxQbWxOZUpOaDhEcjRJQ2l1QUhhUE14MVhPZnh4WjEwLWlva2d1eA?oc=5",
-        "domain": "caixinglobal",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261204T052300Z",
         "source": "GoogleNews"
       },
       {
@@ -121285,15 +121267,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Gov’t welcomes blocking of sanctions against Malong",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ielVVTzhIcUtrZmkwMUNRaDN4NWp3aVNDTTRCR1Z0VWl4VkRobnJuQV9mbFpZMVJrajN0Q1BRcDlzcXZDUHo4cjdDU3lpQkQtSFRTQWlOTXhHZy1WMVY0U0l0RGFwX1I3MXB0YmZB0gFzQVVfeXFMUDg5X0oxOGc5MExPd2pQWklNeWJWdlZMdlZreFZ1TWZjMUFUdkVJdmxZMGpvOTYxZ29BVkJ0TDlvTU52djJtWVlsR21rcU51Tlo5cjRROWJib3NkT1Etdmp5M1Y2NzU2QWtNWDJnZV8tTVZyTQ?oc=5",
-        "domain": "eyeradio",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261203T095327Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Journalist Kriukova files lawsuit against Ukraine with ECHR over sanctions",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT2pGWHM1U1lSMl8yd3RoN1YzTThiU09XQ29LTXJRYkZMdXhPQnNKWUpVVkdVb25TbnFGNGFaaUFNNHI4TmZWNU1zZ2VaNmdDbkFoSEVvTTRnMlBpRjR2b3NGS1FpNjZoeFhLSEJVRU9iWmtybjRjTG1kdEJ1U1NpZlYyVGlCMzBiMUs4WTJoWXhyeVFvZGZTS21Ja2R2NmFSZWRlRHVVVGpFczYyNWVLMml6ZTV2WVFuS2luUlBR0gHDAUFVX3lxTE1hOXRRYWc0LVZ6elRiSi1JUDEwZW5qOWpjME9CbThMSVl4MmFXQlM1b0FnaDdkNXVpVFNpZlp1aG5fVHdFdk0xVEphalJ4S1RkOFdZSTJneTZYNm95X29YNURrcFNyemNQMHBBQlR1MnJ3aTFhcUhHRFppOWU2M1JJdnhRV3dwQUpMX2lfSVdqbllJa0JzRUYwQTVycUM0Y214dFJkODFTVDRoenozaXAySkhpc0hvNWpmOThjSFcyWUN5NA?oc=5",
         "domain": "ukranews",
@@ -121330,12 +121303,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Six China decrees let Beijing seize company assets for obeying US law",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMWhFOV91UVZfV0ZtN2dUS18wLVRCak5Cb1hDczU1N0toM0dqclh3ME0xX2pRQ2tYenNDZVJZcTd4c0c4MDZrY3BhR19TdGJfNV9ic2FZYk1GWWR5VmtTdS1LVXdlQlBsUG5PbUtzY0VkX2lnQ0VyZ1hNNHBNamFRZA?oc=5",
-        "domain": "astig.ph",
+        "title": "Washington Chip Curbs Freeze Global Server Shipments and Test Thailand’s Data Center Boom",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQTZkd2pwdy1EdVNGcWlfQ2JId29SQlYtcWpyTXV6dk1waVppX3dpdmN4WWYtd19oRE1IWTRma19hY3lsRVdyY0c5YlpVSmJBSFp0a3hTMVl1LUl5VUd4Q3BqZHJQeXBsOHZNeDZVM2xHSjlnVFdWb1l2RnMtS0ZiYVRHajZCZ1dqeHZxLUNPSFgzWVk0Y1pNUlpkUEdpZDI0RnNEMG5jOS1tMEZXcGhCUW03S2RRck1xWGVMd3pxYnhka2RHd19FYV9SSjRVNjc5V2V5aDFn?oc=5",
+        "domain": "thailandbusinessnews",
         "language": "",
         "tone": 0,
-        "seendate": "20261201T101235Z",
+        "seendate": "20261202T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "EU using Nazi-style tactics to punish dissent - Chay Bowes tells Tucker Carlson (VIDEO)",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQLXJRZUZiRUsyVUNNUVFId2hmU0NvYUFZaWxycUQ4WXQ2dTRPQy1vNnphMXB4T1hsRG5vVmRCN0E1cXBPd2dpcGgtelR4ZTBmcjRUTmFxRUx2Wm04RDVfUHItLVkyLWxFZlRkeTduY2NGWmRBZVBUQWpDNkR3d01aSzJMT2RCYVd3Q0xZQmVoWmtpcXNWU2tWUTZwdWV1UkZLb0FoRVU0bHBSazdCZFI5X3B5RjdIRzctX3dKVG5xWmM?oc=5",
+        "domain": "httpswww.irishsun.com",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261204T181900Z",
         "source": "GoogleNews"
       },
       {
@@ -121363,6 +121345,15 @@
         "language": "",
         "tone": 0,
         "seendate": "20261202T091500Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Kenya Adopts Blockchain to Boost Agricultural Exports and Traceability",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVFZMcGEtMjBGUjA2aFN5STlEZmswd245X2hsd0wxMEl4dzlWYWg4aEVuOTg2aTZ5cWp3SmdNQmhZRmhhZUhwaFJNZVFfVzd2NUtXUU1fc2dEcFpTZHZERkpVNmdZeGhDblJxRFBWX0ZPN0V0UExwcTNpRi01aHVBUElyMHZLY1Q0dEIyWVhDckFxNl9PS3l6QjZQc3k0dldZbmJjRDFaZmNkNDg40gGyAUFVX3lxTFA3Mlo1WElmdFZLZmhYa1RmMGtCZkEyd1RjYnV5TzZtNVFFRFZlZWZwcXpGTDg5RXNzNVNiaDBOd0hNbjJnSTQ1Zy03bjNKb0NvMHpSNWJ1bGFJN3pOMWNUcnlUMU9kZ1NvSnBfdkZLNjNHOTBUYnptYmtKRm5yY3h2b0RuTzhOSkVvUmtmZUlPNkxTc0Y0RkJ3Rkp3RGtGVG0yQWtsVmZpTUdRVzBnRzhqZXc?oc=5",
+        "domain": "cointrust",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261202T151115Z",
         "source": "GoogleNews"
       }
     ]
