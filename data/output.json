@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2026-12-06T20:25:54.292415+00:00",
+    "generated": "2026-12-07T07:58:29.646516+00:00",
     "mode": "live",
     "sources": [
       "OFAC Sanctions List Service",
@@ -12,7 +12,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-06T20:24:07.983171+00:00",
+    "issued_at": "2026-12-07T07:56:43.197180+00:00",
     "horizon": "0-30 days",
     "classification": "sanctions-expansion-pressure-not-designation-probability",
     "score": 21.8,
@@ -28,10 +28,10 @@
         "releases_considered": 100,
         "current_7d_designation_releases": 1,
         "current_7d_all_releases": 1,
-        "prior_7d_designation_releases": 1,
+        "prior_7d_designation_releases": 0,
         "baseline_weeks": 12,
-        "baseline_weekly_median": 3.5,
-        "anomaly_z": -1.12,
+        "baseline_weekly_median": 2.5,
+        "anomaly_z": -0.4,
         "themes": [
           "iran"
         ],
@@ -147,8 +147,8 @@
         "score": 50.4,
         "current_7d_releases": 1,
         "current_weighted_term_rate": 4.5,
-        "baseline_weeks": 11,
-        "anomaly_z": 4.5,
+        "baseline_weeks": 10,
+        "anomaly_z": 4.08,
         "matched_release_count": 1,
         "relief_release_count": 0,
         "evidence": [
@@ -257,17 +257,6 @@
       }
     ],
     "history": [
-      {
-        "timestamp": "2026-10-01T05:44:51.947094+00:00",
-        "score": 29.3,
-        "level": "BASELINE",
-        "components": {
-          "ofac_action_velocity": 64.4,
-          "sdn_delta_breadth": 0.0,
-          "official_posture_shift": 7.2,
-          "energy_market_dislocation": 24.9
-        }
-      },
       {
         "timestamp": "2026-10-01T13:05:42.809062+00:00",
         "score": 29.3,
@@ -2228,6 +2217,17 @@
       },
       {
         "timestamp": "2026-12-06T20:24:07.983171+00:00",
+        "score": 21.8,
+        "level": "BASELINE",
+        "components": {
+          "ofac_action_velocity": 12.0,
+          "sdn_delta_breadth": 0.0,
+          "official_posture_shift": 50.4,
+          "energy_market_dislocation": 24.9
+        }
+      },
+      {
+        "timestamp": "2026-12-07T07:56:43.197180+00:00",
         "score": 21.8,
         "level": "BASELINE",
         "components": {
@@ -120988,6 +120988,24 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Nvidia Chips Suspected of Flowing to China; U.S. Senator Threatens to Strip Commerce Department of Export Control Authority",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLTDZ0NG9ySnZUbEdNM3BqUjJQMmJqdTYyakI5WVAtYnFuTEs1YnRvOE5RWl9MYU5hc2lsU1BvN2hzY3RHeTUyanlabU5BQmZldnlubjFvQms1V29saFZod2ItNS1nbGNqcHgtNU9pYzR4bXIxdFE?oc=5",
+        "domain": "biggofinance",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261207T010500Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "US–China Relations: What to Expect Over the Next 90 Days",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZzNRT1EtdkFZbi1GRjFJb3k2LWRJVFltZ01qZE10M1hQZnhkMUgxcTZZZDd2dEdEa1licmlxTGRPUXFSR05KMG1qbW5TV1hVVTFnSENiOFZ6TWlUQkphSFF0a0lORlhJQnBUdnZJeTU2SGpqczJUUkQ0WGp3LTc4RjU0YmFmRXhzdkEtTmdkZWZHSGIzNmhaa29R?oc=5",
+        "domain": "moderndiplomacy",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261206T230022Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "SIBUR Sanctions Test Kazakhstan’s Petrochemical Ambitions",
         "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSEhLMEI4TlM3SENHdXRvRXAzbzdsU2NvSkVES2p5UnNmYk5JdkR3cEZtZzFPZE5HNWloM2ZrRG9VM003Q3kzQ3FQam4yZ25MQldfUUZmNmNhX2NtamF3UXNZV3E4Z0JrRWFJaktUVFZXTnMyZmhoeDY0dkxVcXBmTE9CYw?oc=5",
         "domain": "thetimesofcentralasia",
@@ -121033,8 +121051,8 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Sanctions Update: December 1, 2026",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYkluV1YyTnJwengtVU9JaGxVTlpUVUhyUlNFSTBIR1IzenZfNDNiUm9PYVV1dHRaU1k1aVg1ckY2eEFlVkJTNmlHVEVqdHBtZC1xTlBRNTQ0cjNfc3hnWmdTYnJNYXV6RGhCWE9uR3ZtVjJpOXlCUzdmLXJJY1Ixd3hRd0llYWdLMWx6NGJvdTNtdWVSX3p0WHFnSDNDOTFFU29XeA?oc=5",
+        "title": "Weekly Sanctions Update: December 1, 2026",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdEZLb1pzMkN2cmZ2VjMzRThBTGZBMTRRZlhhd1M2Yk1fWGdhanFHcV9mdTdlUVl2S1Nfd2pVenJmbHBTNlVrMkFqX3BacV94b00yeGcwX3ZRSUxDSGZuS1BXMjRBaVBidm9aUXBXM1phaGc0RjdlNDhJX2tEQmwzdjQ3UGxsV1QyaXI3XzI1dzVrS1VwOUNSaU5kS0dvc2xCUmpYdUh2M1liOG5lb2c?oc=5",
         "domain": "legal500",
         "language": "",
         "tone": 0,
@@ -121051,30 +121069,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Weekly Sanctions Update: December 1, 2026",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdEZLb1pzMkN2cmZ2VjMzRThBTGZBMTRRZlhhd1M2Yk1fWGdhanFHcV9mdTdlUVl2S1Nfd2pVenJmbHBTNlVrMkFqX3BacV94b00yeGcwX3ZRSUxDSGZuS1BXMjRBaVBidm9aUXBXM1phaGc0RjdlNDhJX2tEQmwzdjQ3UGxsV1QyaXI3XzI1dzVrS1VwOUNSaU5kS0dvc2xCUmpYdUh2M1liOG5lb2c?oc=5",
-        "domain": "legal500",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261201T080000Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Treasury OFAC Issues Blocking Sanctions Designation Under Executive Order 14059 Authority",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVGpHUUNLZzJxVUJTV1hha1A2Sk4yZnEtZVdWREZpcFhMVnVGOTFTTmJRNlphdHhfcUxjY25hOGl1NkdLOGNsXzQ1bzIwSHRtcXp3SjdFWVZTTHJGTWZlbkFjSkI2dWxjVDhCOVVTZ3FGTmxlQU5iY280dkd5THM2WS00UWhPRHZnR0o3cnJjS0M3eFZReDFnM05aU1ZWc1NUbmk2cHQ5X2luTU9GZS1GYWlnZU8?oc=5",
         "domain": "casrai",
         "language": "",
         "tone": 0,
         "seendate": "20261130T133845Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "OFAC Adds Lebanon Metals Entity to SDGT Sanctions",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSTFzTGg1RnNZSEg4dmN3MjhiM0tMdlR0SlY3UFpubnFUMUNFNkw3cGRiZ1M3SzZZV3htZ3l1dFNtWFY1dWJpdk5VVEtCSkhTLW1GeFZ0RG5UWnVYSXNSdEt2NGM5N3lLUDdmelpkRGZxNEQ2ZFI2d2ItOVgteDQ1RUdObEs3UVJHbUlSMUtHcElHMlVmVjdWeFZxVy1tMzNxMW5UeWhFaVZPT0hi?oc=5",
-        "domain": "casrai",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261130T054328Z",
         "source": "GoogleNews"
       },
       {
@@ -121114,6 +121114,15 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Business And Trade",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNXzVDRFJNRGJQeldUblhCTlBQdGZfd3JEZ2hIbHFPYnloQUE3cG9faExlZW5jVlNqRVM0UUdjbEFCVlpaS3JPcGRhcm5sQmNEYWhma2Vmc3JfZEdZZzdQSHJMa05BazlzdDF6SFRJaW42aTQ0NmRZQlpJa2hlU3R0bGFRTElGN0s5V0drSmlJN09JXzA?oc=5",
+        "domain": "legal500",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261201T110010Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "In Depth: After a Funding Frenzy, China’s Humanoid-Robot Makers Face a Freeze",
         "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaG5ldkNVSEhQaGxMeE9ya3hQeDQwRjJBMUVxOEcya19nOWUwM2NCbU1pUi13ZDgyZEFZYkxyaGJmbUZkWU1jNGhLcjJVQ1ViSlNraV8ycFVXQVlEaXFNaUlvZzJ1dFlpVkhxT3MyLU1VVTBaQUxoYzl2VkRNNVJydlhWYVNVX0pzT29wNXlOSWFhb2NHaWxfNFFYWGU4VkZkTGxQbWxOZUpOaDhEcjRJQ2l1QUhhUE14MVhPZnh4WjEwLWlva2d1eA?oc=5",
         "domain": "caixinglobal",
@@ -121141,12 +121150,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Nvidia CEO Jensen Huang Faces Congress: 4 National Security Issues At Stake",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdUtraTNCb0hBaC1TX0lWOEJQY25JcDhhbnpfelpXZWN0M0xxYmxlV2dVZWxWR3gzdFRIRFVocXBZdURvS0ZmV2Fab3R4Sl80NXcwcWMzYUpzRFgtM1JiYS12MnRseWhoMmVSWmV3OVItQ3Q5Q0h1bHdUY2pVeldEUQ?oc=5",
-        "domain": "yahoonewssingapore",
+        "title": "EU extends its global human rights sanctions until 2031",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNjI2aG9KaFJkZThuRnU5NXBOMURGTW1KUVRPS1I4RlBKRE9yUmpIcUtDeGU5UE84UV9JQXJaMkJHYV9uenVQMGpaMDdTVEZoNGxFa2JXMTdoeDQxTlhjcWhOc2stbFpqUUJZOWYweTlUblVQbnB2STk4SEc0bl9IUndlamRfQzRXMkVORDItNzdIZExvYmVqdnJqeE9OTEsxS0c4NU9hcw?oc=5",
+        "domain": "thebrusselstimes",
         "language": "",
         "tone": 0,
-        "seendate": "20261202T174828Z",
+        "seendate": "20261203T030218Z",
         "source": "GoogleNews"
       },
       {
@@ -121156,15 +121165,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20261205T123615Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "EU extends its global human rights sanctions until 2031",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNjI2aG9KaFJkZThuRnU5NXBOMURGTW1KUVRPS1I4RlBKRE9yUmpIcUtDeGU5UE84UV9JQXJaMkJHYV9uenVQMGpaMDdTVEZoNGxFa2JXMTdoeDQxTlhjcWhOc2stbFpqUUJZOWYweTlUblVQbnB2STk4SEc0bl9IUndlamRfQzRXMkVORDItNzdIZExvYmVqdnJqeE9OTEsxS0c4NU9hcw?oc=5",
-        "domain": "thebrusselstimes",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261203T030218Z",
         "source": "GoogleNews"
       },
       {
@@ -121183,15 +121183,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20261203T202400Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Nvidia Blackwell Rack Pledged for $14M Loan in Shanghai",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRGhWVkdvcFRxSmh4X1ZHdzlLV1FCZVpWY3lVOUZXbFRuaWJ4WFY4VGZLSnlTcE91ZHFLTnFMUVdya1I3YXREdXpYU2hlUG9rT2JxcTNkX0RnOEExTXVZUl9xcjVZRmNZcHhpWGJiR1A4QlFITmdFcFVHSnBSdlRTYnotVS1MT1g5ZHB3M0E0QWo1STdT?oc=5",
-        "domain": "shattered.io",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261130T061949Z",
         "source": "GoogleNews"
       },
       {
@@ -121222,15 +121213,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "SEC Sanctioned for Misconduct in Debt Box Crypto Case",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWm5Db3pHZ0NCLTQxakozMTVUc1pYQ2paV0pET1pCUUpKQkpMWjhYUGRmU0k3dEswajNGeHFTbkx1QTdtZDlTNmttZXpKX1NuRHJzLVRXWFBuem04dTBRd2JxcnAwc2VzbTNRN3lQemRyaWk3Q1lFN1lXT2drNnpLcE5PaFpBZFJOWktiRjBTX2VBdHB1VkJyYldjZw?oc=5",
-        "domain": "coinmarketcap",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261130T013919Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Switzerland Relaxes Arms Export Controls, but Ukraine Still Won't Benefit",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1SeWktOWEzNF83UXNYdzlvaVM4ZHpidHZINEJEb0luSVpLMHB2TlN1QzFJLUVOU3g5LTNGWl82UjBPaFRQOUt1Ni1BMlFOTF9SZURTR252RVQ?oc=5",
         "domain": "israeldefense",
@@ -121246,15 +121228,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20261130T150709Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Tether Freezes $344M in USDT After US Authorities Flag Two Wallets",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUThUOFlOMDNKTmphU1U1OHBVNHgyc2dWQmpJTGk2ZEt2a1R5X09IdlBUTnExOVViWDIyeW5UV2RlVVNJMjVKTmZldWlaMDh5VHJCclh2dWozaVhEZ2JfY2ZJcHFiNXV1cXlHOWNzUjk4Ti1HNHBNZnFGQUk1ZDNranJRZW9aRHlibE54RGtIVnY3VE9XLWhoaW9YY0pYbWNpZzVCZE55a0NOR0gxd2RUMV9Jcw?oc=5",
-        "domain": "coinmarketcap",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261203T045322Z",
         "source": "GoogleNews"
       },
       {
@@ -121282,6 +121255,15 @@
         "language": "",
         "tone": 0,
         "seendate": "20261204T181900Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Nvidia’s Jensen Huang acknowledges chip smuggling to China as senators press him on export controls",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWmVxWkdzd1pZUHNrSHFEc0swaktacU9SZUtXRFA2Q2tMcm4yZnBQd3lRT3NSRXpXeFhJV0h3YlZJZU40anU4OWxpMHpLenVzMHBhcWxxNEJCNXpGazJqQldacWJYSWFMdUFUY3V0YjNqWTVfejFfQ1ZXejRJUG4wYnB3QUpEMjR4VWxfNFJ6LWRVS3JIZkZ1NDdxSjRmQWhQLU13b1lWSFYxN0dtNUJ0WHFac2JvTk4tRDhGb0VQc0xnOXhEYUNoWUpzcGdVUGFTc09n?oc=5",
+        "domain": "journalarta",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261203T224042Z",
         "source": "GoogleNews"
       },
       {
@@ -121327,6 +121309,15 @@
         "language": "",
         "tone": 0,
         "seendate": "20261206T143944Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Nvidia Reviews Taiwan AI Shipments Amid Expanded US Export Controls",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbEt5SEUyQ1hIVU11TkFEVndyTThGZ2FIT1JNam9NYllINmUtQUFPNmRvMTZfa0g4NTRxdE5jcTF1Mm56bERwUUlBRnJzMW01bmtvNGFWWnRBb0NSR1FrU09KZlJYV0d0cEV4Yy1LN2x5QlRFNV9ZQzRjYzVlU1IyWjZuZTZHMXpG?oc=5",
+        "domain": "technetbook",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261207T002900Z",
         "source": "GoogleNews"
       }
     ]
