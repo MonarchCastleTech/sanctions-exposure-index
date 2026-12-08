@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2026-12-08T01:55:38.042460+00:00",
+    "generated": "2026-12-08T18:11:46.866935+00:00",
     "mode": "live",
     "sources": [
       "OFAC Sanctions List Service",
@@ -12,11 +12,11 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-08T01:53:51.728337+00:00",
+    "issued_at": "2026-12-08T18:10:00.385371+00:00",
     "horizon": "0-30 days",
     "classification": "sanctions-expansion-pressure-not-designation-probability",
-    "score": 31.1,
-    "level": "BASELINE",
+    "score": 47.2,
+    "level": "WATCH",
     "confidence": "HIGH",
     "confidence_score": 96.2,
     "components": [
@@ -24,18 +24,43 @@
         "id": "ofac_action_velocity",
         "label": "OFAC action velocity",
         "available": true,
-        "score": 20.0,
-        "releases_considered": 100,
-        "current_7d_designation_releases": 2,
-        "current_7d_all_releases": 2,
+        "score": 40.0,
+        "releases_considered": 98,
+        "current_7d_designation_releases": 3,
+        "current_7d_all_releases": 3,
         "prior_7d_designation_releases": 0,
         "baseline_weeks": 12,
-        "baseline_weekly_median": 4.0,
-        "anomaly_z": -0.67,
+        "baseline_weekly_median": 3.5,
+        "anomaly_z": -0.22,
         "themes": [
-          "iran"
+          "counter_narcotics",
+          "counter_terrorism",
+          "iran",
+          "russia"
         ],
         "evidence": [
+          {
+            "title": "Operation Economic Outcast Targets Major Oil Network",
+            "url": "https://home.treasury.gov/news/press-releases/sb0706/",
+            "action_title": "Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related Designations Removals",
+            "action_url": "https://ofac.treasury.gov/recent-actions/20261208",
+            "date": "2026-12-08",
+            "source": "OFAC/Treasury",
+            "posture_terms": [
+              "economic outcast",
+              "targets"
+            ],
+            "relief_terms": [
+              "removal"
+            ],
+            "themes": [
+              "counter_narcotics",
+              "counter_terrorism",
+              "iran",
+              "russia"
+            ],
+            "designation_signal": true
+          },
           {
             "title": "Treasury Announces Fourth Round of Sanctions Modernization Actions",
             "url": "https://home.treasury.gov/news/press-releases/sb0705/",
@@ -76,22 +101,22 @@
         "id": "sdn_delta_breadth",
         "label": "Exact SDN list delta",
         "available": true,
-        "score": 63.0,
-        "current_count": 19567,
-        "previous_count": 19630,
-        "added_count": 0,
-        "removed_count": 63,
+        "score": 89.5,
+        "current_count": 19600,
+        "previous_count": 19567,
+        "added_count": 35,
+        "removed_count": 2,
         "changed": true,
-        "publish_date": "2026-12-04",
-        "sha256": "af7b4957396562f575d5ad657b6260cc8bae13e1723a0239e93ccd020534f2b6",
+        "publish_date": "2026-12-07",
+        "sha256": "0cc3a63a9bd13771188cbc638ee47f2df73166ec23ae8090143a0b65f33b8c5a",
         "top_programs": [
           {
             "program": "RUSSIA-EO14024",
-            "count": 5664
+            "count": 5663
           },
           {
             "program": "SDGT",
-            "count": 2190
+            "count": 2199
           },
           {
             "program": "SDNTK",
@@ -99,7 +124,7 @@
           },
           {
             "program": "IRAN-EO13902",
-            "count": 1065
+            "count": 1089
           },
           {
             "program": "GLOMAG",
@@ -127,7 +152,7 @@
           },
           {
             "program": "SDGT] [IFSR",
-            "count": 439
+            "count": 440
           },
           {
             "program": "TCO",
@@ -137,142 +162,155 @@
         "types": [
           {
             "type": "Unspecified",
-            "count": 10116
+            "count": 10136
           },
           {
             "type": "individual",
-            "count": 7547
+            "count": 7558
           },
           {
             "type": "vessel",
-            "count": 1562
+            "count": 1564
           },
           {
             "type": "aircraft",
             "count": 342
           }
         ],
-        "added": [],
+        "added": [
+          {
+            "id": "59310",
+            "name": "SAPPHIRE MARITIME LTD",
+            "type": "",
+            "program": "IRAN-EO13902"
+          },
+          {
+            "id": "59311",
+            "name": "IVANOV, Mykhailo",
+            "type": "individual",
+            "program": "IRAN-EO13902"
+          },
+          {
+            "id": "59312",
+            "name": "HAO FAN",
+            "type": "vessel",
+            "program": "IRAN-EO13902"
+          },
+          {
+            "id": "59314",
+            "name": "POWERFUL SUPER LIMITED",
+            "type": "",
+            "program": "IRAN-EO13902"
+          },
+          {
+            "id": "59315",
+            "name": "ZINGER SHIPPING LLC FZ",
+            "type": "",
+            "program": "IRAN-EO13902"
+          },
+          {
+            "id": "59316",
+            "name": "SALUTE LEGEND",
+            "type": "vessel",
+            "program": "IRAN-EO13902"
+          },
+          {
+            "id": "59317",
+            "name": "ALLIED CHARTERING S.A.",
+            "type": "",
+            "program": "SDGT] [IFSR"
+          },
+          {
+            "id": "59318",
+            "name": "KUZNETSOV, Oleksii",
+            "type": "individual",
+            "program": "IRAN-EO13902"
+          },
+          {
+            "id": "59322",
+            "name": "ROMANOVSCAIA, Ludmila",
+            "type": "individual",
+            "program": "IRAN-EO13902"
+          },
+          {
+            "id": "59325",
+            "name": "MRK SHIPMANAGEMENT SRL",
+            "type": "",
+            "program": "IRAN-EO13902"
+          },
+          {
+            "id": "59326",
+            "name": "BARANSKYI, Viktor",
+            "type": "individual",
+            "program": "IRAN-EO13902"
+          },
+          {
+            "id": "59328",
+            "name": "EQUUS MARE SHIPPING AND TRADING CO. PTE. LTD.",
+            "type": "",
+            "program": "IRAN-EO13902"
+          },
+          {
+            "id": "59329",
+            "name": "STERGIOPOULOS, Alexandros",
+            "type": "individual",
+            "program": "SDGT"
+          },
+          {
+            "id": "59330",
+            "name": "ZOLOS SHIPPING SRL",
+            "type": "",
+            "program": "IRAN-EO13902"
+          },
+          {
+            "id": "59332",
+            "name": "SAMSON, Alina",
+            "type": "individual",
+            "program": "IRAN-EO13902"
+          },
+          {
+            "id": "59334",
+            "name": "OCEAN WIND SHIPPING LTD",
+            "type": "",
+            "program": "IRAN-EO13902"
+          },
+          {
+            "id": "59335",
+            "name": "FLOURIS, Ioannis",
+            "type": "individual",
+            "program": "SDGT"
+          },
+          {
+            "id": "59338",
+            "name": "HAMED, Karim Mohamed Osman",
+            "type": "individual",
+            "program": "SDGT"
+          },
+          {
+            "id": "59339",
+            "name": "CHRISTOFORIDI, Labrini",
+            "type": "individual",
+            "program": "SDGT"
+          },
+          {
+            "id": "59340",
+            "name": "ARADAS ENERGY FZCO",
+            "type": "",
+            "program": "SDGT"
+          }
+        ],
         "removed": [
           {
-            "id": "10001",
-            "name": "INVERSIONES MACARNIC PATINO Y CIA S.C.S.",
+            "id": "49498",
+            "name": "3NOD DIGITAL HONG KONG LIMITED",
             "type": "",
-            "program": "SDNT"
+            "program": "RUSSIA-EO14024"
           },
           {
-            "id": "10003",
-            "name": "GOMEZ MARIN LTDA.",
+            "id": "58739",
+            "name": "DISTRIBUIDORA Y COMERCIALIZADORA ATAF",
             "type": "",
-            "program": "SDNT"
-          },
-          {
-            "id": "10004",
-            "name": "GAVIOTAS LTDA.",
-            "type": "",
-            "program": "SDNT"
-          },
-          {
-            "id": "10369",
-            "name": "AZZA AIR TRANSPORT COMPANY LTD.",
-            "type": "",
-            "program": "DARFUR"
-          },
-          {
-            "id": "10899",
-            "name": "BELTRAN LEYVA, Marcos Arturo",
-            "type": "individual",
-            "program": "SDNTK"
-          },
-          {
-            "id": "11530",
-            "name": "CARDENAS GUILLEN, Ezequiel",
-            "type": "individual",
-            "program": "SDNTK"
-          },
-          {
-            "id": "11700",
-            "name": "CONTRERAS NOVOA, Hector",
-            "type": "individual",
-            "program": "SDNTK"
-          },
-          {
-            "id": "11726",
-            "name": "BELTRAN LEYVA, Hector",
-            "type": "individual",
-            "program": "SDNTK"
-          },
-          {
-            "id": "11833",
-            "name": "GUERRERO CASTILLO, Pedro Oliveiro",
-            "type": "individual",
-            "program": "SDNTK"
-          },
-          {
-            "id": "11868",
-            "name": "EJERCITO REVOLUCIONARIO POPULAR ANTITERRORISTA DE COLOMBIA",
-            "type": "",
-            "program": "SDNTK"
-          },
-          {
-            "id": "11920",
-            "name": "PENA MENDOZA, Sergio",
-            "type": "individual",
-            "program": "SDNTK"
-          },
-          {
-            "id": "11926",
-            "name": "CASTREJON PENA, Victor Nazario",
-            "type": "individual",
-            "program": "SDNTK"
-          },
-          {
-            "id": "11948",
-            "name": "REYES ENRIQUEZ, Luis",
-            "type": "individual",
-            "program": "SDNTK"
-          },
-          {
-            "id": "12309",
-            "name": "ALVAREZ ZEPEDA, Alfredo",
-            "type": "individual",
-            "program": "SDNTK"
-          },
-          {
-            "id": "12416",
-            "name": "MOLANO TORRES, Deysi Yamile",
-            "type": "individual",
-            "program": "SDNTK"
-          },
-          {
-            "id": "12423",
-            "name": "DORIA CASTILLO, Danit Dario",
-            "type": "individual",
-            "program": "SDNTK"
-          },
-          {
-            "id": "12440",
-            "name": "INVERSIONES MINERAS H.D. EMPRESA UNIPERSONAL",
-            "type": "",
-            "program": "SDNTK"
-          },
-          {
-            "id": "12487",
-            "name": "RODRIGUEZ OLIVERA, Miguel",
-            "type": "individual",
-            "program": "SDNTK"
-          },
-          {
-            "id": "12751",
-            "name": "TORRES FELIX, Manuel",
-            "type": "individual",
-            "program": "SDNTK"
-          },
-          {
-            "id": "13367",
-            "name": "ABD EL-RAHMAN, Suhayl Salim",
-            "type": "individual",
-            "program": "SOMALIA"
+            "program": "SDGT] [ILLICIT-DRUGS-EO14059"
           }
         ],
         "retained": false
@@ -281,14 +319,36 @@
         "id": "official_posture_shift",
         "label": "Official coercive-language shift",
         "available": true,
-        "score": 26.0,
-        "current_7d_releases": 2,
-        "current_weighted_term_rate": 2.75,
+        "score": 41.3,
+        "current_7d_releases": 3,
+        "current_weighted_term_rate": 3.333,
         "baseline_weeks": 11,
-        "anomaly_z": 0.78,
-        "matched_release_count": 2,
-        "relief_release_count": 1,
+        "anomaly_z": 2.16,
+        "matched_release_count": 3,
+        "relief_release_count": 2,
         "evidence": [
+          {
+            "title": "Operation Economic Outcast Targets Major Oil Network",
+            "url": "https://home.treasury.gov/news/press-releases/sb0706/",
+            "action_title": "Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related Designations Removals",
+            "action_url": "https://ofac.treasury.gov/recent-actions/20261208",
+            "date": "2026-12-08",
+            "source": "OFAC/Treasury",
+            "posture_terms": [
+              "economic outcast",
+              "targets"
+            ],
+            "relief_terms": [
+              "removal"
+            ],
+            "themes": [
+              "counter_narcotics",
+              "counter_terrorism",
+              "iran",
+              "russia"
+            ],
+            "designation_signal": true
+          },
           {
             "title": "Treasury Announces Fourth Round of Sanctions Modernization Actions",
             "url": "https://home.treasury.gov/news/press-releases/sb0705/",
@@ -395,7 +455,9 @@
     "concurrence": {
       "active": false,
       "official_components": [
-        "sdn_delta_breadth"
+        "ofac_action_velocity",
+        "sdn_delta_breadth",
+        "official_posture_shift"
       ],
       "market_component_elevated": false,
       "score_bonus": 0.0
@@ -404,23 +466,26 @@
       {
         "id": "sdn_delta_breadth",
         "title": "Exact SDN list delta",
-        "score": 63.0,
-        "level": "ELEVATED",
+        "score": 89.5,
+        "level": "SEVERE",
         "why": "The official SDN file changed materially since the previous accepted snapshot."
+      },
+      {
+        "id": "official_posture_shift",
+        "title": "Official coercive-language shift",
+        "score": 41.3,
+        "level": "WATCH",
+        "why": "Coercive language in official OFAC-linked release titles shifted above its recent baseline."
+      },
+      {
+        "id": "ofac_action_velocity",
+        "title": "OFAC action velocity",
+        "score": 40.0,
+        "level": "WATCH",
+        "why": "Official designation-linked releases are elevated against prior weekly activity."
       }
     ],
     "history": [
-      {
-        "timestamp": "2026-10-01T22:37:59.129302+00:00",
-        "score": 54.8,
-        "level": "WATCH",
-        "components": {
-          "ofac_action_velocity": 77.9,
-          "sdn_delta_breadth": 77.5,
-          "official_posture_shift": 28.4,
-          "energy_market_dislocation": 24.9
-        }
-      },
       {
         "timestamp": "2026-10-02T05:29:10.583946+00:00",
         "score": 41.1,
@@ -2389,11 +2454,22 @@
           "official_posture_shift": 26.0,
           "energy_market_dislocation": 24.9
         }
+      },
+      {
+        "timestamp": "2026-12-08T18:10:00.385371+00:00",
+        "score": 47.2,
+        "level": "WATCH",
+        "components": {
+          "ofac_action_velocity": 40.0,
+          "sdn_delta_breadth": 89.5,
+          "official_posture_shift": 41.3,
+          "energy_market_dislocation": 24.9
+        }
       }
     ],
     "data_health": {
-      "sdn_entries": 19567,
-      "ofac_releases": 100,
+      "sdn_entries": 19600,
+      "ofac_releases": 98,
       "market_series_available": 2,
       "available_components": 4,
       "retained_components": [
@@ -2453,17 +2529,17 @@
   "stats": [
     {
       "label": "Expansion Pressure",
-      "value": "31.1/100",
-      "delta": "BASELINE"
+      "value": "47.2/100",
+      "delta": "WATCH"
     },
     {
       "label": "Official SDN Entries",
-      "value": "19,567",
-      "delta": "+0 since accepted snapshot"
+      "value": "19,600",
+      "delta": "+35 since accepted snapshot"
     },
     {
       "label": "Official Releases",
-      "value": "100",
+      "value": "98",
       "delta": "rolling official baseline"
     },
     {
@@ -2474,9 +2550,9 @@
   ],
   "live_data": {
     "ofac_sdn": {
-      "publish_date": "2026-12-04",
-      "sha256": "af7b4957396562f575d5ad657b6260cc8bae13e1723a0239e93ccd020534f2b6",
-      "count": 19567,
+      "publish_date": "2026-12-07",
+      "sha256": "0cc3a63a9bd13771188cbc638ee47f2df73166ec23ae8090143a0b65f33b8c5a",
+      "count": 19600,
       "entries": [
         {
           "id": "36",
@@ -87949,12 +88025,6 @@
           "program": "RUSSIA-EO14024"
         },
         {
-          "id": "49498",
-          "name": "3NOD DIGITAL HONG KONG LIMITED",
-          "type": "",
-          "program": "RUSSIA-EO14024"
-        },
-        {
           "id": "49499",
           "name": "BEIJING DEEPCOOL INDUSTRIES CO LTD",
           "type": "",
@@ -118549,12 +118619,6 @@
           "program": "SDGT] [ILLICIT-DRUGS-EO14059"
         },
         {
-          "id": "58739",
-          "name": "DISTRIBUIDORA Y COMERCIALIZADORA ATAF",
-          "type": "",
-          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
-        },
-        {
           "id": "58740",
           "name": "PUBLICIDAD E IMAGEN INTEGRAL ENLA-C, S. DE R.L. DE C.V.",
           "type": "",
@@ -119879,12 +119943,230 @@
           "name": "SERVATI, Mohammadhossein",
           "type": "individual",
           "program": "SDGT] [IFSR"
+        },
+        {
+          "id": "59310",
+          "name": "SAPPHIRE MARITIME LTD",
+          "type": "",
+          "program": "IRAN-EO13902"
+        },
+        {
+          "id": "59311",
+          "name": "IVANOV, Mykhailo",
+          "type": "individual",
+          "program": "IRAN-EO13902"
+        },
+        {
+          "id": "59312",
+          "name": "HAO FAN",
+          "type": "vessel",
+          "program": "IRAN-EO13902"
+        },
+        {
+          "id": "59314",
+          "name": "POWERFUL SUPER LIMITED",
+          "type": "",
+          "program": "IRAN-EO13902"
+        },
+        {
+          "id": "59315",
+          "name": "ZINGER SHIPPING LLC FZ",
+          "type": "",
+          "program": "IRAN-EO13902"
+        },
+        {
+          "id": "59316",
+          "name": "SALUTE LEGEND",
+          "type": "vessel",
+          "program": "IRAN-EO13902"
+        },
+        {
+          "id": "59317",
+          "name": "ALLIED CHARTERING S.A.",
+          "type": "",
+          "program": "SDGT] [IFSR"
+        },
+        {
+          "id": "59318",
+          "name": "KUZNETSOV, Oleksii",
+          "type": "individual",
+          "program": "IRAN-EO13902"
+        },
+        {
+          "id": "59322",
+          "name": "ROMANOVSCAIA, Ludmila",
+          "type": "individual",
+          "program": "IRAN-EO13902"
+        },
+        {
+          "id": "59325",
+          "name": "MRK SHIPMANAGEMENT SRL",
+          "type": "",
+          "program": "IRAN-EO13902"
+        },
+        {
+          "id": "59326",
+          "name": "BARANSKYI, Viktor",
+          "type": "individual",
+          "program": "IRAN-EO13902"
+        },
+        {
+          "id": "59328",
+          "name": "EQUUS MARE SHIPPING AND TRADING CO. PTE. LTD.",
+          "type": "",
+          "program": "IRAN-EO13902"
+        },
+        {
+          "id": "59329",
+          "name": "STERGIOPOULOS, Alexandros",
+          "type": "individual",
+          "program": "SDGT"
+        },
+        {
+          "id": "59330",
+          "name": "ZOLOS SHIPPING SRL",
+          "type": "",
+          "program": "IRAN-EO13902"
+        },
+        {
+          "id": "59332",
+          "name": "SAMSON, Alina",
+          "type": "individual",
+          "program": "IRAN-EO13902"
+        },
+        {
+          "id": "59334",
+          "name": "OCEAN WIND SHIPPING LTD",
+          "type": "",
+          "program": "IRAN-EO13902"
+        },
+        {
+          "id": "59335",
+          "name": "FLOURIS, Ioannis",
+          "type": "individual",
+          "program": "SDGT"
+        },
+        {
+          "id": "59338",
+          "name": "HAMED, Karim Mohamed Osman",
+          "type": "individual",
+          "program": "SDGT"
+        },
+        {
+          "id": "59339",
+          "name": "CHRISTOFORIDI, Labrini",
+          "type": "individual",
+          "program": "SDGT"
+        },
+        {
+          "id": "59340",
+          "name": "ARADAS ENERGY FZCO",
+          "type": "",
+          "program": "SDGT"
+        },
+        {
+          "id": "59341",
+          "name": "AMSTRAD MARITIME LP",
+          "type": "",
+          "program": "IRAN-EO13902"
+        },
+        {
+          "id": "59342",
+          "name": "IALAIA, Ariadne",
+          "type": "individual",
+          "program": "SDGT"
+        },
+        {
+          "id": "59343",
+          "name": "DOMINION SHIP SERVICES LP",
+          "type": "",
+          "program": "IRAN-EO13902"
+        },
+        {
+          "id": "59344",
+          "name": "EVERLOADING LP",
+          "type": "",
+          "program": "IRAN-EO13902"
+        },
+        {
+          "id": "59345",
+          "name": "OLIMA SHIP SERVICES LP",
+          "type": "",
+          "program": "IRAN-EO13902"
+        },
+        {
+          "id": "59346",
+          "name": "AVERIN, Kirill Vladimirovich",
+          "type": "individual",
+          "program": "SDGT"
+        },
+        {
+          "id": "59347",
+          "name": "PORTO SHIPPING LP",
+          "type": "",
+          "program": "IRAN-EO13902"
+        },
+        {
+          "id": "59348",
+          "name": "PROGRESSIVE TANKERS LP",
+          "type": "",
+          "program": "IRAN-EO13902"
+        },
+        {
+          "id": "59350",
+          "name": "SELMA SHIPPING LP",
+          "type": "",
+          "program": "IRAN-EO13902"
+        },
+        {
+          "id": "59351",
+          "name": "NAEMA TRADING LP",
+          "type": "",
+          "program": "IRAN-EO13902"
+        },
+        {
+          "id": "59354",
+          "name": "VICTORIA SHIPPING VENTURES LLC FZ",
+          "type": "",
+          "program": "SDGT"
+        },
+        {
+          "id": "59355",
+          "name": "AMSTRAD MARITIME CO., LIMITED",
+          "type": "",
+          "program": "IRAN-EO13902"
+        },
+        {
+          "id": "59356",
+          "name": "SYNC SOLUTION, SRL",
+          "type": "",
+          "program": "IRAN-EO13902"
+        },
+        {
+          "id": "59357",
+          "name": "BUREVESTMARIN LLC",
+          "type": "",
+          "program": "SDGT"
+        },
+        {
+          "id": "59359",
+          "name": "LAKAN PRISON",
+          "type": "",
+          "program": "CAATSA - IRAN"
         }
       ],
       "cached": false
     },
     "ofac_releases": {
       "releases": [
+        {
+          "title": "Operation Economic Outcast Targets Major Oil Network",
+          "url": "https://home.treasury.gov/news/press-releases/sb0706/",
+          "action_title": "Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related Designations Removals",
+          "action_url": "https://ofac.treasury.gov/recent-actions/20261208",
+          "date": "2026-12-08",
+          "source": "OFAC/Treasury"
+        },
         {
           "title": "Treasury Announces Fourth Round of Sanctions Modernization Actions",
           "url": "https://home.treasury.gov/news/press-releases/sb0705/",
@@ -119990,16 +120272,16 @@
           "source": "OFAC/Treasury"
         },
         {
-          "title": "Treasury Targets Global Scam Networks and the Corporate Infrastructure That Enables Them",
-          "url": "https://home.treasury.gov/news/press-releases/sb0683/",
+          "title": "Further Sanctions on the Cuban Regime's Foreign Military Support and Illicit Revenue Networks",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/further-sanctions-on-the-cuban-regimes-foreign-military-support-and-illicit-revenue-networks-fact-sheet/",
           "action_title": "Cyber-related and Transnational Criminal Organizations Designations; Cuba Designations; Publication of Cuba-related Determination",
           "action_url": "https://ofac.treasury.gov/recent-actions/20261105",
           "date": "2026-11-05",
           "source": "OFAC/Treasury"
         },
         {
-          "title": "Further Sanctions on the Cuban Regime's Foreign Military Support and Illicit Revenue Networks",
-          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/further-sanctions-on-the-cuban-regimes-foreign-military-support-and-illicit-revenue-networks-fact-sheet/",
+          "title": "Treasury Targets Global Scam Networks and the Corporate Infrastructure That Enables Them",
+          "url": "https://home.treasury.gov/news/press-releases/sb0683/",
           "action_title": "Cyber-related and Transnational Criminal Organizations Designations; Cuba Designations; Publication of Cuba-related Determination",
           "action_url": "https://ofac.treasury.gov/recent-actions/20261105",
           "date": "2026-11-05",
@@ -120062,8 +120344,8 @@
           "source": "OFAC/Treasury"
         },
         {
-          "title": "Operation Economic Outcast Targets Iran’s International Financial Networks and Shadow Banking Architecture",
-          "url": "https://home.treasury.gov/news/press-releases/sb0660/",
+          "title": "Sanctioning Cuban State-Owned Banco Internacional de Comercio, S.A. (BICSA)",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/10/sanctioning-cuban-state-owned-banco-internacional-de-comercio-s-a-bicsa/",
           "action_title": "Iran-related Designations; Cuba Designation; Issuance of New and Amended General Licenses and Frequently Asked Questions",
           "action_url": "https://ofac.treasury.gov/recent-actions/20261015",
           "date": "2026-10-15",
@@ -120072,14 +120354,6 @@
         {
           "title": "Operation Economic Outcast Targets Iranian Regime’s Abuse of Religious Charity Networks",
           "url": "https://home.treasury.gov/news/press-releases/sb0661/",
-          "action_title": "Iran-related Designations; Cuba Designation; Issuance of New and Amended General Licenses and Frequently Asked Questions",
-          "action_url": "https://ofac.treasury.gov/recent-actions/20261015",
-          "date": "2026-10-15",
-          "source": "OFAC/Treasury"
-        },
-        {
-          "title": "Sanctioning Cuban State-Owned Banco Internacional de Comercio, S.A. (BICSA)",
-          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/10/sanctioning-cuban-state-owned-banco-internacional-de-comercio-s-a-bicsa/",
           "action_title": "Iran-related Designations; Cuba Designation; Issuance of New and Amended General Licenses and Frequently Asked Questions",
           "action_url": "https://ofac.treasury.gov/recent-actions/20261015",
           "date": "2026-10-15",
@@ -120238,16 +120512,16 @@
           "source": "OFAC/Treasury"
         },
         {
-          "title": "Treasury Cracks Down on Transnational Criminal Organization Behind Cyber Scam Operations Targeting Americans",
-          "url": "https://home.treasury.gov/news/press-releases/sb0624/",
+          "title": "Terrorist Designation of Los Tiguerones",
+          "url": "https://www.state.gov/releases/office-of-the-spokesperson/2026/09/terrorist-designation-of-los-tiguerones/",
           "action_title": "Transnational Criminal Organizations Designations; Counter Terrorism Designation; Issuance of New and Amended Frequently Asked Questions",
           "action_url": "https://ofac.treasury.gov/recent-actions/20260909",
           "date": "2026-09-09",
           "source": "OFAC/Treasury"
         },
         {
-          "title": "Terrorist Designation of Los Tiguerones",
-          "url": "https://www.state.gov/releases/office-of-the-spokesperson/2026/09/terrorist-designation-of-los-tiguerones/",
+          "title": "Treasury Cracks Down on Transnational Criminal Organization Behind Cyber Scam Operations Targeting Americans",
+          "url": "https://home.treasury.gov/news/press-releases/sb0624/",
           "action_title": "Transnational Criminal Organizations Designations; Counter Terrorism Designation; Issuance of New and Amended Frequently Asked Questions",
           "action_url": "https://ofac.treasury.gov/recent-actions/20260909",
           "date": "2026-09-09",
@@ -120406,8 +120680,8 @@
           "source": "OFAC/Treasury"
         },
         {
-          "title": "CHART - CJNG-Linked Networks - July 2026",
-          "url": "https://ofac.treasury.gov/media/936616/download?inline",
+          "title": "Treasury Disrupts Muslim Brotherhood and Hamas Financial Networks",
+          "url": "https://home.treasury.gov/news/press-releases/sb0572",
           "action_title": "Counter Terrorism Designations; Counter Narcotics Designations; Cuba Designations; Belarus-related Designation Removal; Issuance of Cuba-related General Licenses",
           "action_url": "https://ofac.treasury.gov/recent-actions/20260723",
           "date": "2026-07-23",
@@ -120422,8 +120696,8 @@
           "source": "OFAC/Treasury"
         },
         {
-          "title": "Treasury Disrupts Muslim Brotherhood and Hamas Financial Networks",
-          "url": "https://home.treasury.gov/news/press-releases/sb0572",
+          "title": "CHART - CJNG-Linked Networks - July 2026",
+          "url": "https://ofac.treasury.gov/media/936616/download?inline",
           "action_title": "Counter Terrorism Designations; Counter Narcotics Designations; Cuba Designations; Belarus-related Designation Removal; Issuance of Cuba-related General Licenses",
           "action_url": "https://ofac.treasury.gov/recent-actions/20260723",
           "date": "2026-07-23",
@@ -120472,14 +120746,6 @@
         {
           "title": "Treasury Sanctions Malware and Infrastructure Providers Supporting Ransomware Attacks Against Americans",
           "url": "https://home.treasury.gov/news/press-releases/sb0559",
-          "action_title": "Cyber-related Designations; Cuba Designations; Issuance of Cuba-related Frequently Asked Question",
-          "action_url": "https://ofac.treasury.gov/recent-actions/20260713",
-          "date": "2026-07-13",
-          "source": "OFAC/Treasury"
-        },
-        {
-          "title": "Further Sanctions on the Cuban Regime’s Sources of Funding and Tools of Oppression",
-          "url": "https://www.state.gov/releases/office-of-the-spokesperson/2026/07/further-sanctions-on-the-cuban-regimes-sources-of-funding-and-tools-of-oppression/",
           "action_title": "Cyber-related Designations; Cuba Designations; Issuance of Cuba-related Frequently Asked Question",
           "action_url": "https://ofac.treasury.gov/recent-actions/20260713",
           "date": "2026-07-13",
@@ -120606,16 +120872,16 @@
           "source": "OFAC/Treasury"
         },
         {
-          "title": "Economic Fury Targets Iran’s Largest Digital Asset Exchange for Terror Finance and Sanctions Evasion",
-          "url": "https://home.treasury.gov/news/press-releases/sb0519",
+          "title": "Treasury Sanctions Rebel Commanders Driving Conflict in the Democratic Republic of the Congo",
+          "url": "https://home.treasury.gov/news/press-releases/sb0518",
           "action_title": "Counter Terrorism and Iran-related Designations; Democratic Republic of the Congo-related Designations; Issuance of Iran-related Frequently Asked Question",
           "action_url": "https://ofac.treasury.gov/recent-actions/20260602",
           "date": "2026-06-02",
           "source": "OFAC/Treasury"
         },
         {
-          "title": "Treasury Sanctions Rebel Commanders Driving Conflict in the Democratic Republic of the Congo",
-          "url": "https://home.treasury.gov/news/press-releases/sb0518",
+          "title": "Economic Fury Targets Iran’s Largest Digital Asset Exchange for Terror Finance and Sanctions Evasion",
+          "url": "https://home.treasury.gov/news/press-releases/sb0519",
           "action_title": "Counter Terrorism and Iran-related Designations; Democratic Republic of the Congo-related Designations; Issuance of Iran-related Frequently Asked Question",
           "action_url": "https://ofac.treasury.gov/recent-actions/20260602",
           "date": "2026-06-02",
@@ -120676,14 +120942,6 @@
           "action_url": "https://ofac.treasury.gov/recent-actions/20260519",
           "date": "2026-05-19",
           "source": "OFAC/Treasury"
-        },
-        {
-          "title": "Economic Fury Ramps Up Pressure on Iran’s Islamic Revolutionary Guard Corps Oil Operations",
-          "url": "https://home.treasury.gov/news/press-releases/sb0498",
-          "action_title": "Counter Terrorism Designations; Iran-related Designations",
-          "action_url": "https://ofac.treasury.gov/recent-actions/20260511",
-          "date": "2026-05-11",
-          "source": "OFAC/Treasury"
         }
       ],
       "pages": 4,
@@ -120691,21 +120949,12 @@
     },
     "news_articles": [
       {
-        "title": "Human Rights: Council renews EU sanctions regime for five years",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYk5lODROTUNJYVNfT3BLd3pQMGZYN01ZTk5Fa1lFVlVlUGg2WEVNZXRlVUpjU1V2OTUwdzBKRHNrR1hjZjBIQVB4RWVJdlc4OUF4Y3dFLWdEclIyTDJkRzZXbUJnczdzMGtDR2pFQkNlNFY3Mm1LbUR4SzNjLUt3QlM2WU9mQ1RFR1VhemNMTjVVVzlrMHlaeHcybTZvMUV3em1naERIYUNMQzItRG9LRUNZZXM1THptRHE0d0x2dDBva3dRMnVxRmhR?oc=5",
-        "domain": "councileuropeanunion",
+        "title": "US Agencies Issue China Business Advisory on Risks Arising from Recent State Council Decrees",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb1h5LXdaZTVCNjdxRnpKVEwtNnd5Zi1BdjN4aG9yWk90UXMxeWZScmlfOGxvZEtwNl9mNzBvVHdZX21MZk1xdnlNeHk2MG4xM1Z6N2xSa0g4QV9OSExLRllRM05KWjQ3aUE0bGoxQTBadjdhXzRoVEpMZjRnOEg5UGlIMzdhMmZJU0JJeUE2bmU1QlhPOHlLaDd5dmQ3TTRieXNXeFVOOTFPVWNYQjZNcmxTNTFzNlZsdk9OdGN1MGpGVFZRZENPOEJ6WGxzQQ?oc=5",
+        "domain": "globalsanctionsandexportcontrolsblog",
         "language": "",
         "tone": 0,
-        "seendate": "20261201T145815Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "US Chip Export Rules Hit Taiwan Suppliers (2026)",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYkxaZzFtcnNQM2cwTXRjcEszS3o5YnVmb3VzbkRza0Z4RHNYcjdYbTJoVlM5U3ZTYjgtM2l2ZUs0UWE0V185a1dTck1lNjhpQi1tU1RWTEJ6STA0bXU5MjIxS3F6OWRNMENnVFM2eVQ4SjVJamQ0ZTJJa3FHMjhaN3k1MjY?oc=5",
-        "domain": "casrai",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261203T004523Z",
+        "seendate": "20261208T160233Z",
         "source": "GoogleNews"
       },
       {
@@ -120718,6 +120967,15 @@
         "source": "GoogleNews"
       },
       {
+        "title": "US Chip Export Rules Hit Taiwan Suppliers (2026)",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYkxaZzFtcnNQM2cwTXRjcEszS3o5YnVmb3VzbkRza0Z4RHNYcjdYbTJoVlM5U3ZTYjgtM2l2ZUs0UWE0V185a1dTck1lNjhpQi1tU1RWTEJ6STA0bXU5MjIxS3F6OWRNMENnVFM2eVQ4SjVJamQ0ZTJJa3FHMjhaN3k1MjY?oc=5",
+        "domain": "casrai",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261203T004523Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "United Kingdom Imposes Next Round Of Trade Restrictions On Russia And Belarus",
         "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNT2VMMUhGaEpDc1B2SFVGSXJiUi1Ea2VfQ1E2SEZGN1B2c2owWmFzLUJoX25VMlpHUGE5RDVJVkE4ZTFYVEN4MzFGUXlwWnFLd1ZWQ3FSYVJRRGw0VkEzaERLSFFTdVFUVElFRi11YllkRFN6QUppT1Z5cV9jQnVDSWEtV2VwaXdJbzQ5QUcyZU9SWmZOS2xYTV9VcEFKdFFUc3U5RFBYRmU4M1ZfWU50S1dOT2s2Yjh0eDdQVkYwN3g4RlY0bXhWUk5FQl9Sdjk4TE9GRWtjTQ?oc=5",
         "domain": "legal500",
@@ -120727,12 +120985,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "The China syndrome threatens America’s AI lead even with chip controls",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWWpNSFRuc0ZBaHZUVmk4djJSMzQ0bUc1STd3bzhMcUJ3UzgtbVotUWdnYlA0WU1pb0JPTTRkYWc5Vm5wbUFCeHg4bG1IdHNubDlTY3laTnpTN190T2F3bmtzbnEzdHMtZ3BLM3JCLXFzTHQ1QV9rblV2b2RUTnlha2g2Y2FJMTJQRFBSNw?oc=5",
-        "domain": "fortune",
+        "title": "Sanctions Fortnightly Summary: 23 November – 6 December 2026",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSFpMS3k5TmZrZGFEaUZoY0VHZElfTUJvMUNYOHBvLXRZVE0yeEN1Z2phTXo0ZEhlQTUtS3FncFF2NGNkUkFfWEJJWjJ2TDBHZkhPVkRTLWFtMkJ1dm9VYjNTVHBOYkx5NWFOVlFKQjdkS041ampBOFQ4VEEtMjY3djkyOF9ZUWpZSThLczhjaw?oc=5",
+        "domain": "bclsolicitors",
         "language": "",
         "tone": 0,
-        "seendate": "20261201T173000Z",
+        "seendate": "20261206T080000Z",
         "source": "GoogleNews"
       },
       {
@@ -120754,12 +121012,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "US China Business Advisory: Export Control Risks",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQY0pVRnpZN2FkNTRhdXRWaTlTUlVJNmlkemRKSWNmRW9CX3pobGZ0ZUJDZTAxTlVOTTFXenhIbGMtUlVWTTEzc0ZreVNaNXlnNDhJbTVYODB4cHE0OEJFVlVTdWpfTjg4UEhOTnVnaWl1eUhsdDFNUVd1aFRCMjlFcHJPTUgwTTJRTk12YmtZdmFpbzYxN1RYM0VmNHk1QQ?oc=5",
-        "domain": "casrai",
+        "title": "U.K. Fines School Over Russia Sanctions Breach",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRHh4VFByUEpNMU5IY01iYUo2TjhGNUtkT2pnSEZjYzlPTzExdDJULWgzek0yU192OXI1cEM4eE05STRrdEtSaDVfRXh0QklYNXdGd2s1Wng5eFQ4dVVHMXphR2RxTV85cUdCRW1wcExDZXZ5TFJkbnVubmlOd1pFWWM4YzduVi1fVUE?oc=5",
+        "domain": "wsj",
         "language": "",
         "tone": 0,
-        "seendate": "20261201T070022Z",
+        "seendate": "20261208T155000Z",
         "source": "GoogleNews"
       },
       {
@@ -120781,21 +121039,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "US–China Relations: What to Expect Over the Next 90 Days",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZzNRT1EtdkFZbi1GRjFJb3k2LWRJVFltZ01qZE10M1hQZnhkMUgxcTZZZDd2dEdEa1licmlxTGRPUXFSR05KMG1qbW5TV1hVVTFnSENiOFZ6TWlUQkphSFF0a0lORlhJQnBUdnZJeTU2SGpqczJUUkQ0WGp3LTc4RjU0YmFmRXhzdkEtTmdkZWZHSGIzNmhaa29R?oc=5",
-        "domain": "moderndiplomacy",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261206T230022Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "UK Sanctions Firms Behind Russia’s Starlink Rival Rassvet",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ05LeHpwSVVjb2NxUmpLQzVsVFlYd21KRlRhbFJjVGE4UENGTUN3ZTBCTldvZlMwTTU0ZzYxS0FlSS15QmdqOC1fRWZZNFpJcWhPSXg0cklOeEhnSnZPUFZtdzYxRllIZnlFWHRkNVFDNnRSWUhsbjdPODBlUi1rczA4STZ6cExEeTlGTzN0UDJlUDcwOGxNMGI4d9IBoAFBVV95cUxPb2VSRVU3c2lfRlpnbkg4NEpBR0xRQnhzMXY0cTFPYkNXN01mZXhac0x2Vk5TQXRvS1lRSXFuZUpaZXFBbzRxZzFIU3o1cXoza2VnS2g1dVNHdEpISGZlazhia3NDRzVTS3ljVVg5U1dkdHoxMG1JYW1SMGNfYk5ma3VXUzBacC1tcUlPcGloaUdvS2Zpejg2YzhvazhFajk5?oc=5",
         "domain": "thedefensepost",
         "language": "",
         "tone": 0,
         "seendate": "20261202T181035Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "US–China Relations: What to Expect Over the Next 90 Days",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZzNRT1EtdkFZbi1GRjFJb3k2LWRJVFltZ01qZE10M1hQZnhkMUgxcTZZZDd2dEdEa1licmlxTGRPUXFSR05KMG1qbW5TV1hVVTFnSENiOFZ6TWlUQkphSFF0a0lORlhJQnBUdnZJeTU2SGpqczJUUkQ0WGp3LTc4RjU0YmFmRXhzdkEtTmdkZWZHSGIzNmhaa29R?oc=5",
+        "domain": "moderndiplomacy",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261206T230022Z",
         "source": "GoogleNews"
       },
       {
@@ -120817,30 +121075,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Why Tighter Chip Export Controls Put Taiwan In A Tough Spot",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcXF1Q2w4Q1lYYTZmYVpwc0N2MTREdzZWUUZYb2FqTkctRFNnOThTUnhuTEZ2eDBLT2YzTnRWTDRGN3QwVzh5SkdZb0tTRFpvWGphRTdaNHY5TkhGc0dZYkc5aTZURWd5bXZwTTNONzdja3IyNUdDRGpwbGdtSERIcw?oc=5",
-        "domain": "news.google.com",
+        "title": "UK private school fined nearly £150k for breaching Russia sanctions",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPem10NVh3aUYtYVQ5R3l0b1RnWGNQRTByLWxoSUI4LVVPN3JqQ3MtZXZKX1ZfOGN0cHhacmRWb2dCSHZTalduY1N5Z05YZWIxZlRWOXdfb1RjV1RpV2Y2ZkZvMV9idW9LcVBKSWVsYWF0Z09POW4zZEpXamxWREQxdVNxaksxLWppY3FoLUZtSlNqZ3Rlc0Utc1FxOVFGWnRL?oc=5",
+        "domain": "politico.eu",
         "language": "",
         "tone": 0,
-        "seendate": "20261207T120055Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Weekly Sanctions Update: December 1, 2026",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdEZLb1pzMkN2cmZ2VjMzRThBTGZBMTRRZlhhd1M2Yk1fWGdhanFHcV9mdTdlUVl2S1Nfd2pVenJmbHBTNlVrMkFqX3BacV94b00yeGcwX3ZRSUxDSGZuS1BXMjRBaVBidm9aUXBXM1phaGc0RjdlNDhJX2tEQmwzdjQ3UGxsV1QyaXI3XzI1dzVrS1VwOUNSaU5kS0dvc2xCUmpYdUh2M1liOG5lb2c?oc=5",
-        "domain": "legal500",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261201T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "US Export Rule Stalls Shipments: Progate November Revenue Drops Nearly 40%, First 11 Months Still a Record High for the Period",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zRkZWT0hSNl9fNUtuN1FmaXd5LVpuaDk2eDVQdm9CZHhqdHJTMXdkclZLNGtCME5UR3RCTEpOYThuLUpzb3JwR2JCY1p1QkVmbjl2NlFqN3RHd2haVS1kYW9rYmtvUmdRMjI1bVYzaDBxaDVBZGc?oc=5",
-        "domain": "biggofinance",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261207T093500Z",
+        "seendate": "20261208T145200Z",
         "source": "GoogleNews"
       },
       {
@@ -120850,6 +121090,15 @@
         "language": "",
         "tone": 0,
         "seendate": "20261202T115728Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "US Export Rule Stalls Shipments: Progate November Revenue Drops Nearly 40%, First 11 Months Still a Record High for the Period",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zRkZWT0hSNl9fNUtuN1FmaXd5LVpuaDk2eDVQdm9CZHhqdHJTMXdkclZLNGtCME5UR3RCTEpOYThuLUpzb3JwR2JCY1p1QkVmbjl2NlFqN3RHd2haVS1kYW9rYmtvUmdRMjI1bVYzaDBxaDVBZGc?oc=5",
+        "domain": "biggofinance",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261207T093500Z",
         "source": "GoogleNews"
       },
       {
@@ -120880,12 +121129,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Business And Trade",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNXzVDRFJNRGJQeldUblhCTlBQdGZfd3JEZ2hIbHFPYnloQUE3cG9faExlZW5jVlNqRVM0UUdjbEFCVlpaS3JPcGRhcm5sQmNEYWhma2Vmc3JfZEdZZzdQSHJMa05BazlzdDF6SFRJaW42aTQ0NmRZQlpJa2hlU3R0bGFRTElGN0s5V0drSmlJN09JXzA?oc=5",
-        "domain": "legal500",
+        "title": "Frozen Blue Shark Suppliers, Export Data & Price Trends | Global Market Overview 2026",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GbHpYazhSc2pEc1NYR005WjhwaGFyTmJjRU9ETXFpbnpFUjVacXBkakkyOFR3UkdRMDBfdzdXeVJsSnpUTlpHWG01Rk5aLVBkdGlWb1hzbDZGY2dIcW5QMTJSMWJWcG8?oc=5",
+        "domain": "tridge",
         "language": "",
         "tone": 0,
-        "seendate": "20261201T110010Z",
+        "seendate": "20261205T080000Z",
         "source": "GoogleNews"
       },
       {
@@ -120898,15 +121147,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Q11: Will Freeports Simply Cause Businesses To Relocate From Other Areas, Rather Than Generate New Activity? (Video)",
-        "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQYV9lM2tBX1ZCbUlHbzRFaW9pZjZMT28xVVFMQkNFUk9PSzl0bXNLR003ZWNlYTR1Y0hCMmNqRF9MNFJndnpJdkVtODVrbHc3bWkyeWhBTWpIMlNtOUpHbFNwSHRPMDhkaHlVbVQ0cFBHd2t1WXhGTkxIVUstNE5sS2FPQW13U1pRdkMwWmQzUTdqZ3BZb0s1QW4zRHlFUFRPN01lNVp6dDc5bm5SQXpVbHk3OUp0Q3BTVlF2d1hISDlSVzRIWHFoeUJ0QWdoU0NORnpqa01wdUxTcnBwZ0Z0ajltMEs0N0EzQ3VReGR5U3k4ajRLcWZXV0psdnhtYXRqUWEzcV8zTVA3TzFVcUw0?oc=5",
-        "domain": "legal500",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261201T082224Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "UK targets developers of Russia’s Starlink rival in new sanctions package",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU0hqbHMtOWRDdlRpT054U0JxX0xocVlVM29qV2hwYVlpY3FzTy1IbTg3U2tIM2pNeFJNVW1IRnc5bThxaEFIOVh4c3dPN294cVR5d3lYaXdUVS13YVRTZE9jM0gwSFNONFpWYTk4SjVJdHpGazlXcWhyRTlaTUhTVkU4M2pHOHJUakhTTjhqa3pvd1RmUzM4OVNUNnUtQUdRQUMxUDNyZXBaZWQ5b2lHQ19taWFvQdIBuwFBVV95cUxNd0l2RXVkTDJoeUlUdDh2djM3VVZaa1ozbzA4blBkeXh0VWVNTm9FRlFRelIzT096aW1VUkNJSTlnNkRmVnc4SGg4SlBfTkxsUE8tb3dBbVFuNDBaa1ZYT1BaMzJ5QUFyY05hWXFnMTBFS01VTXY0RzRVdFBhWGstRGFSRUxwQ0dTb3NwTWdCbWN0M0V6U1l5bnpZVy1wcTZfWDV5a0dIR3BVZWkzREV1ZVNZOTlhMEo5SHFN?oc=5",
         "domain": "hromadske",
@@ -120916,12 +121156,39 @@
         "source": "GoogleNews"
       },
       {
+        "title": "New U.S. Export Rules Hit Roadblock: TSMC, Samsung Said to Pause Advanced-Node Automotive Projects for Chinese Clients",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XTW83M2pwSGhsNlgzRjczZUdOMUpUM3pBbDJlT0ViMmdFTURja0JhMEg0Z3RiSXFTLVdYdl9fd2N2dTBzRWxaLWZadzZzblZoUlVtbFFUOVR0TjhjXzROZHJGU1M2Q1FzSkMxejFGdTZuTndMRlE?oc=5",
+        "domain": "biggofinance",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261208T050500Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Anthropic CEO backs AI pause on one condition",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYks0a3FzcldzYnVQR2l0UmQyM2xQajJmZDdJTjlNSThCaDQ2d0ZZS0NLTTVCSXFtTFBVSFd6M25US04yYnJuNUZTV1Z6aDQ2QWpmUExQY3YtclNuV29PbWlfSF9BWnJWQW84bnBEUlhHOVljclVtVnJRZHlrWEEzZERZY0NKQWY0Mm1WedIBkgFBVV95cUxPT1RuaXJCcndhQ1IzSHNKZnR4dWNDRjQwcXZjRjR6VTdSWXVKcUZjNDJ2WV9MUWtqQ1EzbGQ4S01aZXRfY3BjZ1FESkJVeVhZdGg2OHVZOVMwQzRhbWtTMURpR1RlUmF5Y1AyenhmeWd4V2ItV2QzLThLajFNdEotTVJGUzVzNVhYSlJyLVltWVA2dw?oc=5",
+        "domain": "foxbusiness",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261207T122200Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "EU extends its global human rights sanctions until 2031",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNjI2aG9KaFJkZThuRnU5NXBOMURGTW1KUVRPS1I4RlBKRE9yUmpIcUtDeGU5UE84UV9JQXJaMkJHYV9uenVQMGpaMDdTVEZoNGxFa2JXMTdoeDQxTlhjcWhOc2stbFpqUUJZOWYweTlUblVQbnB2STk4SEc0bl9IUndlamRfQzRXMkVORDItNzdIZExvYmVqdnJqeE9OTEsxS0c4NU9hcw?oc=5",
         "domain": "thebrusselstimes",
         "language": "",
         "tone": 0,
         "seendate": "20261203T030218Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Brussels Drafts KuCoin Transaction Ban as Vienna Shuts Its EU Arm",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Fd25lY2ZvMXZDYV81WW9TaWdFSzJzVU9iTXdzUTZPVGFRdXJ2NFlnR1ZFSS1hMWxsQi11VWhaQzduTmhUS0dfZkpwQmZyREt4eGZNdXdEN0pVVGN0YURxdGVXeWVQTkV6ZHlncGtJRzlmeFRTMXc?oc=5",
+        "domain": "biggofinance",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261208T112500Z",
         "source": "GoogleNews"
       },
       {
@@ -120961,6 +121228,24 @@
         "source": "GoogleNews"
       },
       {
+        "title": "TSMC China shipments and export controls: what's paused",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUDV4Z3E3aVNRekNLeDNYdXM1SjRmMkpPbVlMMG5ZTXlhWW8wWVhmU3FyMkRmSE03QVBGUmtRMVFkdTJxc3ZyX1ZkaDlJTEctUXFuazBzdFpoX1hZWGVSMFQxVllmNTlidHNGYXhNeloycmNXRUtndUhvczE0WHJjME9STF9JT3FKRkdfRzk5cWpnSWhuQXozQ180TEc?oc=5",
+        "domain": "neoteo",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261208T092432Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Gov’t welcomes blocking of sanctions against Malong",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ielVVTzhIcUtrZmkwMUNRaDN4NWp3aVNDTTRCR1Z0VWl4VkRobnJuQV9mbFpZMVJrajN0Q1BRcDlzcXZDUHo4cjdDU3lpQkQtSFRTQWlOTXhHZy1WMVY0U0l0RGFwX1I3MXB0YmZB0gFzQVVfeXFMUDg5X0oxOGc5MExPd2pQWklNeWJWdlZMdlZreFZ1TWZjMUFUdkVJdmxZMGpvOTYxZ29BVkJ0TDlvTU52djJtWVlsR21rcU51Tlo5cjRROWJib3NkT1Etdmp5M1Y2NzU2QWtNWDJnZV8tTVZyTQ?oc=5",
+        "domain": "eyeradio",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261207T111721Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Switzerland Relaxes Arms Export Controls, but Ukraine Still Won't Benefit",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1SeWktOWEzNF83UXNYdzlvaVM4ZHpidHZINEJEb0luSVpLMHB2TlN1QzFJLUVOU3g5LTNGWl82UjBPaFRQOUt1Ni1BMlFOTF9SZURTR252RVQ?oc=5",
         "domain": "israeldefense",
@@ -120979,15 +121264,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Gov’t welcomes blocking of sanctions against Malong",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ielVVTzhIcUtrZmkwMUNRaDN4NWp3aVNDTTRCR1Z0VWl4VkRobnJuQV9mbFpZMVJrajN0Q1BRcDlzcXZDUHo4cjdDU3lpQkQtSFRTQWlOTXhHZy1WMVY0U0l0RGFwX1I3MXB0YmZB0gFzQVVfeXFMUDg5X0oxOGc5MExPd2pQWklNeWJWdlZMdlZreFZ1TWZjMUFUdkVJdmxZMGpvOTYxZ29BVkJ0TDlvTU52djJtWVlsR21rcU51Tlo5cjRROWJib3NkT1Etdmp5M1Y2NzU2QWtNWDJnZV8tTVZyTQ?oc=5",
-        "domain": "eyeradio",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261207T111721Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Maryland Sen. Van Hollen Threatens To Freeze Commerce Funding Over Megaspeed Tech Diversion",
         "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQXpHNmc4OEtRZGZYYThGVkJaZGplRXFtckJyM0p1MTc3NEZOVDV2SkNlV1M0T2pjSnlsenRWdUpJQW95bG0tRVdJM3NlTldoRk9pdUlGbkROdlUwRXk0clVCTlhlUEN6UExUSmFXOXFlejNQM1luOUdhQXZNWDVkSEhR?oc=5",
         "domain": "aol.ca",
@@ -120997,12 +121273,39 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Private school trust fined for breaching sanctions on Russia",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOTJlN3RzbUFDaGdEdko4RGFIbDBzc3RvYjBzSU9XYXE4TTRROGZ1VktlQ1VhLVJNYjBLblJYVTJPaGFsZDhJbXZYN2c2bFJ0bVVZaFVtR0tjTVlBSTN2M29la1JhamtNMGdrVkpZU1lDSWZzUWszT1R0akZWRTFCWlBmSTV0NTNUMG1TOHF6OUZjV0xfZ1pjMmxiRDgwZkQwN3JBS3RkZUQ5dFdi?oc=5",
+        "domain": "independentschoolmanagement",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261208T165242Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Lawmakers Question New China Chip Export Controls",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwckh0SXB4Wk5qd29rR1JzbUZ4d2dmajlfWTRlVFVJcWg5aE9vTWx1VmZhY3VlRWlYR3liSjhScTUxQlJraUk0RU5QeFc2ZXZBMWg1RDF1TU9sU0cxYVFqMVpWX1hjV3Y5RlREQkZn?oc=5",
         "domain": "cwibc.co.id",
         "language": "",
         "tone": 0,
         "seendate": "20261204T021818Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "TSMC and Samsung reportedly halt Chinese car-chip projects after US rule change",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeERRSFFvbEJXSDJUZ3E1YlZqeFpGN29WSUR2Z1FxVGNXMWxZdDdqOUtjZUNRamJYLTAtNm1iRzNQLWxwb1Y5OFE0VTZfNmpEWWQta1RDZUcwZXFYcGdDaTllZVNhX2w5alVRdnpfRWRnNzF5RUpkVXMySFl3U3ItSjJrZ3UwVnMtY2hNd2J1Vk5OQ0stVjhJR2NhX1g5UmItQy1pNFpJNERuN2hadnU1MENGbUp0OU1oNkg5X25ZNWxjdUtfMXVN?oc=5",
+        "domain": "mlq.ai",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261208T051707Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Why A Robot Kill Switch Cuts Both Ways",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hdno3c0liOFR4MjlDZmFOc3ZMWjAtY0pjcDZpVy1MYUtNdGw5aGkyN0szdENIUmp5YjJSaUttcmswNm1sYU5ETVRpazNqS1lsdlJSQTl3RlAxQmNpcV9pY3hn?oc=5",
+        "domain": "news.google.com",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261208T061737Z",
         "source": "GoogleNews"
       },
       {
@@ -121024,30 +121327,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "EU using Nazi-style tactics to punish dissent - Chay Bowes tells Tucker Carlson (VIDEO)",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQLXJRZUZiRUsyVUNNUVFId2hmU0NvYUFZaWxycUQ4WXQ2dTRPQy1vNnphMXB4T1hsRG5vVmRCN0E1cXBPd2dpcGgtelR4ZTBmcjRUTmFxRUx2Wm04RDVfUHItLVkyLWxFZlRkeTduY2NGWmRBZVBUQWpDNkR3d01aSzJMT2RCYVd3Q0xZQmVoWmtpcXNWU2tWUTZwdWV1UkZLb0FoRVU0bHBSazdCZFI5X3B5RjdIRzctX3dKVG5xWmM?oc=5",
-        "domain": "httpswww.irishsun.com",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261204T181900Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "EU adds 218 listings under its 21st Russia sanctions package: Compliance requirements explained",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHYUIzalZ3WDhCMThHSF9LY2w2cWNYaktBSnZRZ1c4eXgzYVJxVWI2dEJJOUxsMTI5c2xCRVhvMlBESC12V3JiMzBxbk5LbTlHc20wakdsMm5WMVFScTFNbFZYZ250VU0wX0dNUk5KNS1wYmt6QUdv?oc=5",
-        "domain": "regtechtimes",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261201T071123Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "EU Extends Entry Bans on Thousands Linked to Russia, Belarus and Other Sanctions Regimes",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtbldSSVB0X0JNYkIxckM5d2hSMVRMcDNDTWVLXzladU5uZ25fODREd3FCREh4Ukp3WGhybmgxcjR0YUxrV1F3UWZuQ2lZZDNrTEtHOFZrbjdRMXppZXBYZjVHY0R3cE1vdWc?oc=5",
         "domain": "schengenvisainfo",
         "language": "",
         "tone": 0,
         "seendate": "20261203T200300Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Nvidia Reviews Taiwan AI Shipments Amid Expanded US Export Controls",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbEt5SEUyQ1hIVU11TkFEVndyTThGZ2FIT1JNam9NYllINmUtQUFPNmRvMTZfa0g4NTRxdE5jcTF1Mm56bERwUUlBRnJzMW01bmtvNGFWWnRBb0NSR1FrU09KZlJYV0d0cEV4Yy1LN2x5QlRFNV9ZQzRjYzVlU1IyWjZuZTZHMXpG?oc=5",
+        "domain": "technetbook",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261207T002900Z",
         "source": "GoogleNews"
       },
       {
@@ -121060,17 +121354,61 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Nvidia Reviews Taiwan AI Shipments Amid Expanded US Export Controls",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbEt5SEUyQ1hIVU11TkFEVndyTThGZ2FIT1JNam9NYllINmUtQUFPNmRvMTZfa0g4NTRxdE5jcTF1Mm56bERwUUlBRnJzMW01bmtvNGFWWnRBb0NSR1FrU09KZlJYV0d0cEV4Yy1LN2x5QlRFNV9ZQzRjYzVlU1IyWjZuZTZHMXpG?oc=5",
-        "domain": "technetbook",
+        "title": "EU Targets KuCoin Ban While Austria Halts Its EU Unit",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GWDYtaDhfVFFzaWNLb04wRmxINi0zRFhrV0otWXZldkRVNGJBTEZ1Y3VXR0FlX3FXbGpMaGNnYjhEakVZRFo0T3RBS1pLam1DMEpkb3c3YjZLenhGLTNnWGxIWkhORDUxZFFwMmhKNmNVcTZxeVpDdUVBd1hTazg?oc=5",
+        "domain": "coindoo",
         "language": "",
         "tone": 0,
-        "seendate": "20261207T002900Z",
+        "seendate": "20261208T130507Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Zimbabwean tycoon Kudakwashe Tagwirei's wife spent $15 million on 22 Dubai apartments",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMkZnSGRRQXBkMU96YWpIeDk0ZDlaanJ3ZmI0Yy1nQzBkNHFaUVpwM2VOX3dUdjlwSWxCLUVCb0oxOWRVZGdxaF9rSWFhTEI0ckNiek9VdDQ3cXFacndXSGNtaW9QZ3NPZnVFbEw2cnd5RG5UMVdBOHcyczJPaW9udmlLYTNKckpXQm83RFNZYTV0YzlBVjJXVEsxUjVmZktMZDdmbk9JUVEzRWlpYzg3QU1XN0VxdWtfNm1yM090ZkV2Q3hWaXc?oc=5",
+        "domain": "billionaires.africa",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261208T155033Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "EU using Nazi-style tactics to punish dissent - Chay Bowes tells Tucker Carlson (VIDEO)",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcHNyeklDZWE5TzZaV1pxZjFNVnpQQXA5TVYweWVXTXFtUFR4dWpNM1hZbXFsT3Baamx0MUtPbklNMVR4YkY4VE03LTlyR1FKM3o1NU45M0JzWjdtM2JTNTkzcnZ6VVNURFZDVDg3ckRmNFVOS0lyYkUydVdXc3BDTFU0Vzk2NGpIZExmcUpxZmRTdWxHek5CX2VWbmFKNFJkcE8waUVsOEdjdUpNak1XVHNwZGFJdW1pZ082OEVndVd2d3lqeDg2Zw?oc=5",
+        "domain": "bignewsnetwork.com",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261204T224900Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Tagwirei’s Wife Bought 22 Dubai Apartments Worth $15M Before Sanctions: OCCRP",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWHNMUEJqUE9NTElSa2xkYmtPcklJR1RDcjhWV3BSaWl2LTFlVDJ1TmpHY1hMZUphdWtCUjRBM2FCSmktTGUybzRYaE9xSFVUaW5NNmtHdU5mcldkaVpNRVRIOVNUV0xFME53NFBUYnhPLWVJU0QyTlctZ1VqYy1yblBMc1BwRm9jaVIyTDd3YnRLUDBOWllDVU5VVEh4dllpZnVMTWtTOUFDM3hBZXlJdmxXU3F2U0Fwa2hTNlBGVVkyUGVIN2c?oc=5",
+        "domain": "thezimbabwemail",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261208T140907Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "China Calls for Global AI Rules as Debate Over Safety Grows",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ0MwdlR6cDVXZXFocWpfTUx5c0lKWFMtd1ljaXRSWDdRSnVKMDVPLWxQS00xNWtYb0pxbjhYaFRtbTRfRFVXbEdnaXhubFB4Wm9IempJNnBoUXU5dHVyNW45d3dJdHh2ZzdHbXdEZkl2bWxibmxLeV9Fc2NwNWx6cC1YSmF5WE9YUk85TE5IX0PSAY8BQVVfeXFMTnc5U1QtR3ZKRC1rOWo4QTkxSFlFTUMycldoa2pCQTJkbDBvSVV3OFJia2NEYkNhQUtDMGx6Yy1PUjVZV0hKZ2huSmRFN2NDU2wtcUcxQnRKNkpqV08xTTZRaUo1dkFNUjZPcUJVS1l1RWpQVmhyX0tXQ0FFOTVYYUx5aVYzMVlXZm55bnBkdTg?oc=5",
+        "domain": "torinews",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261208T092853Z",
         "source": "GoogleNews"
       }
     ]
   },
   "events": [
+    {
+      "title": "Operation Economic Outcast Targets Major Oil Network",
+      "url": "https://home.treasury.gov/news/press-releases/sb0706/",
+      "action_title": "Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related Designations Removals",
+      "action_url": "https://ofac.treasury.gov/recent-actions/20261208",
+      "date": "2026-12-08",
+      "source": "OFAC/Treasury"
+    },
     {
       "title": "Treasury Announces Fourth Round of Sanctions Modernization Actions",
       "url": "https://home.treasury.gov/news/press-releases/sb0705/",
@@ -121173,14 +121511,6 @@
       "action_title": "Iran-related Designations",
       "action_url": "https://ofac.treasury.gov/recent-actions/20261106",
       "date": "2026-11-06",
-      "source": "OFAC/Treasury"
-    },
-    {
-      "title": "Treasury Targets Global Scam Networks and the Corporate Infrastructure That Enables Them",
-      "url": "https://home.treasury.gov/news/press-releases/sb0683/",
-      "action_title": "Cyber-related and Transnational Criminal Organizations Designations; Cuba Designations; Publication of Cuba-related Determination",
-      "action_url": "https://ofac.treasury.gov/recent-actions/20261105",
-      "date": "2026-11-05",
       "source": "OFAC/Treasury"
     },
     {
