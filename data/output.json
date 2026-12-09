@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2026-12-08T18:11:46.866935+00:00",
+    "generated": "2026-12-09T11:10:50.079262+00:00",
     "mode": "live",
     "sources": [
       "OFAC Sanctions List Service",
@@ -12,11 +12,11 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-08T18:10:00.385371+00:00",
+    "issued_at": "2026-12-09T11:09:03.881875+00:00",
     "horizon": "0-30 days",
     "classification": "sanctions-expansion-pressure-not-designation-probability",
-    "score": 47.2,
-    "level": "WATCH",
+    "score": 23.0,
+    "level": "BASELINE",
     "confidence": "HIGH",
     "confidence_score": 96.2,
     "components": [
@@ -24,14 +24,14 @@
         "id": "ofac_action_velocity",
         "label": "OFAC action velocity",
         "available": true,
-        "score": 40.0,
+        "score": 32.0,
         "releases_considered": 98,
-        "current_7d_designation_releases": 3,
-        "current_7d_all_releases": 3,
-        "prior_7d_designation_releases": 0,
+        "current_7d_designation_releases": 2,
+        "current_7d_all_releases": 2,
+        "prior_7d_designation_releases": 1,
         "baseline_weeks": 12,
         "baseline_weekly_median": 3.5,
-        "anomaly_z": -0.22,
+        "anomaly_z": -0.67,
         "themes": [
           "counter_narcotics",
           "counter_terrorism",
@@ -76,23 +76,6 @@
             ],
             "themes": [],
             "designation_signal": true
-          },
-          {
-            "title": "Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank",
-            "url": "https://home.treasury.gov/news/press-releases/sb0702/",
-            "action_title": "Iran-related Designation",
-            "action_url": "https://ofac.treasury.gov/recent-actions/20261202",
-            "date": "2026-12-02",
-            "source": "OFAC/Treasury",
-            "posture_terms": [
-              "economic outcast",
-              "targets"
-            ],
-            "relief_terms": [],
-            "themes": [
-              "iran"
-            ],
-            "designation_signal": true
           }
         ],
         "retained": false
@@ -101,12 +84,12 @@
         "id": "sdn_delta_breadth",
         "label": "Exact SDN list delta",
         "available": true,
-        "score": 89.5,
+        "score": 0.0,
         "current_count": 19600,
-        "previous_count": 19567,
-        "added_count": 35,
-        "removed_count": 2,
-        "changed": true,
+        "previous_count": 19600,
+        "added_count": 0,
+        "removed_count": 0,
+        "changed": false,
         "publish_date": "2026-12-07",
         "sha256": "0cc3a63a9bd13771188cbc638ee47f2df73166ec23ae8090143a0b65f33b8c5a",
         "top_programs": [
@@ -177,154 +160,20 @@
             "count": 342
           }
         ],
-        "added": [
-          {
-            "id": "59310",
-            "name": "SAPPHIRE MARITIME LTD",
-            "type": "",
-            "program": "IRAN-EO13902"
-          },
-          {
-            "id": "59311",
-            "name": "IVANOV, Mykhailo",
-            "type": "individual",
-            "program": "IRAN-EO13902"
-          },
-          {
-            "id": "59312",
-            "name": "HAO FAN",
-            "type": "vessel",
-            "program": "IRAN-EO13902"
-          },
-          {
-            "id": "59314",
-            "name": "POWERFUL SUPER LIMITED",
-            "type": "",
-            "program": "IRAN-EO13902"
-          },
-          {
-            "id": "59315",
-            "name": "ZINGER SHIPPING LLC FZ",
-            "type": "",
-            "program": "IRAN-EO13902"
-          },
-          {
-            "id": "59316",
-            "name": "SALUTE LEGEND",
-            "type": "vessel",
-            "program": "IRAN-EO13902"
-          },
-          {
-            "id": "59317",
-            "name": "ALLIED CHARTERING S.A.",
-            "type": "",
-            "program": "SDGT] [IFSR"
-          },
-          {
-            "id": "59318",
-            "name": "KUZNETSOV, Oleksii",
-            "type": "individual",
-            "program": "IRAN-EO13902"
-          },
-          {
-            "id": "59322",
-            "name": "ROMANOVSCAIA, Ludmila",
-            "type": "individual",
-            "program": "IRAN-EO13902"
-          },
-          {
-            "id": "59325",
-            "name": "MRK SHIPMANAGEMENT SRL",
-            "type": "",
-            "program": "IRAN-EO13902"
-          },
-          {
-            "id": "59326",
-            "name": "BARANSKYI, Viktor",
-            "type": "individual",
-            "program": "IRAN-EO13902"
-          },
-          {
-            "id": "59328",
-            "name": "EQUUS MARE SHIPPING AND TRADING CO. PTE. LTD.",
-            "type": "",
-            "program": "IRAN-EO13902"
-          },
-          {
-            "id": "59329",
-            "name": "STERGIOPOULOS, Alexandros",
-            "type": "individual",
-            "program": "SDGT"
-          },
-          {
-            "id": "59330",
-            "name": "ZOLOS SHIPPING SRL",
-            "type": "",
-            "program": "IRAN-EO13902"
-          },
-          {
-            "id": "59332",
-            "name": "SAMSON, Alina",
-            "type": "individual",
-            "program": "IRAN-EO13902"
-          },
-          {
-            "id": "59334",
-            "name": "OCEAN WIND SHIPPING LTD",
-            "type": "",
-            "program": "IRAN-EO13902"
-          },
-          {
-            "id": "59335",
-            "name": "FLOURIS, Ioannis",
-            "type": "individual",
-            "program": "SDGT"
-          },
-          {
-            "id": "59338",
-            "name": "HAMED, Karim Mohamed Osman",
-            "type": "individual",
-            "program": "SDGT"
-          },
-          {
-            "id": "59339",
-            "name": "CHRISTOFORIDI, Labrini",
-            "type": "individual",
-            "program": "SDGT"
-          },
-          {
-            "id": "59340",
-            "name": "ARADAS ENERGY FZCO",
-            "type": "",
-            "program": "SDGT"
-          }
-        ],
-        "removed": [
-          {
-            "id": "49498",
-            "name": "3NOD DIGITAL HONG KONG LIMITED",
-            "type": "",
-            "program": "RUSSIA-EO14024"
-          },
-          {
-            "id": "58739",
-            "name": "DISTRIBUIDORA Y COMERCIALIZADORA ATAF",
-            "type": "",
-            "program": "SDGT] [ILLICIT-DRUGS-EO14059"
-          }
-        ],
+        "added": [],
+        "removed": [],
         "retained": false
       },
       {
         "id": "official_posture_shift",
         "label": "Official coercive-language shift",
         "available": true,
-        "score": 41.3,
-        "current_7d_releases": 3,
-        "current_weighted_term_rate": 3.333,
-        "baseline_weeks": 11,
-        "anomaly_z": 2.16,
-        "matched_release_count": 3,
+        "score": 27.3,
+        "current_7d_releases": 2,
+        "current_weighted_term_rate": 2.75,
+        "baseline_weeks": 12,
+        "anomaly_z": 0.94,
+        "matched_release_count": 2,
         "relief_release_count": 2,
         "evidence": [
           {
@@ -363,23 +212,6 @@
               "removal"
             ],
             "themes": [],
-            "designation_signal": true
-          },
-          {
-            "title": "Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank",
-            "url": "https://home.treasury.gov/news/press-releases/sb0702/",
-            "action_title": "Iran-related Designation",
-            "action_url": "https://ofac.treasury.gov/recent-actions/20261202",
-            "date": "2026-12-02",
-            "source": "OFAC/Treasury",
-            "posture_terms": [
-              "economic outcast",
-              "targets"
-            ],
-            "relief_terms": [],
-            "themes": [
-              "iran"
-            ],
             "designation_signal": true
           }
         ],
@@ -454,49 +286,12 @@
     ],
     "concurrence": {
       "active": false,
-      "official_components": [
-        "ofac_action_velocity",
-        "sdn_delta_breadth",
-        "official_posture_shift"
-      ],
+      "official_components": [],
       "market_component_elevated": false,
       "score_bonus": 0.0
     },
-    "alerts": [
-      {
-        "id": "sdn_delta_breadth",
-        "title": "Exact SDN list delta",
-        "score": 89.5,
-        "level": "SEVERE",
-        "why": "The official SDN file changed materially since the previous accepted snapshot."
-      },
-      {
-        "id": "official_posture_shift",
-        "title": "Official coercive-language shift",
-        "score": 41.3,
-        "level": "WATCH",
-        "why": "Coercive language in official OFAC-linked release titles shifted above its recent baseline."
-      },
-      {
-        "id": "ofac_action_velocity",
-        "title": "OFAC action velocity",
-        "score": 40.0,
-        "level": "WATCH",
-        "why": "Official designation-linked releases are elevated against prior weekly activity."
-      }
-    ],
+    "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-02T05:29:10.583946+00:00",
-        "score": 41.1,
-        "level": "WATCH",
-        "components": {
-          "ofac_action_velocity": 83.5,
-          "sdn_delta_breadth": 0.0,
-          "official_posture_shift": 27.5,
-          "energy_market_dislocation": 24.9
-        }
-      },
       {
         "timestamp": "2026-10-02T12:26:25.966868+00:00",
         "score": 41.1,
@@ -2465,6 +2260,17 @@
           "official_posture_shift": 41.3,
           "energy_market_dislocation": 24.9
         }
+      },
+      {
+        "timestamp": "2026-12-09T11:09:03.881875+00:00",
+        "score": 23.0,
+        "level": "BASELINE",
+        "components": {
+          "ofac_action_velocity": 32.0,
+          "sdn_delta_breadth": 0.0,
+          "official_posture_shift": 27.3,
+          "energy_market_dislocation": 24.9
+        }
       }
     ],
     "data_health": {
@@ -2529,13 +2335,13 @@
   "stats": [
     {
       "label": "Expansion Pressure",
-      "value": "47.2/100",
-      "delta": "WATCH"
+      "value": "23.0/100",
+      "delta": "BASELINE"
     },
     {
       "label": "Official SDN Entries",
       "value": "19,600",
-      "delta": "+35 since accepted snapshot"
+      "delta": "+0 since accepted snapshot"
     },
     {
       "label": "Official Releases",
@@ -120958,30 +120764,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "A guide to major U.S. sanctions imposed during Trump’s second term",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWWQta2toTUllZEdlQnYzaXlSSjcya09aN3lnYVpEUFJBd1JGVkgxcTA0VDhrSGY3MW95NVNNUEpVTENvbHJob3FLVm8xS1Q1WFFZci1UTzlLWFhmZlFneGM1UF9vc2lUQ1B2dEl3OWEtcW5kSVRFOUhKT0p5R3F6UDkyUlpGaVZFaElaWE5PdmE1ZGozREVZSVlzbXJmOTJp?oc=5",
-        "domain": "nbcnews",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261201T224148Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "US Chip Export Rules Hit Taiwan Suppliers (2026)",
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYkxaZzFtcnNQM2cwTXRjcEszS3o5YnVmb3VzbkRza0Z4RHNYcjdYbTJoVlM5U3ZTYjgtM2l2ZUs0UWE0V185a1dTck1lNjhpQi1tU1RWTEJ6STA0bXU5MjIxS3F6OWRNMENnVFM2eVQ4SjVJamQ0ZTJJa3FHMjhaN3k1MjY?oc=5",
         "domain": "casrai",
         "language": "",
         "tone": 0,
         "seendate": "20261203T004523Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "United Kingdom Imposes Next Round Of Trade Restrictions On Russia And Belarus",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNT2VMMUhGaEpDc1B2SFVGSXJiUi1Ea2VfQ1E2SEZGN1B2c2owWmFzLUJoX25VMlpHUGE5RDVJVkE4ZTFYVEN4MzFGUXlwWnFLd1ZWQ3FSYVJRRGw0VkEzaERLSFFTdVFUVElFRi11YllkRFN6QUppT1Z5cV9jQnVDSWEtV2VwaXdJbzQ5QUcyZU9SWmZOS2xYTV9VcEFKdFFUc3U5RFBYRmU4M1ZfWU50S1dOT2s2Yjh0eDdQVkYwN3g4RlY0bXhWUk5FQl9Sdjk4TE9GRWtjTQ?oc=5",
-        "domain": "legal500",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261201T212236Z",
         "source": "GoogleNews"
       },
       {
@@ -120994,6 +120782,15 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Weekly Sanctions Update: December 7, 2026",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTGpPM1l6VWN1eXV6RWpBVXJ6cXlkTU1DSGVzeUVpRktQNWREUjJlSzM5RjV4TjUyWVd2eldSeUVnZUstVVc0WGFMeWxXdV9sbkJuLUVkemtERHNRTnc2OE5oVVVMNFFhOWk2OGg2SWNSRWdzclN3cmptS3F2dnk2SHpTbDcwWmViQS1salE1eXNJTVMzMUlSUFJwdW5UcG4wb0VOZVRVbmJKQm4zelE?oc=5",
+        "domain": "legal500",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261207T080000Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Iran crypto evasion networks test US sanctions after 100-day Treasury drive",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zR1B4Zjh2Vll3ck40cEdHZkQ5bXBweW9OWmFycDk1RE1QZlFWZ29YVHZhcDN5aU1kWTIwSHRGSDVWREZxZzhfY09JeC1LaUxBMzgybzhiTTdreDRE?oc=5",
         "domain": "thejerusalempost",
@@ -121003,21 +120800,30 @@
         "source": "GoogleNews"
       },
       {
+        "title": "U.K. Finds Private School Violated Sanctions by Taking Tuition Fees for a Putin Ally’s Kids",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YU1NJcHQ1blhLTHJUVEZVd2ZtTFJ3aUpvWndpQTBjdF82S2IzVy00WUc3MU1taUVPTkZXZGw0SjJxbVlzQWxUM09UYUJGRm9iTUhPcmxhOXZwdjZTbWdhMS1kVW9UU3hLT2o0YTI2MEQ4VkdLYWpYR3FnaGVxc3M?oc=5",
+        "domain": "kharon",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261208T194717Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "New U.S. Export Rules Push China's Advanced Chips Back Home",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rVUJxTHRlLUxrSWlHNjFycmtiQnJvbEduN0F2NVNxQ3NSTlppZ1dpaTFNNEhUNENzd1cyN3VpTzRYTkJTQnl6WjNuSHUtMGt2YVdOejJPOGxMbmJhclNtVWg2YVQwcVdSMTBvZE9MTmZZZjJxQ1BCbEZ5aTJmQXc?oc=5",
+        "domain": "trendforce",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261209T080044Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "EU Supports Continuation of UN Sanctions on Houthis and Asset Freeze Against Their Leaders",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BTDhoamdjaXRDYXgwLU0yWTFKRFktR3pXUGRPLUpwOEhiMU90bnVGQ1BkOHFZeFhZWDk0c2ZZYTY1VzRGX2tVd25IZUVUVnBpSVltQjlHbDNhWmdPYXdPNUJYdkg5ai1vbDFmWXR4UFhmM1Y1YlE?oc=5",
         "domain": "news.google.com",
         "language": "",
         "tone": 0,
         "seendate": "20261207T220148Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "U.K. Fines School Over Russia Sanctions Breach",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRHh4VFByUEpNMU5IY01iYUo2TjhGNUtkT2pnSEZjYzlPTzExdDJULWgzek0yU192OXI1cEM4eE05STRrdEtSaDVfRXh0QklYNXdGd2s1Wng5eFQ4dVVHMXphR2RxTV85cUdCRW1wcExDZXZ5TFJkbnVubmlOd1pFWWM4YzduVi1fVUE?oc=5",
-        "domain": "wsj",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261208T155000Z",
         "source": "GoogleNews"
       },
       {
@@ -121084,6 +120890,15 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Sanctions Update: December 7, 2026",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU3Zvb2ExN0FtRTh1UGlnenNCWVItTzlMTUVnMVBYZ2s2R21Uc2hFZjJVc1FnRzNrNjJycnRhUFd1TDdNaXlNcmdrNEVKbGZjVTF0czE1VkFtQ08zYmsyWVlzd2h0Qng0d3JOeG1uMGlwUi04YTZ4OE05QTdsNlJ5NWxpOGd1ZVBXa3VraHlvM2pDY0RzYmZuVkRYbw?oc=5",
+        "domain": "legal500",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261208T083338Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "UK Space Sanctions on Russia: 2026 Rassvet List",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc0pkUDdzQ0NUcDh6QWdLbThIdE9Xb01EdnU3akZvYzJMbS1OQWZiN0E0RzdKWUtBdU54RnVSMVg0ekR0SmlXWG1hekd4S0V1UXNNMHE2bDNRa3BRM2dHNUNBUzZCNE5vYllsS0RqeVBqaTBGSFR3TXdOUE5SbzZ1bGVwS0NRLXVR?oc=5",
         "domain": "casrai",
@@ -121102,30 +120917,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Frozen Okra Suppliers, Export Data & Price Trends | Global Market Overview 2026",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hUjhzUUwtb3c5cnVZUnJCaWM1Q0lIUlg0N1J6MlVxcTYyR0gtSFQwb09keEh2enJkZ3lYWmdWcHQ0VnIzQUJDR1l1UmFnSUJkYVZEcVFhcHRPak5UbE84?oc=5",
-        "domain": "tridge",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261205T080000Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "UK Rassvet sanctions: 17 listings and Bureau 1440",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUDJmMU1tNXRUMWNuZnlYY0xHVjZVQ2FyV210Zl90NzV6S0NaUXEwYzB4SWU1VU9JQVFfd0RGVEQ3RmRXaTEzQ2J3aE1ic2Iyc0RoQ1ppUmk0SVRNaW9DZDNlZVl1N05PMktWVlI3UXV6XzA1X1EwY0hTVWRVVVJzRGtCX1lsY1gyV3RfTmxOX1FZWDNibkE?oc=5",
         "domain": "neoteo",
         "language": "",
         "tone": 0,
         "seendate": "20261202T134227Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Estonia – Eleven Recent Convictions For Russian Sanctions Offences",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPczc3QmJTb3djTk15Y0JWYjNkY0s2Q0x2VFFzWnh6RHpiSnRsZGpZLWpnTU83UW9uaklacW43dFg2RlktTXE4ZnZGd0J6TDFVVjl2ZG01ZDhCVkZKeTVVV21YUWtqdXRmUWZKay1mNUpLdTU3dGx6by1GUzltdlF5aVRGTGFQMEVhVUUzeXk3Qm5USGRmWmJrVkxQYVZDMWFxOHR3QndZMnlkdGppTUFpaktPZlNTaG00RmpLTFFVWUFNbG9IMWZR?oc=5",
-        "domain": "legal500",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261202T005021Z",
         "source": "GoogleNews"
       },
       {
@@ -121138,6 +120935,24 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Frozen Okra Market 2026: Top Suppliers & Trends",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hUjhzUUwtb3c5cnVZUnJCaWM1Q0lIUlg0N1J6MlVxcTYyR0gtSFQwb09keEh2enJkZ3lYWmdWcHQ0VnIzQUJDR1l1UmFnSUJkYVZEcVFhcHRPak5UbE84?oc=5",
+        "domain": "tridge",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261205T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "School in UK Fined $185B Over Sanctioned Russian’s Fees",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZLXFjWlpQRzFuZEtldHdlNWlQOEhkTDZfZy1GMWo0T2ppb1JZUzljdXRxeGxJQ0x3cmZpQ1BsdmpGTGpDazhWTDRkNA?oc=5",
+        "domain": "kyivpost",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261208T173818Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "In Depth: After a Funding Frenzy, China’s Humanoid-Robot Makers Face a Freeze",
         "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaG5ldkNVSEhQaGxMeE9ya3hQeDQwRjJBMUVxOEcya19nOWUwM2NCbU1pUi13ZDgyZEFZYkxyaGJmbUZkWU1jNGhLcjJVQ1ViSlNraV8ycFVXQVlEaXFNaUlvZzJ1dFlpVkhxT3MyLU1VVTBaQUxoYzl2VkRNNVJydlhWYVNVX0pzT29wNXlOSWFhb2NHaWxfNFFYWGU4VkZkTGxQbWxOZUpOaDhEcjRJQ2l1QUhhUE14MVhPZnh4WjEwLWlva2d1eA?oc=5",
         "domain": "caixinglobal",
@@ -121147,30 +120962,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "UK targets developers of Russia’s Starlink rival in new sanctions package",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU0hqbHMtOWRDdlRpT054U0JxX0xocVlVM29qV2hwYVlpY3FzTy1IbTg3U2tIM2pNeFJNVW1IRnc5bThxaEFIOVh4c3dPN294cVR5d3lYaXdUVS13YVRTZE9jM0gwSFNONFpWYTk4SjVJdHpGazlXcWhyRTlaTUhTVkU4M2pHOHJUakhTTjhqa3pvd1RmUzM4OVNUNnUtQUdRQUMxUDNyZXBaZWQ5b2lHQ19taWFvQdIBuwFBVV95cUxNd0l2RXVkTDJoeUlUdDh2djM3VVZaa1ozbzA4blBkeXh0VWVNTm9FRlFRelIzT096aW1VUkNJSTlnNkRmVnc4SGg4SlBfTkxsUE8tb3dBbVFuNDBaa1ZYT1BaMzJ5QUFyY05hWXFnMTBFS01VTXY0RzRVdFBhWGstRGFSRUxwQ0dTb3NwTWdCbWN0M0V6U1l5bnpZVy1wcTZfWDV5a0dIR3BVZWkzREV1ZVNZOTlhMEo5SHFN?oc=5",
+        "title": "London private school fined nearly £150,000 over Russian sanctions breaches",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVkVkVUN5MC1IbXFEQWU3TGRXLUJiczFpN1pjNi1fbllLV1J6ZXBmQ25SVlE5WEdQY2NHMThxNXM0UW1Vdm85X2s2cE1oQUItTXlmOHRlY2E1ZWM1dWs5SnB0cHExQjhZd1pOUno2RWNEcnN2cWxrMnVDa3hEWE16Y2hvSnl6am81X1pUR3FOYWpxZVIxUHVnT1ZTcGY3YllPREFRcG5LRTBPN25fVzM2MmpqNNIBuAFBVV95cUxPT3JGU0luekNRS3VDYkZJUUFPNjVlblVBajhxS0RYRjlmcnF4UU9rSER3ckI4Ry1aVDcxbDhUQXppdkllMDdnaEhzcDlkNTBpUUs4c2FnaWxNOVIzTGo4ZWdBc1VGYWlhNlZfQnE2eFNUcUlELVVtSWpZU1FqRkdMU245M09PbzlVUUs3a2VyYW90S2VDd1Y3a3c2c3g0NmgtVEh6M0hHRVNyVWJBakFvbHlrSGkydHI5?oc=5",
         "domain": "hromadske",
         "language": "",
         "tone": 0,
-        "seendate": "20261202T115600Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "New U.S. Export Rules Hit Roadblock: TSMC, Samsung Said to Pause Advanced-Node Automotive Projects for Chinese Clients",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XTW83M2pwSGhsNlgzRjczZUdOMUpUM3pBbDJlT0ViMmdFTURja0JhMEg0Z3RiSXFTLVdYdl9fd2N2dTBzRWxaLWZadzZzblZoUlVtbFFUOVR0TjhjXzROZHJGU1M2Q1FzSkMxejFGdTZuTndMRlE?oc=5",
-        "domain": "biggofinance",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261208T050500Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Anthropic CEO backs AI pause on one condition",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYks0a3FzcldzYnVQR2l0UmQyM2xQajJmZDdJTjlNSThCaDQ2d0ZZS0NLTTVCSXFtTFBVSFd6M25US04yYnJuNUZTV1Z6aDQ2QWpmUExQY3YtclNuV29PbWlfSF9BWnJWQW84bnBEUlhHOVljclVtVnJRZHlrWEEzZERZY0NKQWY0Mm1WedIBkgFBVV95cUxPT1RuaXJCcndhQ1IzSHNKZnR4dWNDRjQwcXZjRjR6VTdSWXVKcUZjNDJ2WV9MUWtqQ1EzbGQ4S01aZXRfY3BjZ1FESkJVeVhZdGg2OHVZOVMwQzRhbWtTMURpR1RlUmF5Y1AyenhmeWd4V2ItV2QzLThLajFNdEotTVJGUzVzNVhYSlJyLVltWVA2dw?oc=5",
-        "domain": "foxbusiness",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261207T122200Z",
+        "seendate": "20261209T093800Z",
         "source": "GoogleNews"
       },
       {
@@ -121183,12 +120980,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Brussels Drafts KuCoin Transaction Ban as Vienna Shuts Its EU Arm",
+        "title": "Brussels Moves to Cut Off KuCoin as Vienna Shuts Down Its EU Arm",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Fd25lY2ZvMXZDYV81WW9TaWdFSzJzVU9iTXdzUTZPVGFRdXJ2NFlnR1ZFSS1hMWxsQi11VWhaQzduTmhUS0dfZkpwQmZyREt4eGZNdXdEN0pVVGN0YURxdGVXeWVQTkV6ZHlncGtJRzlmeFRTMXc?oc=5",
         "domain": "biggofinance",
         "language": "",
         "tone": 0,
         "seendate": "20261208T112500Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Anthropic CEO backs AI pause on one condition",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYks0a3FzcldzYnVQR2l0UmQyM2xQajJmZDdJTjlNSThCaDQ2d0ZZS0NLTTVCSXFtTFBVSFd6M25US04yYnJuNUZTV1Z6aDQ2QWpmUExQY3YtclNuV29PbWlfSF9BWnJWQW84bnBEUlhHOVljclVtVnJRZHlrWEEzZERZY0NKQWY0Mm1WedIBkgFBVV95cUxPT1RuaXJCcndhQ1IzSHNKZnR4dWNDRjQwcXZjRjR6VTdSWXVKcUZjNDJ2WV9MUWtqQ1EzbGQ4S01aZXRfY3BjZ1FESkJVeVhZdGg2OHVZOVMwQzRhbWtTMURpR1RlUmF5Y1AyenhmeWd4V2ItV2QzLThLajFNdEotTVJGUzVzNVhYSlJyLVltWVA2dw?oc=5",
+        "domain": "foxbusiness",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261207T122200Z",
         "source": "GoogleNews"
       },
       {
@@ -121246,21 +121052,30 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Switzerland Relaxes Arms Export Controls, but Ukraine Still Won't Benefit",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1SeWktOWEzNF83UXNYdzlvaVM4ZHpidHZINEJEb0luSVpLMHB2TlN1QzFJLUVOU3g5LTNGWl82UjBPaFRQOUt1Ni1BMlFOTF9SZURTR252RVQ?oc=5",
-        "domain": "israeldefense",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261203T100147Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Binance US$6.5bn worldwide freezing order served on thousands of respondents",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYlV5SEtLRVBnT2pzUDV4U29qbFhZVnNFSlk0MWFhMmw4N0cwM1RUV2hwYmdaN1lJcGRCUU5nSDlmS1JRSXdTQlkxVXZPNFptUjhJODU4dW8xZmloa1VmU2JXcl83ZUVJdzJGaXkxTnNha0dZcXpVY05adTJSaDZVNmo4TkNDZEVRQlU3ZW9pcTJ6WTJ5T2hubTQ2dThNb3kycmJrbUpGcG9NaC1JdkxLeGJjTzAxMnB2RzBHMFp1QmtfenFY?oc=5",
         "domain": "farrerco",
         "language": "",
         "tone": 0,
         "seendate": "20261203T170351Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "KuCoin Faces EU Transaction Ban Proposal as Austria Halts Business",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9VZ2VtN2RTOVNLWVdIZ0dIUktuQWsyT0Z2T3NyX1ZBc1JRSldoamI1Z3RqdFZFcURoVEdDdzRzVmFTTEt3cnJwLXQwWGExODJpRDFza3d5YktyWmZTV0M0M2VGQUZyS2UtYVZxMU42ZkFob3JpY1A5OTM2SWxaQQ?oc=5",
+        "domain": "fincrimecentral",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261208T193541Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "London private school fined £140k for taking fee payments from family of sanctioned Russian",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdnZGN3V2YUxhbTdWUjFrNXZXZkE0c3J2cFY0ZkV4WUdWdFVtRnFtMkhhSV9DaXBpeXZnb0xtbGZKeG1SUXczUzBOUjhXMTZ1aXpjZHNSSkNXQV9NZUpobks5aW5hdGRueHUySGstcFhFa1dqSWtsZVJQRFJ3Sl9QSVcxN3Y2QkZwMDhvZmY0bHBRZXBCTW5hVGd0UXVMVHdld3B0ZTluU2RldWRSajJHc3ptN2ExWWc?oc=5",
+        "domain": "newswav",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261208T171450Z",
         "source": "GoogleNews"
       },
       {
@@ -121273,30 +121088,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Private school trust fined for breaching sanctions on Russia",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOTJlN3RzbUFDaGdEdko4RGFIbDBzc3RvYjBzSU9XYXE4TTRROGZ1VktlQ1VhLVJNYjBLblJYVTJPaGFsZDhJbXZYN2c2bFJ0bVVZaFVtR0tjTVlBSTN2M29la1JhamtNMGdrVkpZU1lDSWZzUWszT1R0akZWRTFCWlBmSTV0NTNUMG1TOHF6OUZjV0xfZ1pjMmxiRDgwZkQwN3JBS3RkZUQ5dFdi?oc=5",
-        "domain": "independentschoolmanagement",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261208T165242Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Lawmakers Question New China Chip Export Controls",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwckh0SXB4Wk5qd29rR1JzbUZ4d2dmajlfWTRlVFVJcWg5aE9vTWx1VmZhY3VlRWlYR3liSjhScTUxQlJraUk0RU5QeFc2ZXZBMWg1RDF1TU9sU0cxYVFqMVpWX1hjV3Y5RlREQkZn?oc=5",
         "domain": "cwibc.co.id",
         "language": "",
         "tone": 0,
         "seendate": "20261204T021818Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "TSMC and Samsung reportedly halt Chinese car-chip projects after US rule change",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeERRSFFvbEJXSDJUZ3E1YlZqeFpGN29WSUR2Z1FxVGNXMWxZdDdqOUtjZUNRamJYLTAtNm1iRzNQLWxwb1Y5OFE0VTZfNmpEWWQta1RDZUcwZXFYcGdDaTllZVNhX2w5alVRdnpfRWRnNzF5RUpkVXMySFl3U3ItSjJrZ3UwVnMtY2hNd2J1Vk5OQ0stVjhJR2NhX1g5UmItQy1pNFpJNERuN2hadnU1MENGbUp0OU1oNkg5X25ZNWxjdUtfMXVN?oc=5",
-        "domain": "mlq.ai",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261208T051707Z",
         "source": "GoogleNews"
       },
       {
@@ -121318,12 +121115,30 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Kyrgyzstan’s central bank revokes two licences held by UK-sanctioned Processing KG",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjQ0N0ZEJmWGE0UHRBUXZCcjVielBJOWphQXlGV2ptcnF3amotbUJxNExlT05rMmJrOGtEQkszbTIwazF0UEdHMVU1Zllpdk0wTW94eWtNTWNlT1VHTUZjdU1nQTIweDM1UmVEbDdTUEZ2NDc1ZEcxdA?oc=5",
+        "domain": "economist.kg",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261208T185325Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Royal Russell School fined over UK sanctions breach tied to fees from Putin associate family",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNGhNOGExTmx2bTlLTkRsYkxMRDBIQ2xCMk93b2FVaWRMWjI5RVdab09SSlhaNkpmV2ZKcE9WVUI5LTRvTGloeTAtaDd0NlE0VTA0VUtKWm5KQnpVNEtNWEVYYVBRTEN0SUNGWnppYW5oT1liTE5DV3drX3p5eHdQVjF6bTh4MTFNbExzQ1dwVFB4YXFwTmkw?oc=5",
+        "domain": "tradersunion",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261208T144345Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Washington Chip Curbs Freeze Global Server Shipments and Test Thailand’s Data Center Boom",
         "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQTZkd2pwdy1EdVNGcWlfQ2JId29SQlYtcWpyTXV6dk1waVppX3dpdmN4WWYtd19oRE1IWTRma19hY3lsRVdyY0c5YlpVSmJBSFp0a3hTMVl1LUl5VUd4Q3BqZHJQeXBsOHZNeDZVM2xHSjlnVFdWb1l2RnMtS0ZiYVRHajZCZ1dqeHZxLUNPSFgzWVk0Y1pNUlpkUEdpZDI0RnNEMG5jOS1tMEZXcGhCUW03S2RRck1xWGVMd3pxYnhka2RHd19FYV9SSjRVNjc5V2V5aDFn?oc=5",
         "domain": "thailandbusinessnews",
         "language": "",
         "tone": 0,
-        "seendate": "20261202T080000Z",
+        "seendate": "20261205T012700Z",
         "source": "GoogleNews"
       },
       {
@@ -121359,7 +121174,7 @@
         "domain": "coindoo",
         "language": "",
         "tone": 0,
-        "seendate": "20261208T130507Z",
+        "seendate": "20261208T131929Z",
         "source": "GoogleNews"
       },
       {
@@ -121372,30 +121187,21 @@
         "source": "GoogleNews"
       },
       {
+        "title": "US Draft Targets Drones in Sudan Arms Embargo",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBnT29sX2prdlFvVzNYXzBsUHlpblBwcE1Ca0RIWXkxS08wZm5jeTRJNEd1S05DLVZkZzY0dk5wWFdzQWxKb2pHbzg0R01NUDRUM3NHbmdnQVdkOFVqNTluWGNsbmlBMnlQMUZldlNzcHZlOGVOekNRRE4xZUJpUQ?oc=5",
+        "domain": "wisevoter",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261208T183700Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "EU using Nazi-style tactics to punish dissent - Chay Bowes tells Tucker Carlson (VIDEO)",
         "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcHNyeklDZWE5TzZaV1pxZjFNVnpQQXA5TVYweWVXTXFtUFR4dWpNM1hZbXFsT3Baamx0MUtPbklNMVR4YkY4VE03LTlyR1FKM3o1NU45M0JzWjdtM2JTNTkzcnZ6VVNURFZDVDg3ckRmNFVOS0lyYkUydVdXc3BDTFU0Vzk2NGpIZExmcUpxZmRTdWxHek5CX2VWbmFKNFJkcE8waUVsOEdjdUpNak1XVHNwZGFJdW1pZ082OEVndVd2d3lqeDg2Zw?oc=5",
         "domain": "bignewsnetwork.com",
         "language": "",
         "tone": 0,
         "seendate": "20261204T224900Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Tagwirei’s Wife Bought 22 Dubai Apartments Worth $15M Before Sanctions: OCCRP",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWHNMUEJqUE9NTElSa2xkYmtPcklJR1RDcjhWV3BSaWl2LTFlVDJ1TmpHY1hMZUphdWtCUjRBM2FCSmktTGUybzRYaE9xSFVUaW5NNmtHdU5mcldkaVpNRVRIOVNUV0xFME53NFBUYnhPLWVJU0QyTlctZ1VqYy1yblBMc1BwRm9jaVIyTDd3YnRLUDBOWllDVU5VVEh4dllpZnVMTWtTOUFDM3hBZXlJdmxXU3F2U0Fwa2hTNlBGVVkyUGVIN2c?oc=5",
-        "domain": "thezimbabwemail",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261208T140907Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "China Calls for Global AI Rules as Debate Over Safety Grows",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ0MwdlR6cDVXZXFocWpfTUx5c0lKWFMtd1ljaXRSWDdRSnVKMDVPLWxQS00xNWtYb0pxbjhYaFRtbTRfRFVXbEdnaXhubFB4Wm9IempJNnBoUXU5dHVyNW45d3dJdHh2ZzdHbXdEZkl2bWxibmxLeV9Fc2NwNWx6cC1YSmF5WE9YUk85TE5IX0PSAY8BQVVfeXFMTnc5U1QtR3ZKRC1rOWo4QTkxSFlFTUMycldoa2pCQTJkbDBvSVV3OFJia2NEYkNhQUtDMGx6Yy1PUjVZV0hKZ2huSmRFN2NDU2wtcUcxQnRKNkpqV08xTTZRaUo1dkFNUjZPcUJVS1l1RWpQVmhyX0tXQ0FFOTVYYUx5aVYzMVlXZm55bnBkdTg?oc=5",
-        "domain": "torinews",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261208T092853Z",
         "source": "GoogleNews"
       }
     ]
