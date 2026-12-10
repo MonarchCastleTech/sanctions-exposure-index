@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2026-12-09T11:10:50.079262+00:00",
+    "generated": "2026-12-10T02:57:14.113739+00:00",
     "mode": "live",
     "sources": [
       "OFAC Sanctions List Service",
@@ -12,11 +12,11 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-09T11:09:03.881875+00:00",
+    "issued_at": "2026-12-10T02:55:27.665491+00:00",
     "horizon": "0-30 days",
     "classification": "sanctions-expansion-pressure-not-designation-probability",
-    "score": 23.0,
-    "level": "BASELINE",
+    "score": 48.5,
+    "level": "WATCH",
     "confidence": "HIGH",
     "confidence_score": 96.2,
     "components": [
@@ -24,14 +24,14 @@
         "id": "ofac_action_velocity",
         "label": "OFAC action velocity",
         "available": true,
-        "score": 32.0,
-        "releases_considered": 98,
-        "current_7d_designation_releases": 2,
-        "current_7d_all_releases": 2,
+        "score": 70.1,
+        "releases_considered": 100,
+        "current_7d_designation_releases": 5,
+        "current_7d_all_releases": 5,
         "prior_7d_designation_releases": 1,
         "baseline_weeks": 12,
-        "baseline_weekly_median": 3.5,
-        "anomaly_z": -0.67,
+        "baseline_weekly_median": 2.5,
+        "anomaly_z": 1.12,
         "themes": [
           "counter_narcotics",
           "counter_terrorism",
@@ -39,6 +39,53 @@
           "russia"
         ],
         "evidence": [
+          {
+            "title": "Treasury Targets Senior Cartel de Jalisco Nueva Generacion Leader's Network",
+            "url": "https://home.treasury.gov/news/press-releases/sb0708/",
+            "action_title": "Counter Terrorism and Counter Narcotics Designations",
+            "action_url": "https://ofac.treasury.gov/recent-actions/20261209",
+            "date": "2026-12-09",
+            "source": "OFAC/Treasury",
+            "posture_terms": [
+              "targets"
+            ],
+            "relief_terms": [],
+            "themes": [
+              "counter_narcotics",
+              "counter_terrorism"
+            ],
+            "designation_signal": true
+          },
+          {
+            "title": "CHART - CJNG Timeshare Fraud Network - December 2026",
+            "url": "https://ofac.treasury.gov/media/937401/download?inline",
+            "action_title": "Counter Terrorism and Counter Narcotics Designations",
+            "action_url": "https://ofac.treasury.gov/recent-actions/20261209",
+            "date": "2026-12-09",
+            "source": "OFAC/Treasury",
+            "posture_terms": [],
+            "relief_terms": [],
+            "themes": [
+              "counter_narcotics",
+              "counter_terrorism"
+            ],
+            "designation_signal": true
+          },
+          {
+            "title": "CHART - CJNG Influence Across Jalisco and Nayarit - December 2026",
+            "url": "https://ofac.treasury.gov/media/937396/download?inline",
+            "action_title": "Counter Terrorism and Counter Narcotics Designations",
+            "action_url": "https://ofac.treasury.gov/recent-actions/20261209",
+            "date": "2026-12-09",
+            "source": "OFAC/Treasury",
+            "posture_terms": [],
+            "relief_terms": [],
+            "themes": [
+              "counter_narcotics",
+              "counter_terrorism"
+            ],
+            "designation_signal": true
+          },
           {
             "title": "Operation Economic Outcast Targets Major Oil Network",
             "url": "https://home.treasury.gov/news/press-releases/sb0706/",
@@ -84,14 +131,14 @@
         "id": "sdn_delta_breadth",
         "label": "Exact SDN list delta",
         "available": true,
-        "score": 0.0,
-        "current_count": 19600,
+        "score": 82.5,
+        "current_count": 19633,
         "previous_count": 19600,
-        "added_count": 0,
+        "added_count": 33,
         "removed_count": 0,
-        "changed": false,
-        "publish_date": "2026-12-07",
-        "sha256": "0cc3a63a9bd13771188cbc638ee47f2df73166ec23ae8090143a0b65f33b8c5a",
+        "changed": true,
+        "publish_date": "2026-12-08",
+        "sha256": "318431aca44ef537b82f5269aa87585f26532648d59a3fa21e5169756b29c066",
         "top_programs": [
           {
             "program": "RUSSIA-EO14024",
@@ -127,7 +174,7 @@
           },
           {
             "program": "ILLICIT-DRUGS-EO14059",
-            "count": 493
+            "count": 492
           },
           {
             "program": "IRAN",
@@ -145,11 +192,11 @@
         "types": [
           {
             "type": "Unspecified",
-            "count": 10136
+            "count": 10146
           },
           {
             "type": "individual",
-            "count": 7558
+            "count": 7581
           },
           {
             "type": "vessel",
@@ -160,7 +207,128 @@
             "count": 342
           }
         ],
-        "added": [],
+        "added": [
+          {
+            "id": "58877",
+            "name": "GUTIERREZ AGUIRRE, Susana",
+            "type": "individual",
+            "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+          },
+          {
+            "id": "58878",
+            "name": "RANCHO ELIZABETH",
+            "type": "",
+            "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+          },
+          {
+            "id": "58994",
+            "name": "BERRELLEZ PELAYO, Edgar Ruben",
+            "type": "individual",
+            "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+          },
+          {
+            "id": "58995",
+            "name": "CABALLERO BROUSSET, Alberto",
+            "type": "individual",
+            "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+          },
+          {
+            "id": "58996",
+            "name": "ESPERON OTERO, Daniel",
+            "type": "individual",
+            "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+          },
+          {
+            "id": "58998",
+            "name": "CUSTODIA REVENUE",
+            "type": "",
+            "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+          },
+          {
+            "id": "59000",
+            "name": "HOSPEDAJE MXMAR, S.A. DE C.V.",
+            "type": "",
+            "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+          },
+          {
+            "id": "59001",
+            "name": "KVY LA CRUZ, S.A. DE C.V.",
+            "type": "",
+            "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+          },
+          {
+            "id": "59002",
+            "name": "SERVICIOS DLMAR, S.A. DE C.V.",
+            "type": "",
+            "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+          },
+          {
+            "id": "59003",
+            "name": "VACACIONES VG, S.A. DE C.V.",
+            "type": "",
+            "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+          },
+          {
+            "id": "59190",
+            "name": "MEDRANO PALOMERA, Roberto",
+            "type": "individual",
+            "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+          },
+          {
+            "id": "59191",
+            "name": "CUEVA COVARRUBIAS, Gabriel",
+            "type": "individual",
+            "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+          },
+          {
+            "id": "59192",
+            "name": "CENTRO CAMBIARIO TIO SAM S.A. DE C.V.",
+            "type": "",
+            "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+          },
+          {
+            "id": "59193",
+            "name": "SIDERCO S.A. DE C.V.",
+            "type": "",
+            "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+          },
+          {
+            "id": "59194",
+            "name": "GRUPO EMPRESARIAL GORILLA CROWN S.A. DE C.V.",
+            "type": "",
+            "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+          },
+          {
+            "id": "59195",
+            "name": "MARANATHA RANCHO LOS CUEVA S. DE P.R. DE R.L.",
+            "type": "",
+            "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+          },
+          {
+            "id": "59196",
+            "name": "MORIN FLORES, Raul",
+            "type": "individual",
+            "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+          },
+          {
+            "id": "59197",
+            "name": "MACHUCA BAILON, Jose Antonio",
+            "type": "individual",
+            "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+          },
+          {
+            "id": "59198",
+            "name": "OLAZABA RAZO, Fernando Antonio",
+            "type": "individual",
+            "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+          },
+          {
+            "id": "59199",
+            "name": "ROJAS GARCIA, Jose Manuel",
+            "type": "individual",
+            "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+          }
+        ],
         "removed": [],
         "retained": false
       },
@@ -168,14 +336,31 @@
         "id": "official_posture_shift",
         "label": "Official coercive-language shift",
         "available": true,
-        "score": 27.3,
-        "current_7d_releases": 2,
-        "current_weighted_term_rate": 2.75,
-        "baseline_weeks": 12,
-        "anomaly_z": 0.94,
-        "matched_release_count": 2,
+        "score": 10.1,
+        "current_7d_releases": 5,
+        "current_weighted_term_rate": 1.4,
+        "baseline_weeks": 11,
+        "anomaly_z": -0.87,
+        "matched_release_count": 3,
         "relief_release_count": 2,
         "evidence": [
+          {
+            "title": "Treasury Targets Senior Cartel de Jalisco Nueva Generacion Leader's Network",
+            "url": "https://home.treasury.gov/news/press-releases/sb0708/",
+            "action_title": "Counter Terrorism and Counter Narcotics Designations",
+            "action_url": "https://ofac.treasury.gov/recent-actions/20261209",
+            "date": "2026-12-09",
+            "source": "OFAC/Treasury",
+            "posture_terms": [
+              "targets"
+            ],
+            "relief_terms": [],
+            "themes": [
+              "counter_narcotics",
+              "counter_terrorism"
+            ],
+            "designation_signal": true
+          },
           {
             "title": "Operation Economic Outcast Targets Major Oil Network",
             "url": "https://home.treasury.gov/news/press-releases/sb0706/",
@@ -286,23 +471,30 @@
     ],
     "concurrence": {
       "active": false,
-      "official_components": [],
+      "official_components": [
+        "ofac_action_velocity",
+        "sdn_delta_breadth"
+      ],
       "market_component_elevated": false,
       "score_bonus": 0.0
     },
-    "alerts": [],
-    "history": [
+    "alerts": [
       {
-        "timestamp": "2026-10-02T12:26:25.966868+00:00",
-        "score": 41.1,
-        "level": "WATCH",
-        "components": {
-          "ofac_action_velocity": 83.5,
-          "sdn_delta_breadth": 0.0,
-          "official_posture_shift": 27.5,
-          "energy_market_dislocation": 24.9
-        }
+        "id": "sdn_delta_breadth",
+        "title": "Exact SDN list delta",
+        "score": 82.5,
+        "level": "SEVERE",
+        "why": "The official SDN file changed materially since the previous accepted snapshot."
       },
+      {
+        "id": "ofac_action_velocity",
+        "title": "OFAC action velocity",
+        "score": 70.1,
+        "level": "ELEVATED",
+        "why": "Official designation-linked releases are elevated against prior weekly activity."
+      }
+    ],
+    "history": [
       {
         "timestamp": "2026-10-02T22:09:15.495450+00:00",
         "score": 47.0,
@@ -2271,11 +2463,22 @@
           "official_posture_shift": 27.3,
           "energy_market_dislocation": 24.9
         }
+      },
+      {
+        "timestamp": "2026-12-10T02:55:27.665491+00:00",
+        "score": 48.5,
+        "level": "WATCH",
+        "components": {
+          "ofac_action_velocity": 70.1,
+          "sdn_delta_breadth": 82.5,
+          "official_posture_shift": 10.1,
+          "energy_market_dislocation": 24.9
+        }
       }
     ],
     "data_health": {
-      "sdn_entries": 19600,
-      "ofac_releases": 98,
+      "sdn_entries": 19633,
+      "ofac_releases": 100,
       "market_series_available": 2,
       "available_components": 4,
       "retained_components": [
@@ -2335,17 +2538,17 @@
   "stats": [
     {
       "label": "Expansion Pressure",
-      "value": "23.0/100",
-      "delta": "BASELINE"
+      "value": "48.5/100",
+      "delta": "WATCH"
     },
     {
       "label": "Official SDN Entries",
-      "value": "19,600",
-      "delta": "+0 since accepted snapshot"
+      "value": "19,633",
+      "delta": "+33 since accepted snapshot"
     },
     {
       "label": "Official Releases",
-      "value": "98",
+      "value": "100",
       "delta": "rolling official baseline"
     },
     {
@@ -2356,9 +2559,9 @@
   ],
   "live_data": {
     "ofac_sdn": {
-      "publish_date": "2026-12-07",
-      "sha256": "0cc3a63a9bd13771188cbc638ee47f2df73166ec23ae8090143a0b65f33b8c5a",
-      "count": 19600,
+      "publish_date": "2026-12-08",
+      "sha256": "318431aca44ef537b82f5269aa87585f26532648d59a3fa21e5169756b29c066",
+      "count": 19633,
       "entries": [
         {
           "id": "36",
@@ -53988,7 +54191,7 @@
           "id": "35939",
           "name": "FLORES MENDOZA, Severo",
           "type": "individual",
-          "program": "ILLICIT-DRUGS-EO14059"
+          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
         },
         {
           "id": "35956",
@@ -118977,6 +119180,18 @@
           "program": "IRAN-EO13902"
         },
         {
+          "id": "58877",
+          "name": "GUTIERREZ AGUIRRE, Susana",
+          "type": "individual",
+          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+        },
+        {
+          "id": "58878",
+          "name": "RANCHO ELIZABETH",
+          "type": "",
+          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+        },
+        {
           "id": "58879",
           "name": "FIRST FINANCIAL AND TECHNICAL DEVELOPMENT CENTER",
           "type": "",
@@ -119319,10 +119534,58 @@
           "program": "IRAN-EO13902"
         },
         {
+          "id": "58994",
+          "name": "BERRELLEZ PELAYO, Edgar Ruben",
+          "type": "individual",
+          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+        },
+        {
+          "id": "58995",
+          "name": "CABALLERO BROUSSET, Alberto",
+          "type": "individual",
+          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+        },
+        {
+          "id": "58996",
+          "name": "ESPERON OTERO, Daniel",
+          "type": "individual",
+          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+        },
+        {
           "id": "58997",
           "name": "BANCO INTERNACIONAL DE COMERCIO S.A.",
           "type": "",
           "program": "CUBA-EO14404"
+        },
+        {
+          "id": "58998",
+          "name": "CUSTODIA REVENUE",
+          "type": "",
+          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+        },
+        {
+          "id": "59000",
+          "name": "HOSPEDAJE MXMAR, S.A. DE C.V.",
+          "type": "",
+          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+        },
+        {
+          "id": "59001",
+          "name": "KVY LA CRUZ, S.A. DE C.V.",
+          "type": "",
+          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+        },
+        {
+          "id": "59002",
+          "name": "SERVICIOS DLMAR, S.A. DE C.V.",
+          "type": "",
+          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+        },
+        {
+          "id": "59003",
+          "name": "VACACIONES VG, S.A. DE C.V.",
+          "type": "",
+          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
         },
         {
           "id": "59031",
@@ -119703,6 +119966,144 @@
           "program": "SDGT"
         },
         {
+          "id": "59190",
+          "name": "MEDRANO PALOMERA, Roberto",
+          "type": "individual",
+          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+        },
+        {
+          "id": "59191",
+          "name": "CUEVA COVARRUBIAS, Gabriel",
+          "type": "individual",
+          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+        },
+        {
+          "id": "59192",
+          "name": "CENTRO CAMBIARIO TIO SAM S.A. DE C.V.",
+          "type": "",
+          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+        },
+        {
+          "id": "59193",
+          "name": "SIDERCO S.A. DE C.V.",
+          "type": "",
+          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+        },
+        {
+          "id": "59194",
+          "name": "GRUPO EMPRESARIAL GORILLA CROWN S.A. DE C.V.",
+          "type": "",
+          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+        },
+        {
+          "id": "59195",
+          "name": "MARANATHA RANCHO LOS CUEVA S. DE P.R. DE R.L.",
+          "type": "",
+          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+        },
+        {
+          "id": "59196",
+          "name": "MORIN FLORES, Raul",
+          "type": "individual",
+          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+        },
+        {
+          "id": "59197",
+          "name": "MACHUCA BAILON, Jose Antonio",
+          "type": "individual",
+          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+        },
+        {
+          "id": "59198",
+          "name": "OLAZABA RAZO, Fernando Antonio",
+          "type": "individual",
+          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+        },
+        {
+          "id": "59199",
+          "name": "ROJAS GARCIA, Jose Manuel",
+          "type": "individual",
+          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+        },
+        {
+          "id": "59200",
+          "name": "MURILLO PINEDA, Jose Ranferi",
+          "type": "individual",
+          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+        },
+        {
+          "id": "59201",
+          "name": "ARELLANO SANCHEZ, Eduardo",
+          "type": "individual",
+          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+        },
+        {
+          "id": "59202",
+          "name": "MURILLO PINEDA, Ranferi Eduardo",
+          "type": "individual",
+          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+        },
+        {
+          "id": "59204",
+          "name": "MACHAIN CHAVARIN, Hector Ivan",
+          "type": "individual",
+          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+        },
+        {
+          "id": "59205",
+          "name": "CONEJO CHAVEZ, Virginio",
+          "type": "individual",
+          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+        },
+        {
+          "id": "59206",
+          "name": "GARCIA ROJAS, Conrrado",
+          "type": "individual",
+          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+        },
+        {
+          "id": "59207",
+          "name": "DOMINGUEZ AGRAZ, Maclovio",
+          "type": "individual",
+          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+        },
+        {
+          "id": "59208",
+          "name": "MEZA ESPINOSA, Carlos Vidal",
+          "type": "individual",
+          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+        },
+        {
+          "id": "59209",
+          "name": "PARRA MARMOLEJO, Salvador Ulises",
+          "type": "individual",
+          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+        },
+        {
+          "id": "59210",
+          "name": "ISIORDIA MARQUEZ, Jorge Luis",
+          "type": "individual",
+          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+        },
+        {
+          "id": "59211",
+          "name": "LARIOS GARCIA, Martin",
+          "type": "individual",
+          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+        },
+        {
+          "id": "59212",
+          "name": "MARMOLEJO CARMONA, Edgar Eduardo",
+          "type": "individual",
+          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+        },
+        {
+          "id": "59213",
+          "name": "RIVERA NAVARRO, Nicolas",
+          "type": "individual",
+          "program": "SDGT] [ILLICIT-DRUGS-EO14059"
+        },
+        {
           "id": "59230",
           "name": "MELLAT EXCHANGE COMPANY",
           "type": "",
@@ -119966,6 +120367,30 @@
     "ofac_releases": {
       "releases": [
         {
+          "title": "Treasury Targets Senior Cartel de Jalisco Nueva Generacion Leader's Network",
+          "url": "https://home.treasury.gov/news/press-releases/sb0708/",
+          "action_title": "Counter Terrorism and Counter Narcotics Designations",
+          "action_url": "https://ofac.treasury.gov/recent-actions/20261209",
+          "date": "2026-12-09",
+          "source": "OFAC/Treasury"
+        },
+        {
+          "title": "CHART - CJNG Timeshare Fraud Network - December 2026",
+          "url": "https://ofac.treasury.gov/media/937401/download?inline",
+          "action_title": "Counter Terrorism and Counter Narcotics Designations",
+          "action_url": "https://ofac.treasury.gov/recent-actions/20261209",
+          "date": "2026-12-09",
+          "source": "OFAC/Treasury"
+        },
+        {
+          "title": "CHART - CJNG Influence Across Jalisco and Nayarit - December 2026",
+          "url": "https://ofac.treasury.gov/media/937396/download?inline",
+          "action_title": "Counter Terrorism and Counter Narcotics Designations",
+          "action_url": "https://ofac.treasury.gov/recent-actions/20261209",
+          "date": "2026-12-09",
+          "source": "OFAC/Treasury"
+        },
+        {
           "title": "Operation Economic Outcast Targets Major Oil Network",
           "url": "https://home.treasury.gov/news/press-releases/sb0706/",
           "action_title": "Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related Designations Removals",
@@ -120006,16 +120431,8 @@
           "source": "OFAC/Treasury"
         },
         {
-          "title": "Treasury Sanctions Major Drug Trafficking Organizations Supporting Terrorist Cartels",
-          "url": "https://home.treasury.gov/news/press-releases/sb0696/",
-          "action_title": "Counter Narcotics Designations; Cyber-related Designations; Issuance of Illicit Drugs General License; Issuance of Amended Russia-related General License and Frequently Asked Questions",
-          "action_url": "https://ofac.treasury.gov/recent-actions/20261119",
-          "date": "2026-11-19",
-          "source": "OFAC/Treasury"
-        },
-        {
-          "title": "Treasury Targets Cyber Scam Operators and Armed Group Facilitators in Southeast Asia",
-          "url": "https://home.treasury.gov/news/press-releases/sb0695/",
+          "title": "CHART - 'Ndrangheta Operations in Canada - November 2026",
+          "url": "https://ofac.treasury.gov/media/937336/download?inline",
           "action_title": "Counter Narcotics Designations; Cyber-related Designations; Issuance of Illicit Drugs General License; Issuance of Amended Russia-related General License and Frequently Asked Questions",
           "action_url": "https://ofac.treasury.gov/recent-actions/20261119",
           "date": "2026-11-19",
@@ -120030,8 +120447,16 @@
           "source": "OFAC/Treasury"
         },
         {
-          "title": "CHART - 'Ndrangheta Operations in Canada - November 2026",
-          "url": "https://ofac.treasury.gov/media/937336/download?inline",
+          "title": "Treasury Sanctions Major Drug Trafficking Organizations Supporting Terrorist Cartels",
+          "url": "https://home.treasury.gov/news/press-releases/sb0696/",
+          "action_title": "Counter Narcotics Designations; Cyber-related Designations; Issuance of Illicit Drugs General License; Issuance of Amended Russia-related General License and Frequently Asked Questions",
+          "action_url": "https://ofac.treasury.gov/recent-actions/20261119",
+          "date": "2026-11-19",
+          "source": "OFAC/Treasury"
+        },
+        {
+          "title": "Treasury Targets Cyber Scam Operators and Armed Group Facilitators in Southeast Asia",
+          "url": "https://home.treasury.gov/news/press-releases/sb0695/",
           "action_title": "Counter Narcotics Designations; Cyber-related Designations; Issuance of Illicit Drugs General License; Issuance of Amended Russia-related General License and Frequently Asked Questions",
           "action_url": "https://ofac.treasury.gov/recent-actions/20261119",
           "date": "2026-11-19",
@@ -120152,6 +120577,14 @@
         {
           "title": "Sanctioning Cuban State-Owned Banco Internacional de Comercio, S.A. (BICSA)",
           "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/10/sanctioning-cuban-state-owned-banco-internacional-de-comercio-s-a-bicsa/",
+          "action_title": "Iran-related Designations; Cuba Designation; Issuance of New and Amended General Licenses and Frequently Asked Questions",
+          "action_url": "https://ofac.treasury.gov/recent-actions/20261015",
+          "date": "2026-10-15",
+          "source": "OFAC/Treasury"
+        },
+        {
+          "title": "Operation Economic Outcast Targets Iran’s International Financial Networks and Shadow Banking Architecture",
+          "url": "https://home.treasury.gov/news/press-releases/sb0660/",
           "action_title": "Iran-related Designations; Cuba Designation; Issuance of New and Amended General Licenses and Frequently Asked Questions",
           "action_url": "https://ofac.treasury.gov/recent-actions/20261015",
           "date": "2026-10-15",
@@ -120318,16 +120751,16 @@
           "source": "OFAC/Treasury"
         },
         {
-          "title": "Terrorist Designation of Los Tiguerones",
-          "url": "https://www.state.gov/releases/office-of-the-spokesperson/2026/09/terrorist-designation-of-los-tiguerones/",
+          "title": "Treasury Cracks Down on Transnational Criminal Organization Behind Cyber Scam Operations Targeting Americans",
+          "url": "https://home.treasury.gov/news/press-releases/sb0624/",
           "action_title": "Transnational Criminal Organizations Designations; Counter Terrorism Designation; Issuance of New and Amended Frequently Asked Questions",
           "action_url": "https://ofac.treasury.gov/recent-actions/20260909",
           "date": "2026-09-09",
           "source": "OFAC/Treasury"
         },
         {
-          "title": "Treasury Cracks Down on Transnational Criminal Organization Behind Cyber Scam Operations Targeting Americans",
-          "url": "https://home.treasury.gov/news/press-releases/sb0624/",
+          "title": "Terrorist Designation of Los Tiguerones",
+          "url": "https://www.state.gov/releases/office-of-the-spokesperson/2026/09/terrorist-designation-of-los-tiguerones/",
           "action_title": "Transnational Criminal Organizations Designations; Counter Terrorism Designation; Issuance of New and Amended Frequently Asked Questions",
           "action_url": "https://ofac.treasury.gov/recent-actions/20260909",
           "date": "2026-09-09",
@@ -120406,16 +120839,16 @@
           "source": "OFAC/Treasury"
         },
         {
-          "title": "Imposing Sanctions on Cuban Regime Actors Associated with Marxist Subversive Networks and Corrupt Economic Dealings",
-          "url": "https://www.state.gov/releases/office-of-the-spokesperson/2026/08/imposing-sanctions-on-cuban-regime-actors-associated-with-marxist-subversive-networks-and-corrupt-economic-dealings-fact-sheet/",
+          "title": "Treasury Increases Sanctions on Hizballah and Targets Network Smuggling Millions in Cash for Hizballah",
+          "url": "https://home.treasury.gov/news/press-releases/sb0611",
           "action_title": "Counter Narcotics, Counter Terrorism, Cuba-related, and Iran-related Designations; Issuance of Russia-related General License; Issuance of Associated Frequently Asked Questions",
           "action_url": "https://ofac.treasury.gov/recent-actions/20260820",
           "date": "2026-08-20",
           "source": "OFAC/Treasury"
         },
         {
-          "title": "Treasury Increases Sanctions on Hizballah and Targets Network Smuggling Millions in Cash for Hizballah",
-          "url": "https://home.treasury.gov/news/press-releases/sb0611",
+          "title": "CHART - Ecuadorian Maritime Cocaine Trafficking Network - August 2026",
+          "url": "https://ofac.treasury.gov/media/936726/download?inline",
           "action_title": "Counter Narcotics, Counter Terrorism, Cuba-related, and Iran-related Designations; Issuance of Russia-related General License; Issuance of Associated Frequently Asked Questions",
           "action_url": "https://ofac.treasury.gov/recent-actions/20260820",
           "date": "2026-08-20",
@@ -120430,8 +120863,8 @@
           "source": "OFAC/Treasury"
         },
         {
-          "title": "CHART - Ecuadorian Maritime Cocaine Trafficking Network - August 2026",
-          "url": "https://ofac.treasury.gov/media/936726/download?inline",
+          "title": "Imposing Sanctions on Cuban Regime Actors Associated with Marxist Subversive Networks and Corrupt Economic Dealings",
+          "url": "https://www.state.gov/releases/office-of-the-spokesperson/2026/08/imposing-sanctions-on-cuban-regime-actors-associated-with-marxist-subversive-networks-and-corrupt-economic-dealings-fact-sheet/",
           "action_title": "Counter Narcotics, Counter Terrorism, Cuba-related, and Iran-related Designations; Issuance of Russia-related General License; Issuance of Associated Frequently Asked Questions",
           "action_url": "https://ofac.treasury.gov/recent-actions/20260820",
           "date": "2026-08-20",
@@ -120486,8 +120919,8 @@
           "source": "OFAC/Treasury"
         },
         {
-          "title": "Treasury Disrupts Muslim Brotherhood and Hamas Financial Networks",
-          "url": "https://home.treasury.gov/news/press-releases/sb0572",
+          "title": "Additional Sanctions Designations Targeting the Corrupt Cuban Communist Regime and its Financial Backers",
+          "url": "https://www.state.gov/releases/office-of-the-spokesperson/2026/07/additional-sanctions-designations-targeting-the-corrupt-cuban-communist-regime-and-its-financial-backers/",
           "action_title": "Counter Terrorism Designations; Counter Narcotics Designations; Cuba Designations; Belarus-related Designation Removal; Issuance of Cuba-related General Licenses",
           "action_url": "https://ofac.treasury.gov/recent-actions/20260723",
           "date": "2026-07-23",
@@ -120518,8 +120951,8 @@
           "source": "OFAC/Treasury"
         },
         {
-          "title": "Additional Sanctions Designations Targeting the Corrupt Cuban Communist Regime and its Financial Backers",
-          "url": "https://www.state.gov/releases/office-of-the-spokesperson/2026/07/additional-sanctions-designations-targeting-the-corrupt-cuban-communist-regime-and-its-financial-backers/",
+          "title": "Treasury Disrupts Muslim Brotherhood and Hamas Financial Networks",
+          "url": "https://home.treasury.gov/news/press-releases/sb0572",
           "action_title": "Counter Terrorism Designations; Counter Narcotics Designations; Cuba Designations; Belarus-related Designation Removal; Issuance of Cuba-related General Licenses",
           "action_url": "https://ofac.treasury.gov/recent-actions/20260723",
           "date": "2026-07-23",
@@ -120547,6 +120980,14 @@
           "action_title": "Iran-related Designations; Iran-related and Counter Terrorism Designation Update; Issuance of Iran-related General License",
           "action_url": "https://ofac.treasury.gov/recent-actions/20260714",
           "date": "2026-07-14",
+          "source": "OFAC/Treasury"
+        },
+        {
+          "title": "Further Sanctions on the Cuban Regime’s Sources of Funding and Tools of Oppression",
+          "url": "https://www.state.gov/releases/office-of-the-spokesperson/2026/07/further-sanctions-on-the-cuban-regimes-sources-of-funding-and-tools-of-oppression/",
+          "action_title": "Cyber-related Designations; Cuba Designations; Issuance of Cuba-related Frequently Asked Question",
+          "action_url": "https://ofac.treasury.gov/recent-actions/20260713",
+          "date": "2026-07-13",
           "source": "OFAC/Treasury"
         },
         {
@@ -120702,16 +121143,16 @@
           "source": "OFAC/Treasury"
         },
         {
-          "title": "U.S. Continues Maximum Pressure with Sanctions Targeting Iran’s Shadow Oil Economy",
-          "url": "https://www.state.gov/releases/office-of-the-spokesperson/2026/05/u-s-continues-maximum-pressure-with-sanctions-targeting-irans-shadow-oil-economy/",
+          "title": "Economic Fury Targets Illicit Oil Revenue Fueling Iran’s Military",
+          "url": "https://home.treasury.gov/news/press-releases/sb0510",
           "action_title": "Iran-related Designations; Issuance of Russia-related General License and Amended Frequently Asked Questions",
           "action_url": "https://ofac.treasury.gov/recent-actions/20260528_33",
           "date": "2026-05-28",
           "source": "OFAC/Treasury"
         },
         {
-          "title": "Economic Fury Targets Illicit Oil Revenue Fueling Iran’s Military",
-          "url": "https://home.treasury.gov/news/press-releases/sb0510",
+          "title": "U.S. Continues Maximum Pressure with Sanctions Targeting Iran’s Shadow Oil Economy",
+          "url": "https://www.state.gov/releases/office-of-the-spokesperson/2026/05/u-s-continues-maximum-pressure-with-sanctions-targeting-irans-shadow-oil-economy/",
           "action_title": "Iran-related Designations; Issuance of Russia-related General License and Amended Frequently Asked Questions",
           "action_url": "https://ofac.treasury.gov/recent-actions/20260528_33",
           "date": "2026-05-28",
@@ -120723,30 +121164,6 @@
           "action_title": "Designations Removals",
           "action_url": "https://ofac.treasury.gov/recent-actions/20260528",
           "date": "2026-05-28",
-          "source": "OFAC/Treasury"
-        },
-        {
-          "title": "Treasury Targets Hizballah-Aligned Officials Obstructing Peace and Disarmament",
-          "url": "https://home.treasury.gov/news/press-releases/sb0505",
-          "action_title": "Counter Terrorism Designations",
-          "action_url": "https://ofac.treasury.gov/recent-actions/20260521",
-          "date": "2026-05-21",
-          "source": "OFAC/Treasury"
-        },
-        {
-          "title": "Treasury Disrupts Sinaloa Cartel Narco-Terrorist Fentanyl Trafficking Operations",
-          "url": "https://home.treasury.gov/news/press-releases/sb0503",
-          "action_title": "Counter Narcotics and Counter Terrorism Designations",
-          "action_url": "https://ofac.treasury.gov/recent-actions/20260520",
-          "date": "2026-05-20",
-          "source": "OFAC/Treasury"
-        },
-        {
-          "title": "Treasury Targets Flotilla Organizers and Muslim Brotherhood Networks Supporting Hamas",
-          "url": "https://home.treasury.gov/news/press-releases/sb0501",
-          "action_title": "Counter Terrorism Designations; Iran-related Designations",
-          "action_url": "https://ofac.treasury.gov/recent-actions/20260519",
-          "date": "2026-05-19",
           "source": "OFAC/Treasury"
         }
       ],
@@ -120761,15 +121178,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20261208T160233Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "US Chip Export Rules Hit Taiwan Suppliers (2026)",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYkxaZzFtcnNQM2cwTXRjcEszS3o5YnVmb3VzbkRza0Z4RHNYcjdYbTJoVlM5U3ZTYjgtM2l2ZUs0UWE0V185a1dTck1lNjhpQi1tU1RWTEJ6STA0bXU5MjIxS3F6OWRNMENnVFM2eVQ4SjVJamQ0ZTJJa3FHMjhaN3k1MjY?oc=5",
-        "domain": "casrai",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261203T004523Z",
         "source": "GoogleNews"
       },
       {
@@ -120791,12 +121199,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Iran crypto evasion networks test US sanctions after 100-day Treasury drive",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zR1B4Zjh2Vll3ck40cEdHZkQ5bXBweW9OWmFycDk1RE1QZlFWZ29YVHZhcDN5aU1kWTIwSHRGSDVWREZxZzhfY09JeC1LaUxBMzgybzhiTTdreDRE?oc=5",
-        "domain": "thejerusalempost",
+        "title": "New U.S. Export Rules Push China's Advanced Chips Back Home",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rVUJxTHRlLUxrSWlHNjFycmtiQnJvbEduN0F2NVNxQ3NSTlppZ1dpaTFNNEhUNENzd1cyN3VpTzRYTkJTQnl6WjNuSHUtMGt2YVdOejJPOGxMbmJhclNtVWg2YVQwcVdSMTBvZE9MTmZZZjJxQ1BCbEZ5aTJmQXc?oc=5",
+        "domain": "trendforce",
         "language": "",
         "tone": 0,
-        "seendate": "20261205T004113Z",
+        "seendate": "20261209T080044Z",
         "source": "GoogleNews"
       },
       {
@@ -120809,12 +121217,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "New U.S. Export Rules Push China's Advanced Chips Back Home",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rVUJxTHRlLUxrSWlHNjFycmtiQnJvbEduN0F2NVNxQ3NSTlppZ1dpaTFNNEhUNENzd1cyN3VpTzRYTkJTQnl6WjNuSHUtMGt2YVdOejJPOGxMbmJhclNtVWg2YVQwcVdSMTBvZE9MTmZZZjJxQ1BCbEZ5aTJmQXc?oc=5",
-        "domain": "trendforce",
+        "title": "Iran crypto evasion networks test US sanctions after 100-day Treasury drive",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zR1B4Zjh2Vll3ck40cEdHZkQ5bXBweW9OWmFycDk1RE1QZlFWZ29YVHZhcDN5aU1kWTIwSHRGSDVWREZxZzhfY09JeC1LaUxBMzgybzhiTTdreDRE?oc=5",
+        "domain": "thejerusalempost",
         "language": "",
         "tone": 0,
-        "seendate": "20261209T080044Z",
+        "seendate": "20261205T004113Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "UK Private School Fined $182,309 for Accepting Tuition Fees Linked to Putin Ally",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeFpfZFN4NmhIWE1rNHpMTVU3Z2xlZ0VtQTc2M0Q0ZFdwQXpfQWFzbHk5LXhZRDh4OC1UX0lpNC12bEtPb19jWHlZVlZ5M2RERE5OMTc3U05Ja1pvZ0tvdG9TTFBGX1p0V2hoRGJNNmoxSWhhMm1qWklINUlNSUFMdEUtTVVxYVh3cmNrSjFhV05FbUpjdlR4M2M3V0lHclVXd0wwZl9FSFVsWk9RQnpGZlZ4a05va0Z6cGowS21ucHNfekQ0aWpMdEN2NXg?oc=5",
+        "domain": "universityherald",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261209T162219Z",
         "source": "GoogleNews"
       },
       {
@@ -120827,39 +121244,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "UK Sanctions the Company Behind Russia’s Starlink Rival",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVzBYajlLMHF4V2NfSjZMRFMzOC1TNmRGTDZPSDNGWGJ4bGo4WGdTeHhRbGU0TF9NTlhHZl9vUDAyVDBpOUlOVHRlaVRDS3AwbnEyTVdpb2h4TnVXeW43VTRjUmlLNU15Tk9RWnJwT1dFdXI4cEN3clQ4QTRrSGdtM24tZTFHbmk1eGIyV2RrSW94eFJXbWc?oc=5",
-        "domain": "mediasat.info",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261202T120042Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Anthropic CEO Amodei Rejects Unilateral AI Freeze, Says Only a Verifiable Global Halt Including China Would Work",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjM0JRTmx1ZnZpcHdESERFb3c5ZW15a3FaTFdMRnlDRVRDczRQRDJoZlNjSTBQN0dBSjZLaW9lemd2THJmUjdqRlBIb1JZTk1QZm4zdmhzZjR1WHRZdXJTcTRleDRkTHBEMWZybE8ycS1Oa1J0ZFE?oc=5",
         "domain": "biggofinance",
         "language": "",
         "tone": 0,
         "seendate": "20261207T181500Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "UK Sanctions Firms Behind Russia’s Starlink Rival Rassvet",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ05LeHpwSVVjb2NxUmpLQzVsVFlYd21KRlRhbFJjVGE4UENGTUN3ZTBCTldvZlMwTTU0ZzYxS0FlSS15QmdqOC1fRWZZNFpJcWhPSXg0cklOeEhnSnZPUFZtdzYxRllIZnlFWHRkNVFDNnRSWUhsbjdPODBlUi1rczA4STZ6cExEeTlGTzN0UDJlUDcwOGxNMGI4d9IBoAFBVV95cUxPb2VSRVU3c2lfRlpnbkg4NEpBR0xRQnhzMXY0cTFPYkNXN01mZXhac0x2Vk5TQXRvS1lRSXFuZUpaZXFBbzRxZzFIU3o1cXoza2VnS2g1dVNHdEpISGZlazhia3NDRzVTS3ljVVg5U1dkdHoxMG1JYW1SMGNfYk5ma3VXUzBacC1tcUlPcGloaUdvS2Zpejg2YzhvazhFajk5?oc=5",
-        "domain": "thedefensepost",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261202T181035Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "US–China Relations: What to Expect Over the Next 90 Days",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZzNRT1EtdkFZbi1GRjFJb3k2LWRJVFltZ01qZE10M1hQZnhkMUgxcTZZZDd2dEdEa1licmlxTGRPUXFSR05KMG1qbW5TV1hVVTFnSENiOFZ6TWlUQkphSFF0a0lORlhJQnBUdnZJeTU2SGpqczJUUkQ0WGp3LTc4RjU0YmFmRXhzdkEtTmdkZWZHSGIzNmhaa29R?oc=5",
-        "domain": "moderndiplomacy",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261206T230022Z",
         "source": "GoogleNews"
       },
       {
@@ -120881,12 +121271,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "UK private school fined nearly £150k for breaching Russia sanctions",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPem10NVh3aUYtYVQ5R3l0b1RnWGNQRTByLWxoSUI4LVVPN3JqQ3MtZXZKX1ZfOGN0cHhacmRWb2dCSHZTalduY1N5Z05YZWIxZlRWOXdfb1RjV1RpV2Y2ZkZvMV9idW9LcVBKSWVsYWF0Z09POW4zZEpXamxWREQxdVNxaksxLWppY3FoLUZtSlNqZ3Rlc0Utc1FxOVFGWnRL?oc=5",
-        "domain": "politico.eu",
+        "title": "US–China Relations: What to Expect Over the Next 90 Days",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZzNRT1EtdkFZbi1GRjFJb3k2LWRJVFltZ01qZE10M1hQZnhkMUgxcTZZZDd2dEdEa1licmlxTGRPUXFSR05KMG1qbW5TV1hVVTFnSENiOFZ6TWlUQkphSFF0a0lORlhJQnBUdnZJeTU2SGpqczJUUkQ0WGp3LTc4RjU0YmFmRXhzdkEtTmdkZWZHSGIzNmhaa29R?oc=5",
+        "domain": "moderndiplomacy",
         "language": "",
         "tone": 0,
-        "seendate": "20261208T145200Z",
+        "seendate": "20261206T230022Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Why Tighter Chip Export Controls Put Taiwan In A Tough Spot",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcXF1Q2w4Q1lYYTZmYVpwc0N2MTREdzZWUUZYb2FqTkctRFNnOThTUnhuTEZ2eDBLT2YzTnRWTDRGN3QwVzh5SkdZb0tTRFpvWGphRTdaNHY5TkhGc0dZYkc5aTZURWd5bXZwTTNONzdja3IyNUdDRGpwbGdtSERIcw?oc=5",
+        "domain": "news.google.com",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261207T120055Z",
         "source": "GoogleNews"
       },
       {
@@ -120899,30 +121298,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "UK Space Sanctions on Russia: 2026 Rassvet List",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc0pkUDdzQ0NUcDh6QWdLbThIdE9Xb01EdnU3akZvYzJMbS1OQWZiN0E0RzdKWUtBdU54RnVSMVg0ekR0SmlXWG1hekd4S0V1UXNNMHE2bDNRa3BRM2dHNUNBUzZCNE5vYllsS0RqeVBqaTBGSFR3TXdOUE5SbzZ1bGVwS0NRLXVR?oc=5",
-        "domain": "casrai",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261202T115728Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "US Export Rule Stalls Shipments: Progate November Revenue Drops Nearly 40%, First 11 Months Still a Record High for the Period",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zRkZWT0hSNl9fNUtuN1FmaXd5LVpuaDk2eDVQdm9CZHhqdHJTMXdkclZLNGtCME5UR3RCTEpOYThuLUpzb3JwR2JCY1p1QkVmbjl2NlFqN3RHd2haVS1kYW9rYmtvUmdRMjI1bVYzaDBxaDVBZGc?oc=5",
         "domain": "biggofinance",
         "language": "",
         "tone": 0,
         "seendate": "20261207T093500Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "UK Rassvet sanctions: 17 listings and Bureau 1440",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUDJmMU1tNXRUMWNuZnlYY0xHVjZVQ2FyV210Zl90NzV6S0NaUXEwYzB4SWU1VU9JQVFfd0RGVEQ3RmRXaTEzQ2J3aE1ic2Iyc0RoQ1ppUmk0SVRNaW9DZDNlZVl1N05PMktWVlI3UXV6XzA1X1EwY0hTVWRVVVJzRGtCX1lsY1gyV3RfTmxOX1FZWDNibkE?oc=5",
-        "domain": "neoteo",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261202T134227Z",
         "source": "GoogleNews"
       },
       {
@@ -120935,6 +121316,15 @@
         "source": "GoogleNews"
       },
       {
+        "title": "HMRC Publishes Details Of Two New Export Controls-related Compound Settlements",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV0dtdWhXc1hCWTI4ckpwQkwwUWJiQ2JpbENibm5MSWM3Y05zMjRJM2piRldLN2E0dzNWbWZQUVJwejdpTUNkMmZIY04zXzBFQ1Rhc05QMXNTV2VaOC1xbzdycXNxYVAyTWdrZ1JreERtREEzNFhUbHoySGkxZ0YwTzlqMUkyQkJYOVd0c0pqYmMwMFBzLU9kdEZ0SlpuNW1WNXNxZVMzbV9wWDBvTE1kZGNabDl5X3E3MmZqWk4wYklLX1lxeVZMMHFSWkRJU29jbW9wdkh2ZXMtNjdTR295bFpvRQ?oc=5",
+        "domain": "legal500",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261209T235457Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Frozen Okra Market 2026: Top Suppliers & Trends",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hUjhzUUwtb3c5cnVZUnJCaWM1Q0lIUlg0N1J6MlVxcTYyR0gtSFQwb09keEh2enJkZ3lYWmdWcHQ0VnIzQUJDR1l1UmFnSUJkYVZEcVFhcHRPak5UbE84?oc=5",
         "domain": "tridge",
@@ -120944,12 +121334,30 @@
         "source": "GoogleNews"
       },
       {
-        "title": "School in UK Fined $185B Over Sanctioned Russian’s Fees",
+        "title": "Sanctions Watchdog Fines London School $185K Over Russian Client’s Fees",
         "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZLXFjWlpQRzFuZEtldHdlNWlQOEhkTDZfZy1GMWo0T2ppb1JZUzljdXRxeGxJQ0x3cmZpQ1BsdmpGTGpDazhWTDRkNA?oc=5",
         "domain": "kyivpost",
         "language": "",
         "tone": 0,
         "seendate": "20261208T173818Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Nvidia's AI server pause is a filter, not a freeze: Foxconn, Quanta keep shipping while neoclouds wait",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnBTRUpmRjAtUHhxYlh0LXZSYjlhOFp1TXFMVmZoTUljYjFUYXNwTmlHUXEzZ0tzeTVtVG4wSjZ1eVh3Vl9FaFc0T0t1MVlhMWYzdlpjMHVwSUNTWkNrT2tBaGxQdFFJWmZIOUVrTDJyaDVrMlJnd2NYeDlkQjFDT1hrald5U056cDRaTWxLeHhLSTNCaGc?oc=5",
+        "domain": "digitimes",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261208T013750Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "UK private school fined nearly £150k for breaching Russia sanctions",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPem10NVh3aUYtYVQ5R3l0b1RnWGNQRTByLWxoSUI4LVVPN3JqQ3MtZXZKX1ZfOGN0cHhacmRWb2dCSHZTalduY1N5Z05YZWIxZlRWOXdfb1RjV1RpV2Y2ZkZvMV9idW9LcVBKSWVsYWF0Z09POW4zZEpXamxWREQxdVNxaksxLWppY3FoLUZtSlNqZ3Rlc0Utc1FxOVFGWnRL?oc=5",
+        "domain": "politico.eu",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261208T145200Z",
         "source": "GoogleNews"
       },
       {
@@ -120959,24 +121367,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20261204T052300Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "London private school fined nearly £150,000 over Russian sanctions breaches",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVkVkVUN5MC1IbXFEQWU3TGRXLUJiczFpN1pjNi1fbllLV1J6ZXBmQ25SVlE5WEdQY2NHMThxNXM0UW1Vdm85X2s2cE1oQUItTXlmOHRlY2E1ZWM1dWs5SnB0cHExQjhZd1pOUno2RWNEcnN2cWxrMnVDa3hEWE16Y2hvSnl6am81X1pUR3FOYWpxZVIxUHVnT1ZTcGY3YllPREFRcG5LRTBPN25fVzM2MmpqNNIBuAFBVV95cUxPT3JGU0luekNRS3VDYkZJUUFPNjVlblVBajhxS0RYRjlmcnF4UU9rSER3ckI4Ry1aVDcxbDhUQXppdkllMDdnaEhzcDlkNTBpUUs4c2FnaWxNOVIzTGo4ZWdBc1VGYWlhNlZfQnE2eFNUcUlELVVtSWpZU1FqRkdMU245M09PbzlVUUs3a2VyYW90S2VDd1Y3a3c2c3g0NmgtVEh6M0hHRVNyVWJBakFvbHlrSGkydHI5?oc=5",
-        "domain": "hromadske",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261209T093800Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "EU extends its global human rights sanctions until 2031",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNjI2aG9KaFJkZThuRnU5NXBOMURGTW1KUVRPS1I4RlBKRE9yUmpIcUtDeGU5UE84UV9JQXJaMkJHYV9uenVQMGpaMDdTVEZoNGxFa2JXMTdoeDQxTlhjcWhOc2stbFpqUUJZOWYweTlUblVQbnB2STk4SEc0bl9IUndlamRfQzRXMkVORDItNzdIZExvYmVqdnJqeE9OTEsxS0c4NU9hcw?oc=5",
-        "domain": "thebrusselstimes",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261203T030218Z",
         "source": "GoogleNews"
       },
       {
@@ -120998,21 +121388,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "UN Report Warns of Growing Security Threats, Terrorist Networks and Deepening Crisis Under Taliban Rule",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZWhHeGdrVlpoTjEzemZNOXEyMDNMc2RnYWJyYllpOFliNlhKUXhWTllzcm1ycXpteVVfUUNGLXhleEhOaTRSeFFyaDdWcU1DbzlLcmhKM0xSN0FQcTVpZ0NuT3BES3VyRWZZNDFjTEhRdFpIUUNPbjI1Vnd4c3Y4TmFESGYxREl3XzNVb1ZmWjRPZTJxYmw1b01LQzFGWlZyb2x4d2JYOW4xY1c4STNHNHBoS1FZRHpGaHhMaWQ0dThPMzJCVHM4RGljQVk?oc=5",
-        "domain": "kabulnow",
+        "title": "English Court Of Appeal Rejects Assignment Of ICSID Award Rights In Blasket v Spain",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMnNaREQxaFRtdTZnVEVBTlBpREQzS2JjLU44S2dLUXVTUmhkYzRhd0dKdkUwa2lOZEo0V3ltNk5iYTg4Wk9lZy1pQ2s5bHBTM1dSV0dzQlQwbTFzVGtYMkVCOXIyN3Z2TnBhZTRrMXBSX01fWXBYSklkOTI4dTY5a21fd3BlUExuSDRyeG5HVkZFdzJEbVJ5YVVWWnNkRW91ckdyeFc1OGxyd25IYk9DcTloYlhSRldOd1RvWHRpQ2VuU3VWOHRMWUxlX2c3REFXQmM5aGExRGRUZ0JfX1dz?oc=5",
+        "domain": "legal500",
         "language": "",
         "tone": 0,
-        "seendate": "20261205T123615Z",
+        "seendate": "20261209T112024Z",
         "source": "GoogleNews"
       },
       {
-        "title": "London imposed sanctions on russian company that develops \"analogue\" to Starlink for russia",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSkVObmp6LVlIaTdTREJCVHFmYW9rb2MzOXZLU1B3LWticG1DcU5Uamx2RERKQ2VQT1pMMzBRWnk0cW1Ra3lsWlFDVWF0M3VVM0RjS3ZQRmVueXBVemswaF8zOUVHOEhhLVRwVkU3WjBoTXVUNTNWR0xIQ0JuUWlJSTJWQzdxd0RDMUJINm9iSFo0ZEtKV3BSTUlLUWktTDJhQ3BXQThhNkFBemdOd2JLVFhGbzlpRzRWbzVIV0kwX2MzWWNaekRfOGNDTDRiOU9t0gHWAUFVX3lxTE0tNHpMbGFxUF9MTkdZRXZrcy14N0tOZnJpREJXN0o4dXNXcGJ4UE5LNkdYRmpxXzRTUTEwVlFLcmFDQU01WE5uRTZnV2JLRjY1WXVLdUpBOGZUNUFHcWZfWDEwTFlMQVU4MU9qOVFMY2stSHE5M2Y5YzFqRTQ1VWtCbzFnVFd2NndlU2xqbVdLYy1nb2hQdnlIS1BEVDJXRlpqSHhYcXFMTXprbVdLdHk4T1NyLTFLcmRuNWRiN0FSWjRrUmtUOTJsQUVJM2t0WnJURmhnSVE?oc=5",
-        "domain": "ukranews",
+        "title": "London private school fined nearly £150,000 over Russian sanctions breaches",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVkVkVUN5MC1IbXFEQWU3TGRXLUJiczFpN1pjNi1fbllLV1J6ZXBmQ25SVlE5WEdQY2NHMThxNXM0UW1Vdm85X2s2cE1oQUItTXlmOHRlY2E1ZWM1dWs5SnB0cHExQjhZd1pOUno2RWNEcnN2cWxrMnVDa3hEWE16Y2hvSnl6am81X1pUR3FOYWpxZVIxUHVnT1ZTcGY3YllPREFRcG5LRTBPN25fVzM2MmpqNNIBuAFBVV95cUxPT3JGU0luekNRS3VDYkZJUUFPNjVlblVBajhxS0RYRjlmcnF4UU9rSER3ckI4Ry1aVDcxbDhUQXppdkllMDdnaEhzcDlkNTBpUUs4c2FnaWxNOVIzTGo4ZWdBc1VGYWlhNlZfQnE2eFNUcUlELVVtSWpZU1FqRkdMU245M09PbzlVUUs3a2VyYW90S2VDd1Y3a3c2c3g0NmgtVEh6M0hHRVNyVWJBakFvbHlrSGkydHI5?oc=5",
+        "domain": "hromadske",
         "language": "",
         "tone": 0,
-        "seendate": "20261202T204429Z",
+        "seendate": "20261209T093800Z",
         "source": "GoogleNews"
       },
       {
@@ -121043,15 +121433,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Gov’t welcomes blocking of sanctions against Malong",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ielVVTzhIcUtrZmkwMUNRaDN4NWp3aVNDTTRCR1Z0VWl4VkRobnJuQV9mbFpZMVJrajN0Q1BRcDlzcXZDUHo4cjdDU3lpQkQtSFRTQWlOTXhHZy1WMVY0U0l0RGFwX1I3MXB0YmZB0gFzQVVfeXFMUDg5X0oxOGc5MExPd2pQWklNeWJWdlZMdlZreFZ1TWZjMUFUdkVJdmxZMGpvOTYxZ29BVkJ0TDlvTU52djJtWVlsR21rcU51Tlo5cjRROWJib3NkT1Etdmp5M1Y2NzU2QWtNWDJnZV8tTVZyTQ?oc=5",
-        "domain": "eyeradio",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261207T111721Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Binance US$6.5bn worldwide freezing order served on thousands of respondents",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYlV5SEtLRVBnT2pzUDV4U29qbFhZVnNFSlk0MWFhMmw4N0cwM1RUV2hwYmdaN1lJcGRCUU5nSDlmS1JRSXdTQlkxVXZPNFptUjhJODU4dW8xZmloa1VmU2JXcl83ZUVJdzJGaXkxTnNha0dZcXpVY05adTJSaDZVNmo4TkNDZEVRQlU3ZW9pcTJ6WTJ5T2hubTQ2dThNb3kycmJrbUpGcG9NaC1JdkxLeGJjTzAxMnB2RzBHMFp1QmtfenFY?oc=5",
         "domain": "farrerco",
@@ -121070,21 +121451,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "London private school fined £140k for taking fee payments from family of sanctioned Russian",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdnZGN3V2YUxhbTdWUjFrNXZXZkE0c3J2cFY0ZkV4WUdWdFVtRnFtMkhhSV9DaXBpeXZnb0xtbGZKeG1SUXczUzBOUjhXMTZ1aXpjZHNSSkNXQV9NZUpobks5aW5hdGRueHUySGstcFhFa1dqSWtsZVJQRFJ3Sl9QSVcxN3Y2QkZwMDhvZmY0bHBRZXBCTW5hVGd0UXVMVHdld3B0ZTluU2RldWRSajJHc3ptN2ExWWc?oc=5",
-        "domain": "newswav",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261208T171450Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Maryland Sen. Van Hollen Threatens To Freeze Commerce Funding Over Megaspeed Tech Diversion",
         "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQXpHNmc4OEtRZGZYYThGVkJaZGplRXFtckJyM0p1MTc3NEZOVDV2SkNlV1M0T2pjSnlsenRWdUpJQW95bG0tRVdJM3NlTldoRk9pdUlGbkROdlUwRXk0clVCTlhlUEN6UExUSmFXOXFlejNQM1luOUdhQXZNWDVkSEhR?oc=5",
         "domain": "aol.ca",
         "language": "",
         "tone": 0,
         "seendate": "20261206T144830Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Croydon private school fined for breach of Russian sanctions involving former Crimean governor",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRU5YUVlCRjJCVWFTQWx1dXlmcHVpRVl6dzRJanhMY0kzR0xaN2NhU3NYeFViRVZIbjdqM2JURkRSYVBQUVEyTTJ5ZGRVcU05eEFfaHVnM1NfcUxyMFF3TGRmMVc3OGRydFFqYVZ0RUlOdURzMFB0VU1iTnhJSXJkUXBCdTEySXdOZTdBSTV6WkRBS1NPVllSSGU5bS1VaWdPT3NQa1JB?oc=5",
+        "domain": "eastlondonlines",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261209T170341Z",
         "source": "GoogleNews"
       },
       {
@@ -121142,6 +121523,15 @@
         "source": "GoogleNews"
       },
       {
+        "title": "London private school fined £140k for taking fee payments from family of sanctioned Russian",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdnZGN3V2YUxhbTdWUjFrNXZXZkE0c3J2cFY0ZkV4WUdWdFVtRnFtMkhhSV9DaXBpeXZnb0xtbGZKeG1SUXczUzBOUjhXMTZ1aXpjZHNSSkNXQV9NZUpobks5aW5hdGRueHUySGstcFhFa1dqSWtsZVJQRFJ3Sl9QSVcxN3Y2QkZwMDhvZmY0bHBRZXBCTW5hVGd0UXVMVHdld3B0ZTluU2RldWRSajJHc3ptN2ExWWc?oc=5",
+        "domain": "newswav",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261208T171450Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "EU Extends Entry Bans on Thousands Linked to Russia, Belarus and Other Sanctions Regimes",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtbldSSVB0X0JNYkIxckM5d2hSMVRMcDNDTWVLXzladU5uZ25fODREd3FCREh4Ukp3WGhybmgxcjR0YUxrV1F3UWZuQ2lZZDNrTEtHOFZrbjdRMXppZXBYZjVHY0R3cE1vdWc?oc=5",
         "domain": "schengenvisainfo",
@@ -121160,12 +121550,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "EU Sanctions Wildberries Owner Tetiana Kim in New Russia Measures",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcDJSNzV0Tndhc0Fab19rTVZvTU5qV1R1UnVMcFFCY19UX3ZMOWVETHd4T0tDeXEzSG9lbXN6VVg5X04tSjNqX1IySVhXRU9ZMEh5QUJoUmVSOUZabzloMnRXSHQzNGFXTmNzbUpvQVlUSURZYWpqQ1dDWkRnQUpWanpmVTY3ZHJxaFllbVdZNmh5dw?oc=5",
+        "title": "Nvidia’s Jensen Huang acknowledges chip smuggling to China as senators press him on export controls",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWmVxWkdzd1pZUHNrSHFEc0swaktacU9SZUtXRFA2Q2tMcm4yZnBQd3lRT3NSRXpXeFhJV0h3YlZJZU40anU4OWxpMHpLenVzMHBhcWxxNEJCNXpGazJqQldacWJYSWFMdUFUY3V0YjNqWTVfejFfQ1ZXejRJUG4wYnB3QUpEMjR4VWxfNFJ6LWRVS3JIZkZ1NDdxSjRmQWhQLU13b1lWSFYxN0dtNUJ0WHFac2JvTk4tRDhGb0VQc0xnOXhEYUNoWUpzcGdVUGFTc09n?oc=5",
         "domain": "journalarta",
         "language": "",
         "tone": 0,
-        "seendate": "20261203T055820Z",
+        "seendate": "20261203T224042Z",
         "source": "GoogleNews"
       },
       {
@@ -121175,6 +121565,15 @@
         "language": "",
         "tone": 0,
         "seendate": "20261208T131929Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "EU Sanctions Wildberries Owner Tetiana Kim in New Russia Measures",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcDJSNzV0Tndhc0Fab19rTVZvTU5qV1R1UnVMcFFCY19UX3ZMOWVETHd4T0tDeXEzSG9lbXN6VVg5X04tSjNqX1IySVhXRU9ZMEh5QUJoUmVSOUZabzloMnRXSHQzNGFXTmNzbUpvQVlUSURZYWpqQ1dDWkRnQUpWanpmVTY3ZHJxaFllbVdZNmh5dw?oc=5",
+        "domain": "journalarta",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261203T055820Z",
         "source": "GoogleNews"
       },
       {
@@ -121203,10 +121602,52 @@
         "tone": 0,
         "seendate": "20261204T224900Z",
         "source": "GoogleNews"
+      },
+      {
+        "title": "Private school trust hit with HUGE fine over 'serious' breaches of Russian sanctions",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcnpIYVYyX3BIMjBqWGhvM1JfbmE5VGR2cFE5UFRMb0pTcGZsc1FMTXhzcERFSXhWWUp1S0lsNGNaVlBYSzkzXzdEZXJvUEI3N1UtMVpvZ3JsNDF3UmdVdW9zVzc4NklMSDEyNWEyeWRZX0dpOWVxTFREV0V5SlNIN3lMRUx6YVJxNjB5MmF0WmpwdWV1VDJHaW85NVBxaFExX3g1QQ?oc=5",
+        "domain": "londonnow",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261208T143634Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Tagwirei’s Wife Bought 22 Dubai Apartments Worth $15M Before Sanctions: OCCRP",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWHNMUEJqUE9NTElSa2xkYmtPcklJR1RDcjhWV3BSaWl2LTFlVDJ1TmpHY1hMZUphdWtCUjRBM2FCSmktTGUybzRYaE9xSFVUaW5NNmtHdU5mcldkaVpNRVRIOVNUV0xFME53NFBUYnhPLWVJU0QyTlctZ1VqYy1yblBMc1BwRm9jaVIyTDd3YnRLUDBOWllDVU5VVEh4dllpZnVMTWtTOUFDM3hBZXlJdmxXU3F2U0Fwa2hTNlBGVVkyUGVIN2c?oc=5",
+        "domain": "thezimbabwemail",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261208T140907Z",
+        "source": "GoogleNews"
       }
     ]
   },
   "events": [
+    {
+      "title": "Treasury Targets Senior Cartel de Jalisco Nueva Generacion Leader's Network",
+      "url": "https://home.treasury.gov/news/press-releases/sb0708/",
+      "action_title": "Counter Terrorism and Counter Narcotics Designations",
+      "action_url": "https://ofac.treasury.gov/recent-actions/20261209",
+      "date": "2026-12-09",
+      "source": "OFAC/Treasury"
+    },
+    {
+      "title": "CHART - CJNG Timeshare Fraud Network - December 2026",
+      "url": "https://ofac.treasury.gov/media/937401/download?inline",
+      "action_title": "Counter Terrorism and Counter Narcotics Designations",
+      "action_url": "https://ofac.treasury.gov/recent-actions/20261209",
+      "date": "2026-12-09",
+      "source": "OFAC/Treasury"
+    },
+    {
+      "title": "CHART - CJNG Influence Across Jalisco and Nayarit - December 2026",
+      "url": "https://ofac.treasury.gov/media/937396/download?inline",
+      "action_title": "Counter Terrorism and Counter Narcotics Designations",
+      "action_url": "https://ofac.treasury.gov/recent-actions/20261209",
+      "date": "2026-12-09",
+      "source": "OFAC/Treasury"
+    },
     {
       "title": "Operation Economic Outcast Targets Major Oil Network",
       "url": "https://home.treasury.gov/news/press-releases/sb0706/",
@@ -121248,16 +121689,8 @@
       "source": "OFAC/Treasury"
     },
     {
-      "title": "Treasury Sanctions Major Drug Trafficking Organizations Supporting Terrorist Cartels",
-      "url": "https://home.treasury.gov/news/press-releases/sb0696/",
-      "action_title": "Counter Narcotics Designations; Cyber-related Designations; Issuance of Illicit Drugs General License; Issuance of Amended Russia-related General License and Frequently Asked Questions",
-      "action_url": "https://ofac.treasury.gov/recent-actions/20261119",
-      "date": "2026-11-19",
-      "source": "OFAC/Treasury"
-    },
-    {
-      "title": "Treasury Targets Cyber Scam Operators and Armed Group Facilitators in Southeast Asia",
-      "url": "https://home.treasury.gov/news/press-releases/sb0695/",
+      "title": "CHART - 'Ndrangheta Operations in Canada - November 2026",
+      "url": "https://ofac.treasury.gov/media/937336/download?inline",
       "action_title": "Counter Narcotics Designations; Cyber-related Designations; Issuance of Illicit Drugs General License; Issuance of Amended Russia-related General License and Frequently Asked Questions",
       "action_url": "https://ofac.treasury.gov/recent-actions/20261119",
       "date": "2026-11-19",
@@ -121272,8 +121705,16 @@
       "source": "OFAC/Treasury"
     },
     {
-      "title": "CHART - 'Ndrangheta Operations in Canada - November 2026",
-      "url": "https://ofac.treasury.gov/media/937336/download?inline",
+      "title": "Treasury Sanctions Major Drug Trafficking Organizations Supporting Terrorist Cartels",
+      "url": "https://home.treasury.gov/news/press-releases/sb0696/",
+      "action_title": "Counter Narcotics Designations; Cyber-related Designations; Issuance of Illicit Drugs General License; Issuance of Amended Russia-related General License and Frequently Asked Questions",
+      "action_url": "https://ofac.treasury.gov/recent-actions/20261119",
+      "date": "2026-11-19",
+      "source": "OFAC/Treasury"
+    },
+    {
+      "title": "Treasury Targets Cyber Scam Operators and Armed Group Facilitators in Southeast Asia",
+      "url": "https://home.treasury.gov/news/press-releases/sb0695/",
       "action_title": "Counter Narcotics Designations; Cyber-related Designations; Issuance of Illicit Drugs General License; Issuance of Amended Russia-related General License and Frequently Asked Questions",
       "action_url": "https://ofac.treasury.gov/recent-actions/20261119",
       "date": "2026-11-19",
@@ -121301,30 +121742,6 @@
       "action_title": "Counter Narcotics and Counter Terrorism Designations",
       "action_url": "https://ofac.treasury.gov/recent-actions/20261113",
       "date": "2026-11-13",
-      "source": "OFAC/Treasury"
-    },
-    {
-      "title": "Treasury Sanctions Guatemalan Drug Trafficking Organizations Supporting Mexican Narco-Terrorist Cartels",
-      "url": "https://home.treasury.gov/news/press-releases/sb0689/",
-      "action_title": "Counter Narcotics and Counter Terrorism Designations",
-      "action_url": "https://ofac.treasury.gov/recent-actions/20261113",
-      "date": "2026-11-13",
-      "source": "OFAC/Treasury"
-    },
-    {
-      "title": "Operation Economic Outcast Sanctions Eight Canadian Money Services Businesses Enabling Iranian Regime",
-      "url": "https://home.treasury.gov/news/press-releases/sb0686/",
-      "action_title": "Iran-related Designations",
-      "action_url": "https://ofac.treasury.gov/recent-actions/20261106",
-      "date": "2026-11-06",
-      "source": "OFAC/Treasury"
-    },
-    {
-      "title": "Further Sanctions on the Cuban Regime's Foreign Military Support and Illicit Revenue Networks",
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/further-sanctions-on-the-cuban-regimes-foreign-military-support-and-illicit-revenue-networks-fact-sheet/",
-      "action_title": "Cyber-related and Transnational Criminal Organizations Designations; Cuba Designations; Publication of Cuba-related Determination",
-      "action_url": "https://ofac.treasury.gov/recent-actions/20261105",
-      "date": "2026-11-05",
       "source": "OFAC/Treasury"
     }
   ],
