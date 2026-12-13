@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2026-12-12T09:29:15.715798+00:00",
+    "generated": "2026-12-13T04:21:15.777159+00:00",
     "mode": "live",
     "sources": [
       "OFAC Sanctions List Service",
@@ -12,7 +12,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-12T09:27:29.290190+00:00",
+    "issued_at": "2026-12-13T04:19:29.608080+00:00",
     "horizon": "0-30 days",
     "classification": "sanctions-expansion-pressure-not-designation-probability",
     "score": 32.0,
@@ -366,17 +366,6 @@
       }
     ],
     "history": [
-      {
-        "timestamp": "2026-10-03T16:12:55.001380+00:00",
-        "score": 44.5,
-        "level": "WATCH",
-        "components": {
-          "ofac_action_velocity": 89.1,
-          "sdn_delta_breadth": 0.0,
-          "official_posture_shift": 33.3,
-          "energy_market_dislocation": 24.9
-        }
-      },
       {
         "timestamp": "2026-10-03T21:10:46.340117+00:00",
         "score": 44.5,
@@ -2337,6 +2326,17 @@
       },
       {
         "timestamp": "2026-12-12T09:27:29.290190+00:00",
+        "score": 32.0,
+        "level": "BASELINE",
+        "components": {
+          "ofac_action_velocity": 70.1,
+          "sdn_delta_breadth": 0.0,
+          "official_posture_shift": 10.1,
+          "energy_market_dislocation": 24.9
+        }
+      },
+      {
+        "timestamp": "2026-12-13T04:19:29.608080+00:00",
         "score": 32.0,
         "level": "BASELINE",
         "components": {
@@ -121118,6 +121118,24 @@
         "source": "GoogleNews"
       },
       {
+        "title": "United Nations Security Council votes unanimously to extend sanctions on Sudan",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONGY0SzNPRGVsWmZOdFlJY0tWUEZ4TWd1T1YxRkcwUU45d2dvN0VWWHRmRl9tcG84UXA2WnpHTnNPczh4RzRJbzY1dGprZDh1NmJlMUpxSlcxRS0zV2RKOHpYTzdLVTJ2TVFXZWVPSjFnbUNpUUp1a29zLWhGR0h6aVpMandSS1Jfc3dnSVZlZHRJVVY3b0IweVBtU25xempRQUNqN3VwbGpLbnkwOENFS0tFZWgtX2Mz?oc=5",
+        "domain": "africanewsenglish",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261212T140805Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "An expensive lesson: OFSI fines Royal Russell School £140,000",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLVB0aXpqNmUxUjNpczlCWkpMSUJCdXRBMGZYa3c2UHp6eFRNUHBkQ1R1RzJIUkVBd3NDVmVLM3JCNHFEWThEUWRzY1k1ek1LcVRvV3I4dEltNnhoQnZBRGg0TmZDTC1ER2FqSVZmMUtnb3ViVHBWaE5WNC1pOUhWeE5XaF9BeEdtd1BvUW5mTGR4T0VzeVBIb1FFQnlWZ1pQLXpKaDVB?oc=5",
+        "domain": "stephensonharwood",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261211T230147Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Congress has just days to decide funding levels, defense priorities, and dozens of pending nominations",
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYjJCaGlBb0ViQjJFSFpkekUzRGxCR3NnOW9SdFEwOWl3YzFTYlNKZmNyU0h1UFVGakRLd0gyV25DTDdQMTlqeG5OdHVwSVo5bzlSNGJTcGVwUmpyOHp1VThzMzIzN3NlNF9Sa3ZNNVhLU0FFQ2FldVo2ZFlkZ1l4U0FSYl8tUXR4aUVlMFQ2czNhN25qeTIwMk9kRVFyMVVRNGdldjZsTm91a09xR2Nqb1RYbF96RngzUkxydFFIOHJCeGkzS25ZR0F6a1BqNUlnbEJWamkzTEo3X0VqOTdIYjBhVQ?oc=5",
         "domain": "federalnewsnetwork",
@@ -121145,30 +121163,21 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Switzerland Allows Reinvestment of Frozen Libyan Cash Reserves",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcEFiTzVTYWFDOHFxdmxkMzhzMFJlRW1QXzhfRi1hUy1mRUkxczl2bmJJaE9hTnpaOGZfWWY3Ukg1Z0NNY1lEbkJCLVBZNUFnMnVnVW5zTHZVZU9IUktHSlYwbGh5TUJudTR3MHJNaHBZU3JNcFlWSXBWQzNCRUdqZVJWZ0NRSXI2M3lkNGZTcTlxbVhhOWJISkJuZ1BONktvMWVDUUNEQ2pLNkdqU2RiM1dtb0paRmJNbktYVXZPLU5LRE16Z3VmQkp5eEdKVmpid1VQaQ?oc=5",
+        "domain": "libyaherald",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261212T124200Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "US–China Relations: What to Expect Over the Next 90 Days",
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZzNRT1EtdkFZbi1GRjFJb3k2LWRJVFltZ01qZE10M1hQZnhkMUgxcTZZZDd2dEdEa1licmlxTGRPUXFSR05KMG1qbW5TV1hVVTFnSENiOFZ6TWlUQkphSFF0a0lORlhJQnBUdnZJeTU2SGpqczJUUkQ0WGp3LTc4RjU0YmFmRXhzdkEtTmdkZWZHSGIzNmhaa29R?oc=5",
         "domain": "moderndiplomacy",
         "language": "",
         "tone": 0,
         "seendate": "20261206T230022Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "US AI Chip Export Controls Halt Southeast Asia Data Centre Projects",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1oejAyZUltQlhtOV9JRW52UXQyQXU2OVBPdy1WcFpENy1lbVVFV1A0aDVMeWZPVkhFSVp5X3hhTzdPWFQ1Vno4WUVqUlBCRlI1U1doSTlQYw?oc=5",
-        "domain": "oecdaipolicyobservatory",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261210T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Rubio says US chip export controls must be enforced",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY0hrSkpjWU93SHBkUzU5WUl5WjZRTmxJMGpncjlZbWtwVXA1MUJvMlltaFY3a1BSNm92eDh5NWhRa1laQWt4Y3FTODFUQVc2d2xsMjdjcVFCdkYxOE9BNjE0bWJVZV9PSTVhVkhRb05GZXZ3WWJGbWZZcUVaeTNwNGt2MWE5UlJZV2xQR0Y5Y3Jvd0syVjBrREREY9IBoAFBVV95cUxQRW5iUkRXaWRCWUtrOTV6akZWendyWUFfQ1BqczdRNkwyNTRRSTk0YnNnc3BSby1iRXFnNFpFZTBJTkEtb2MzVG9TSV96WkluSUU4aTE3dGNtNHR6NGtwcUJOekprNGYxakw0NTloandxTmJKWmlFVFJCcDhoMU12UUhJYVJ0T1NvRGN3Ny1WOXRxZUswc0VlVlhxOTZIQ0FZ?oc=5",
-        "domain": "thekoreatimes",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261209T184600Z",
         "source": "GoogleNews"
       },
       {
@@ -121181,21 +121190,30 @@
         "source": "GoogleNews"
       },
       {
-        "title": "UK private school fined nearly £150k for breaching Russia sanctions",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPem10NVh3aUYtYVQ5R3l0b1RnWGNQRTByLWxoSUI4LVVPN3JqQ3MtZXZKX1ZfOGN0cHhacmRWb2dCSHZTalduY1N5Z05YZWIxZlRWOXdfb1RjV1RpV2Y2ZkZvMV9idW9LcVBKSWVsYWF0Z09POW4zZEpXamxWREQxdVNxaksxLWppY3FoLUZtSlNqZ3Rlc0Utc1FxOVFGWnRL?oc=5",
-        "domain": "politico.eu",
+        "title": "Sanctions Update: December 7, 2026",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU3Zvb2ExN0FtRTh1UGlnenNCWVItTzlMTUVnMVBYZ2s2R21Uc2hFZjJVc1FnRzNrNjJycnRhUFd1TDdNaXlNcmdrNEVKbGZjVTF0czE1VkFtQ08zYmsyWVlzd2h0Qng0d3JOeG1uMGlwUi04YTZ4OE05QTdsNlJ5NWxpOGd1ZVBXa3VraHlvM2pDY0RzYmZuVkRYbw?oc=5",
+        "domain": "legal500",
         "language": "",
         "tone": 0,
-        "seendate": "20261208T145200Z",
+        "seendate": "20261208T083338Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Anthropic CEO backs AI pause on one condition",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYks0a3FzcldzYnVQR2l0UmQyM2xQajJmZDdJTjlNSThCaDQ2d0ZZS0NLTTVCSXFtTFBVSFd6M25US04yYnJuNUZTV1Z6aDQ2QWpmUExQY3YtclNuV29PbWlfSF9BWnJWQW84bnBEUlhHOVljclVtVnJRZHlrWEEzZERZY0NKQWY0Mm1WedIBkgFBVV95cUxPT1RuaXJCcndhQ1IzSHNKZnR4dWNDRjQwcXZjRjR6VTdSWXVKcUZjNDJ2WV9MUWtqQ1EzbGQ4S01aZXRfY3BjZ1FESkJVeVhZdGg2OHVZOVMwQzRhbWtTMURpR1RlUmF5Y1AyenhmeWd4V2ItV2QzLThLajFNdEotTVJGUzVzNVhYSlJyLVltWVA2dw?oc=5",
-        "domain": "foxbusiness",
+        "title": "[News] U.S. Curbs Hit ASIC Firms as TSMC Reportedly Halts Certain China-Bound Shipments, 1Q27 Wafer Starts at Risk",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNT1Q0UUZ2RVduNDd4Skc5XzJTckhaT2JjSEJPVVE3QlV4VjU2N0drMXFPT0hoZ1haUXhDUFpHVHh6Q1dkR05JSzhIMUhtMVVidU1pdFRheWdyY3JSdW4wZGRnMjg2VlF6emlxc2JvXy1vc0lFS0lyV3ZHUXIydFNvSlY2OVBaLW1XSzQ1UTVsVlptMXQxaVhuLWZGN1picmNyMG5wTDJoWHRFTUt3SHBFTFp3bjRGNGtYUGlaVjFWb1FndkEwZWJCUGJodlRRRjFnVHBKV0ZFbGlBRlBsNndoN0JxZjNQekR3ZFBZcTI5Tlc2aGMtTUxob1BR?oc=5",
+        "domain": "trendforce",
         "language": "",
         "tone": 0,
-        "seendate": "20261207T122200Z",
+        "seendate": "20261208T044640Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "US Export Rule Stalls Shipments: Progate November Revenue Drops Nearly 40%, First 11 Months Still a Record High for the Period",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zRkZWT0hSNl9fNUtuN1FmaXd5LVpuaDk2eDVQdm9CZHhqdHJTMXdkclZLNGtCME5UR3RCTEpOYThuLUpzb3JwR2JCY1p1QkVmbjl2NlFqN3RHd2haVS1kYW9rYmtvUmdRMjI1bVYzaDBxaDVBZGc?oc=5",
+        "domain": "biggofinance",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261207T093500Z",
         "source": "GoogleNews"
       },
       {
@@ -121208,6 +121226,15 @@
         "source": "GoogleNews"
       },
       {
+        "title": "UK private school fined nearly £150k for breaching Russia sanctions",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPem10NVh3aUYtYVQ5R3l0b1RnWGNQRTByLWxoSUI4LVVPN3JqQ3MtZXZKX1ZfOGN0cHhacmRWb2dCSHZTalduY1N5Z05YZWIxZlRWOXdfb1RjV1RpV2Y2ZkZvMV9idW9LcVBKSWVsYWF0Z09POW4zZEpXamxWREQxdVNxaksxLWppY3FoLUZtSlNqZ3Rlc0Utc1FxOVFGWnRL?oc=5",
+        "domain": "politico.eu",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261208T145200Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Brussels Moves to Cut Off KuCoin as Vienna Shuts Down Its EU Arm",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Fd25lY2ZvMXZDYV81WW9TaWdFSzJzVU9iTXdzUTZPVGFRdXJ2NFlnR1ZFSS1hMWxsQi11VWhaQzduTmhUS0dfZkpwQmZyREt4eGZNdXdEN0pVVGN0YURxdGVXeWVQTkV6ZHlncGtJRzlmeFRTMXc?oc=5",
         "domain": "biggofinance",
@@ -121217,12 +121244,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Finland – 15 Investigations By Customs Into Suspected Sanctions Offences In 2026",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMHR3NWU0Q0tUTGFPdWJLZTk5REg4dGhKTjZqSU4yOFd0ZUZZOXZDc2ZYZk0zSDR0cHZSWEpRRDFzZVBra1VndktOUWNGb2VRMENWQmVTR1JBZHFpZU42aFo4RV9wRWFudjhPZGRya2tKUDlTZkd0OVQ3aV90Q3NIV0EwamxMZEpFS2Z6VkF5R3NYVjMyVXZ0cXY4X3hOWFhvM3hnSk5Dby02X2czZW92WXBuSFNHbjVmSjd1TVRCM25GR1Vqd2NiY0FycnphN2psRXhJV1k4aUFLdw?oc=5",
-        "domain": "legal500",
+        "title": "Anthropic CEO backs AI pause on one condition",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYks0a3FzcldzYnVQR2l0UmQyM2xQajJmZDdJTjlNSThCaDQ2d0ZZS0NLTTVCSXFtTFBVSFd6M25US04yYnJuNUZTV1Z6aDQ2QWpmUExQY3YtclNuV29PbWlfSF9BWnJWQW84bnBEUlhHOVljclVtVnJRZHlrWEEzZERZY0NKQWY0Mm1WedIBkgFBVV95cUxPT1RuaXJCcndhQ1IzSHNKZnR4dWNDRjQwcXZjRjR6VTdSWXVKcUZjNDJ2WV9MUWtqQ1EzbGQ4S01aZXRfY3BjZ1FESkJVeVhZdGg2OHVZOVMwQzRhbWtTMURpR1RlUmF5Y1AyenhmeWd4V2ItV2QzLThLajFNdEotTVJGUzVzNVhYSlJyLVltWVA2dw?oc=5",
+        "domain": "foxbusiness",
         "language": "",
         "tone": 0,
-        "seendate": "20261211T160047Z",
+        "seendate": "20261207T122200Z",
         "source": "GoogleNews"
       },
       {
@@ -121231,16 +121258,7 @@
         "domain": "diplomacyandlaw",
         "language": "",
         "tone": 0,
-        "seendate": "20261211T165820Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "UN Report Warns of Growing Security Threats, Terrorist Networks and Deepening Crisis Under Taliban Rule",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZWhHeGdrVlpoTjEzemZNOXEyMDNMc2RnYWJyYllpOFliNlhKUXhWTllzcm1ycXpteVVfUUNGLXhleEhOaTRSeFFyaDdWcU1DbzlLcmhKM0xSN0FQcTVpZ0NuT3BES3VyRWZZNDFjTEhRdFpIUUNPbjI1Vnd4c3Y4TmFESGYxREl3XzNVb1ZmWjRPZTJxYmw1b01LQzFGWlZyb2x4d2JYOW4xY1c4STNHNHBoS1FZRHpGaHhMaWQ0dThPMzJCVHM4RGljQVk?oc=5",
-        "domain": "kabulnow",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261205T123615Z",
+        "seendate": "20261211T170330Z",
         "source": "GoogleNews"
       },
       {
@@ -121262,21 +121280,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "How Sweet It Is To Be Loved By EU - But Is Reconciliation Viable For The UK ?",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPekZuREhPV0pnOUxsb1ZqMmxwRG1MSjVSTWVHMWUwcV90T216MWh6dGgySVhPRTdNeEdwSGFoYWZ4U2d5UXlIQ0YzX0lJc1NwS3RzcElWcWlzR1NCWFZtaVJEWHZKRHM0XzFKNU1Qdm41NXFKbHItSFFNWVJuWlI5c2RoRXlpYzFWYmZRUzU2d25jWlBXUlZiMDZGX2xjNWlmcEhveXZVRHA1dk5tdkoyTE02eEJNYnEzZjNZay1QdlNuNW1CU1hhWTlyS2tJalFMbU8tZFkwbHE5NHVv?oc=5",
-        "domain": "legal500",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261212T082304Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Russian Recruiter Suyash Mukut (India), UK-sanctioned",
         "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT28zLVpEbUJDdWtYTk43VGpLVzcxRVQ1QVlfNjM4X25EczlNc3BYYktuMUZhU1hEMDBzeVM0MVA1bGYzVzUySkNuZ3AxbzFhNEJzZEJfUlhQeFhtUVJZanFNZURmZVRhcThoZzBCTVY2cXF4T0xkQWhiSWZGOTNTSA?oc=5",
         "domain": "stoprussianrecruiters",
         "language": "",
         "tone": 0,
         "seendate": "20261208T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "How Sweet It Is To Be Loved By EU - But Is Reconciliation Viable For The UK ?",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPekZuREhPV0pnOUxsb1ZqMmxwRG1MSjVSTWVHMWUwcV90T216MWh6dGgySVhPRTdNeEdwSGFoYWZ4U2d5UXlIQ0YzX0lJc1NwS3RzcElWcWlzR1NCWFZtaVJEWHZKRHM0XzFKNU1Qdm41NXFKbHItSFFNWVJuWlI5c2RoRXlpYzFWYmZRUzU2d25jWlBXUlZiMDZGX2xjNWlmcEhveXZVRHA1dk5tdkoyTE02eEJNYnEzZjNZay1QdlNuNW1CU1hhWTlyS2tJalFMbU8tZFkwbHE5NHVv?oc=5",
+        "domain": "legal500",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261212T082304Z",
         "source": "GoogleNews"
       },
       {
@@ -121289,21 +121307,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "FCA Secures Temporary Asset Freeze Against Hunter Jones",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYXhWaEx4LXdiUjNLaDNaMlJrMU9RdEZJMkZnMnplZC1Ic0NfYnJFNDNlRlBGWDJYZG5qNXR0TDdwOE9LRHRTRWUyZjdpVWxaUTlOSkdYclFLeWFOcXFKQ014c0lxcnpMM0NOeVUyNGVUM0lvaDRIMWdOR0NlYUpkdmVhamxEMlNiY3c?oc=5",
-        "domain": "securities.io",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261211T162930Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Security Council updates terror sanctions list entries for 13 ISIL, Al-Qaeda-linked individuals",
         "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOV9BLTVKVGJqU3BXZzdTRU1CcTlhYnE2VkxNYmd4aldhcmNqMlVvSWc0eWxMSVg0a0FoNnl6YlEtLWFvNEU3bjFYZWFnSDlDdk5CUkJJaGJPSHJXWms3MmN4aVYzeERxVkdfVmM4SktyeE92R0N3SVFEckdaaEFyVHJlYllGNm5KMHd1WUgxWERXajRxcWliX3VXVG1DQVB6YTJjYWJGamg1c3doaGl0QTVSODdoUHg0SkJRcXphbmFaM0p2Z2FCNFRXME1pTWFq?oc=5",
         "domain": "theeastleighvoice",
         "language": "",
         "tone": 0,
         "seendate": "20261211T071642Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "FCA Secures Temporary Asset Freeze Against Hunter Jones",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYXhWaEx4LXdiUjNLaDNaMlJrMU9RdEZJMkZnMnplZC1Ic0NfYnJFNDNlRlBGWDJYZG5qNXR0TDdwOE9LRHRTRWUyZjdpVWxaUTlOSkdYclFLeWFOcXFKQ014c0lxcnpMM0NOeVUyNGVUM0lvaDRIMWdOR0NlYUpkdmVhamxEMlNiY3c?oc=5",
+        "domain": "securities.io",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261211T162930Z",
         "source": "GoogleNews"
       },
       {
@@ -121322,6 +121340,15 @@
         "language": "",
         "tone": 0,
         "seendate": "20261209T170341Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Private school trust fined for breaching sanctions on Russia",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOTJlN3RzbUFDaGdEdko4RGFIbDBzc3RvYjBzSU9XYXE4TTRROGZ1VktlQ1VhLVJNYjBLblJYVTJPaGFsZDhJbXZYN2c2bFJ0bVVZaFVtR0tjTVlBSTN2M29la1JhamtNMGdrVkpZU1lDSWZzUWszT1R0akZWRTFCWlBmSTV0NTNUMG1TOHF6OUZjV0xfZ1pjMmxiRDgwZkQwN3JBS3RkZUQ5dFdi?oc=5",
+        "domain": "independentschoolmanagement",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261208T170644Z",
         "source": "GoogleNews"
       },
       {
@@ -121370,15 +121397,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "United Kingdom Seeks to Freeze $3.1 Million in Crypto",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OamdCSVN6aEItc0lEblhaWVJJZGNYenlCdFQ3TGp1NkhrS1htZndEMWNER2VEdENYQU1hTTd2RWJ1dDg3N3NSYkdnYnJSb3RMeWtza1hGRGl3S3M?oc=5",
-        "domain": "www.tokenpost.com",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261211T013700Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "EU sanctions Palestinian journalist on trial for ‘financing terror’ with aid to Gaza",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNTI3ZWZiX3BwQnVhUmNRRklaNjJfU0ZvaHZQSU9ZTEQ3ZUlLM19VX1hBUjM0NzZpMlREMFNEQ3habWNtdHR4YUNZRnp2elIxTGI1X1hjeDhCUXJGTkFtZ2tjNlFEeHRyVEtYNnAyQXpRZUlpZm4xRllDdjhmTjNRY1pMNFhjYVpiZjB3ZtIBjAFBVV95cUxPNTI3ZWZiX3BwQnVhUmNRRklaNjJfU0ZvaHZQSU9ZTEQ3ZUlLM19VX1hBUjM0NzZpMlREMFNEQ3habWNtdHR4YUNZRnp2elIxTGI1X1hjeDhCUXJGTkFtZ2tjNlFEeHRyVEtYNnAyQXpRZUlpZm4xRllDdjhmTjNRY1pMNFhjYVpiZjB3Zg?oc=5",
         "domain": "thegrayzone",
@@ -121421,6 +121439,15 @@
         "language": "",
         "tone": 0,
         "seendate": "20261208T131929Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "US Imposes New Export Controls on Quantum Computing Refrigeration and Chip Technology",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRT1RlaXUtRWxwZ1N4Vm1OM1pBRGkwN2x4SnM2Z01uMnY3UUFHTVVvWW12dFc1TGk2ak1GaXJybXhGWkVvdFVmOUFCdEtjYkVrMDBpeGRrM25XbWRyRHVOd3QyNW9uS0xaNWdkRHlGRWZrMXdqQjVLb1ZRY2lVN3M?oc=5",
+        "domain": "gadget.qoo10.co.id",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261212T092530Z",
         "source": "GoogleNews"
       },
       {
@@ -121475,24 +121502,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20261210T062138Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "China Calls for Global AI Rules as Debate Over Safety Grows",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ0MwdlR6cDVXZXFocWpfTUx5c0lKWFMtd1ljaXRSWDdRSnVKMDVPLWxQS00xNWtYb0pxbjhYaFRtbTRfRFVXbEdnaXhubFB4Wm9IempJNnBoUXU5dHVyNW45d3dJdHh2ZzdHbXdEZkl2bWxibmxLeV9Fc2NwNWx6cC1YSmF5WE9YUk85TE5IX0PSAY8BQVVfeXFMTnc5U1QtR3ZKRC1rOWo4QTkxSFlFTUMycldoa2pCQTJkbDBvSVV3OFJia2NEYkNhQUtDMGx6Yy1PUjVZV0hKZ2huSmRFN2NDU2wtcUcxQnRKNkpqV08xTTZRaUo1dkFNUjZPcUJVS1l1RWpQVmhyX0tXQ0FFOTVYYUx5aVYzMVlXZm55bnBkdTg?oc=5",
-        "domain": "torinews",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261208T092853Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Russell School Trust Fined £140,000 for Russia Sanctions Breach",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTHQ5bnl0b1dpQnJ4cVhFMTV2bGpzZnREbkZaTHFFV0FXM1V1bW9rOVp3V3cteVUtalViSV9BVkYwQUV0dDhYb0JucW84NWdIVmV1SFEwNnB6dXJXTDRPSmFTZkhEQktTLUo5RTA3Mkw2cWMxMTZ6NkZvOGJNVGxfZUFkSEx4XzBTV1JBUXB3?oc=5",
-        "domain": "wisevoter",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261208T145400Z",
         "source": "GoogleNews"
       }
     ]
