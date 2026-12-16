@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2026-12-15T13:53:48.707791+00:00",
+    "generated": "2026-12-16T08:30:39.972105+00:00",
     "mode": "live",
     "sources": [
       "OFAC Sanctions List Service",
@@ -12,10 +12,10 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-15T13:52:02.360592+00:00",
+    "issued_at": "2026-12-16T08:28:53.534795+00:00",
     "horizon": "0-30 days",
     "classification": "sanctions-expansion-pressure-not-designation-probability",
-    "score": 22.0,
+    "score": 20.1,
     "level": "BASELINE",
     "confidence": "HIGH",
     "confidence_score": 96.2,
@@ -24,20 +24,36 @@
         "id": "ofac_action_velocity",
         "label": "OFAC action velocity",
         "available": true,
-        "score": 46.8,
-        "releases_considered": 100,
-        "current_7d_designation_releases": 4,
-        "current_7d_all_releases": 4,
-        "prior_7d_designation_releases": 3,
+        "score": 28.0,
+        "releases_considered": 99,
+        "current_7d_designation_releases": 2,
+        "current_7d_all_releases": 2,
+        "prior_7d_designation_releases": 5,
         "baseline_weeks": 12,
-        "baseline_weekly_median": 3.5,
-        "anomaly_z": 0.22,
+        "baseline_weekly_median": 4.0,
+        "anomaly_z": -1.35,
         "themes": [
-          "counter_narcotics",
           "counter_terrorism",
+          "cyber",
           "venezuela"
         ],
         "evidence": [
+          {
+            "title": "Treasury Targets Enablers of Human Trafficking and Scam Compounds",
+            "url": "https://home.treasury.gov/news/press-releases/sb0711/",
+            "action_title": "Cyber-related Designations",
+            "action_url": "https://ofac.treasury.gov/recent-actions/20261215",
+            "date": "2026-12-15",
+            "source": "OFAC/Treasury",
+            "posture_terms": [
+              "targets"
+            ],
+            "relief_terms": [],
+            "themes": [
+              "cyber"
+            ],
+            "designation_signal": true
+          },
           {
             "title": "Terrorist Designation of AQAP Leaders",
             "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/terrorist-designation-of-aqap-leaders/",
@@ -54,53 +70,6 @@
               "venezuela"
             ],
             "designation_signal": true
-          },
-          {
-            "title": "Treasury Targets Senior Cartel de Jalisco Nueva Generacion Leader's Network",
-            "url": "https://home.treasury.gov/news/press-releases/sb0708/",
-            "action_title": "Counter Terrorism and Counter Narcotics Designations",
-            "action_url": "https://ofac.treasury.gov/recent-actions/20261209",
-            "date": "2026-12-09",
-            "source": "OFAC/Treasury",
-            "posture_terms": [
-              "targets"
-            ],
-            "relief_terms": [],
-            "themes": [
-              "counter_narcotics",
-              "counter_terrorism"
-            ],
-            "designation_signal": true
-          },
-          {
-            "title": "CHART - CJNG Timeshare Fraud Network - December 2026",
-            "url": "https://ofac.treasury.gov/media/937401/download?inline",
-            "action_title": "Counter Terrorism and Counter Narcotics Designations",
-            "action_url": "https://ofac.treasury.gov/recent-actions/20261209",
-            "date": "2026-12-09",
-            "source": "OFAC/Treasury",
-            "posture_terms": [],
-            "relief_terms": [],
-            "themes": [
-              "counter_narcotics",
-              "counter_terrorism"
-            ],
-            "designation_signal": true
-          },
-          {
-            "title": "CHART - CJNG Influence Across Jalisco and Nayarit - December 2026",
-            "url": "https://ofac.treasury.gov/media/937396/download?inline",
-            "action_title": "Counter Terrorism and Counter Narcotics Designations",
-            "action_url": "https://ofac.treasury.gov/recent-actions/20261209",
-            "date": "2026-12-09",
-            "source": "OFAC/Treasury",
-            "posture_terms": [],
-            "relief_terms": [],
-            "themes": [
-              "counter_narcotics",
-              "counter_terrorism"
-            ],
-            "designation_signal": true
           }
         ],
         "retained": false
@@ -109,14 +78,14 @@
         "id": "sdn_delta_breadth",
         "label": "Exact SDN list delta",
         "available": true,
-        "score": 0.0,
-        "current_count": 19635,
+        "score": 20.0,
+        "current_count": 19643,
         "previous_count": 19635,
-        "added_count": 0,
+        "added_count": 8,
         "removed_count": 0,
-        "changed": false,
-        "publish_date": "2026-12-09",
-        "sha256": "0393a01e5c3a4470fab761c0707e05af266e221f2156116590315b33be69b579",
+        "changed": true,
+        "publish_date": "2026-12-14",
+        "sha256": "21441944018bf592a598cdadb8a666d458e059548668feb0ee7d6dd24878cdd8",
         "top_programs": [
           {
             "program": "RUSSIA-EO14024",
@@ -170,11 +139,11 @@
         "types": [
           {
             "type": "Unspecified",
-            "count": 10146
+            "count": 10152
           },
           {
             "type": "individual",
-            "count": 7583
+            "count": 7585
           },
           {
             "type": "vessel",
@@ -185,7 +154,56 @@
             "count": 342
           }
         ],
-        "added": [],
+        "added": [
+          {
+            "id": "59321",
+            "name": "LEAP SOMNANG SECURITY CO., LTD.",
+            "type": "",
+            "program": "CYBER4"
+          },
+          {
+            "id": "59323",
+            "name": "SOPHAT, Ban",
+            "type": "individual",
+            "program": "CYBER4"
+          },
+          {
+            "id": "59327",
+            "name": "KIMLEAP, Phat",
+            "type": "individual",
+            "program": "CYBER4"
+          },
+          {
+            "id": "59331",
+            "name": "SECURITY RESPONSE CAMBODIA CO., LTD.",
+            "type": "",
+            "program": "CYBER4"
+          },
+          {
+            "id": "59336",
+            "name": "BEST CAMBODIA SECURITY SERVICE CO., LTD.",
+            "type": "",
+            "program": "CYBER4"
+          },
+          {
+            "id": "59362",
+            "name": "ZD SECURITY CO., LTD.",
+            "type": "",
+            "program": "CYBER4"
+          },
+          {
+            "id": "59363",
+            "name": "DARA SECURITY SERVICE CO., LTD.",
+            "type": "",
+            "program": "CYBER4"
+          },
+          {
+            "id": "59396",
+            "name": "LAOS MOBILE COMMUNICATIONS SOLE CO LTD",
+            "type": "",
+            "program": "CYBER4"
+          }
+        ],
         "removed": [],
         "retained": false
       },
@@ -193,28 +211,27 @@
         "id": "official_posture_shift",
         "label": "Official coercive-language shift",
         "available": true,
-        "score": 2.7,
-        "current_7d_releases": 4,
-        "current_weighted_term_rate": 0.375,
-        "baseline_weeks": 11,
-        "anomaly_z": -1.5,
+        "score": 5.4,
+        "current_7d_releases": 2,
+        "current_weighted_term_rate": 0.75,
+        "baseline_weeks": 12,
+        "anomaly_z": -1.52,
         "matched_release_count": 1,
         "relief_release_count": 1,
         "evidence": [
           {
-            "title": "Treasury Targets Senior Cartel de Jalisco Nueva Generacion Leader's Network",
-            "url": "https://home.treasury.gov/news/press-releases/sb0708/",
-            "action_title": "Counter Terrorism and Counter Narcotics Designations",
-            "action_url": "https://ofac.treasury.gov/recent-actions/20261209",
-            "date": "2026-12-09",
+            "title": "Treasury Targets Enablers of Human Trafficking and Scam Compounds",
+            "url": "https://home.treasury.gov/news/press-releases/sb0711/",
+            "action_title": "Cyber-related Designations",
+            "action_url": "https://ofac.treasury.gov/recent-actions/20261215",
+            "date": "2026-12-15",
             "source": "OFAC/Treasury",
             "posture_terms": [
               "targets"
             ],
             "relief_terms": [],
             "themes": [
-              "counter_narcotics",
-              "counter_terrorism"
+              "cyber"
             ],
             "designation_signal": true
           }
@@ -290,33 +307,12 @@
     ],
     "concurrence": {
       "active": false,
-      "official_components": [
-        "ofac_action_velocity"
-      ],
+      "official_components": [],
       "market_component_elevated": false,
       "score_bonus": 0.0
     },
-    "alerts": [
-      {
-        "id": "ofac_action_velocity",
-        "title": "OFAC action velocity",
-        "score": 46.8,
-        "level": "WATCH",
-        "why": "Official designation-linked releases are elevated against prior weekly activity."
-      }
-    ],
+    "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-04T21:19:01.910644+00:00",
-        "score": 44.5,
-        "level": "WATCH",
-        "components": {
-          "ofac_action_velocity": 89.1,
-          "sdn_delta_breadth": 0.0,
-          "official_posture_shift": 33.3,
-          "energy_market_dislocation": 24.9
-        }
-      },
       {
         "timestamp": "2026-10-05T05:30:43.777092+00:00",
         "score": 45.5,
@@ -2285,11 +2281,22 @@
           "official_posture_shift": 2.7,
           "energy_market_dislocation": 24.9
         }
+      },
+      {
+        "timestamp": "2026-12-16T08:28:53.534795+00:00",
+        "score": 20.1,
+        "level": "BASELINE",
+        "components": {
+          "ofac_action_velocity": 28.0,
+          "sdn_delta_breadth": 20.0,
+          "official_posture_shift": 5.4,
+          "energy_market_dislocation": 24.9
+        }
       }
     ],
     "data_health": {
-      "sdn_entries": 19635,
-      "ofac_releases": 100,
+      "sdn_entries": 19643,
+      "ofac_releases": 99,
       "market_series_available": 2,
       "available_components": 4,
       "retained_components": [
@@ -2349,17 +2356,17 @@
   "stats": [
     {
       "label": "Expansion Pressure",
-      "value": "22.0/100",
+      "value": "20.1/100",
       "delta": "BASELINE"
     },
     {
       "label": "Official SDN Entries",
-      "value": "19,635",
-      "delta": "+0 since accepted snapshot"
+      "value": "19,643",
+      "delta": "+8 since accepted snapshot"
     },
     {
       "label": "Official Releases",
-      "value": "100",
+      "value": "99",
       "delta": "rolling official baseline"
     },
     {
@@ -2370,9 +2377,9 @@
   ],
   "live_data": {
     "ofac_sdn": {
-      "publish_date": "2026-12-09",
-      "sha256": "0393a01e5c3a4470fab761c0707e05af266e221f2156116590315b33be69b579",
-      "count": 19635,
+      "publish_date": "2026-12-14",
+      "sha256": "21441944018bf592a598cdadb8a666d458e059548668feb0ee7d6dd24878cdd8",
+      "count": 19643,
       "entries": [
         {
           "id": "36",
@@ -120011,10 +120018,22 @@
           "program": "IRAN-EO13902"
         },
         {
+          "id": "59321",
+          "name": "LEAP SOMNANG SECURITY CO., LTD.",
+          "type": "",
+          "program": "CYBER4"
+        },
+        {
           "id": "59322",
           "name": "ROMANOVSCAIA, Ludmila",
           "type": "individual",
           "program": "IRAN-EO13902"
+        },
+        {
+          "id": "59323",
+          "name": "SOPHAT, Ban",
+          "type": "individual",
+          "program": "CYBER4"
         },
         {
           "id": "59325",
@@ -120027,6 +120046,12 @@
           "name": "BARANSKYI, Viktor",
           "type": "individual",
           "program": "IRAN-EO13902"
+        },
+        {
+          "id": "59327",
+          "name": "KIMLEAP, Phat",
+          "type": "individual",
+          "program": "CYBER4"
         },
         {
           "id": "59328",
@@ -120047,6 +120072,12 @@
           "program": "IRAN-EO13902"
         },
         {
+          "id": "59331",
+          "name": "SECURITY RESPONSE CAMBODIA CO., LTD.",
+          "type": "",
+          "program": "CYBER4"
+        },
+        {
           "id": "59332",
           "name": "SAMSON, Alina",
           "type": "individual",
@@ -120063,6 +120094,12 @@
           "name": "FLOURIS, Ioannis",
           "type": "individual",
           "program": "SDGT"
+        },
+        {
+          "id": "59336",
+          "name": "BEST CAMBODIA SECURITY SERVICE CO., LTD.",
+          "type": "",
+          "program": "CYBER4"
         },
         {
           "id": "59338",
@@ -120183,12 +120220,38 @@
           "name": "AL-QOSI, Ibrahim Ahmed Mahmoud",
           "type": "individual",
           "program": "SDGT"
+        },
+        {
+          "id": "59362",
+          "name": "ZD SECURITY CO., LTD.",
+          "type": "",
+          "program": "CYBER4"
+        },
+        {
+          "id": "59363",
+          "name": "DARA SECURITY SERVICE CO., LTD.",
+          "type": "",
+          "program": "CYBER4"
+        },
+        {
+          "id": "59396",
+          "name": "LAOS MOBILE COMMUNICATIONS SOLE CO LTD",
+          "type": "",
+          "program": "CYBER4"
         }
       ],
       "cached": false
     },
     "ofac_releases": {
       "releases": [
+        {
+          "title": "Treasury Targets Enablers of Human Trafficking and Scam Compounds",
+          "url": "https://home.treasury.gov/news/press-releases/sb0711/",
+          "action_title": "Cyber-related Designations",
+          "action_url": "https://ofac.treasury.gov/recent-actions/20261215",
+          "date": "2026-12-15",
+          "source": "OFAC/Treasury"
+        },
         {
           "title": "Terrorist Designation of AQAP Leaders",
           "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/terrorist-designation-of-aqap-leaders/",
@@ -120376,14 +120439,6 @@
         {
           "title": "Treasury Sanctions Facilitators of DPRK IT Worker Fraud Targeting U.S. Businesses",
           "url": "https://home.treasury.gov/news/press-releases/sb0669/",
-          "action_title": "North Korea Designations; Democratic Republic of the Congo-related Designations",
-          "action_url": "https://ofac.treasury.gov/recent-actions/20261028",
-          "date": "2026-10-28",
-          "source": "OFAC/Treasury"
-        },
-        {
-          "title": "Treasury Sanctions Rwandan Ministry of Defence and Financial Institution Supporting M23",
-          "url": "https://home.treasury.gov/news/press-releases/sb0668/",
           "action_title": "North Korea Designations; Democratic Republic of the Congo-related Designations",
           "action_url": "https://ofac.treasury.gov/recent-actions/20261028",
           "date": "2026-10-28",
@@ -120670,8 +120725,8 @@
           "source": "OFAC/Treasury"
         },
         {
-          "title": "Treasury Increases Sanctions on Hizballah and Targets Network Smuggling Millions in Cash for Hizballah",
-          "url": "https://home.treasury.gov/news/press-releases/sb0611",
+          "title": "Imposing Sanctions on Cuban Regime Actors Associated with Marxist Subversive Networks and Corrupt Economic Dealings",
+          "url": "https://www.state.gov/releases/office-of-the-spokesperson/2026/08/imposing-sanctions-on-cuban-regime-actors-associated-with-marxist-subversive-networks-and-corrupt-economic-dealings-fact-sheet/",
           "action_title": "Counter Narcotics, Counter Terrorism, Cuba-related, and Iran-related Designations; Issuance of Russia-related General License; Issuance of Associated Frequently Asked Questions",
           "action_url": "https://ofac.treasury.gov/recent-actions/20260820",
           "date": "2026-08-20",
@@ -120694,8 +120749,8 @@
           "source": "OFAC/Treasury"
         },
         {
-          "title": "Imposing Sanctions on Cuban Regime Actors Associated with Marxist Subversive Networks and Corrupt Economic Dealings",
-          "url": "https://www.state.gov/releases/office-of-the-spokesperson/2026/08/imposing-sanctions-on-cuban-regime-actors-associated-with-marxist-subversive-networks-and-corrupt-economic-dealings-fact-sheet/",
+          "title": "Treasury Increases Sanctions on Hizballah and Targets Network Smuggling Millions in Cash for Hizballah",
+          "url": "https://home.treasury.gov/news/press-releases/sb0611",
           "action_title": "Counter Narcotics, Counter Terrorism, Cuba-related, and Iran-related Designations; Issuance of Russia-related General License; Issuance of Associated Frequently Asked Questions",
           "action_url": "https://ofac.treasury.gov/recent-actions/20260820",
           "date": "2026-08-20",
@@ -120974,14 +121029,6 @@
           "source": "OFAC/Treasury"
         },
         {
-          "title": "Economic Fury Targets Illicit Oil Revenue Fueling Iran’s Military",
-          "url": "https://home.treasury.gov/news/press-releases/sb0510",
-          "action_title": "Iran-related Designations; Issuance of Russia-related General License and Amended Frequently Asked Questions",
-          "action_url": "https://ofac.treasury.gov/recent-actions/20260528_33",
-          "date": "2026-05-28",
-          "source": "OFAC/Treasury"
-        },
-        {
           "title": "U.S. Continues Maximum Pressure with Sanctions Targeting Iran’s Shadow Oil Economy",
           "url": "https://www.state.gov/releases/office-of-the-spokesperson/2026/05/u-s-continues-maximum-pressure-with-sanctions-targeting-irans-shadow-oil-economy/",
           "action_title": "Iran-related Designations; Issuance of Russia-related General License and Amended Frequently Asked Questions",
@@ -121004,12 +121051,30 @@
         "source": "GoogleNews"
       },
       {
-        "title": "US Agencies Issue China Business Advisory on Risks Arising from Recent State Council Decrees",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb1h5LXdaZTVCNjdxRnpKVEwtNnd5Zi1BdjN4aG9yWk90UXMxeWZScmlfOGxvZEtwNl9mNzBvVHdZX21MZk1xdnlNeHk2MG4xM1Z6N2xSa0g4QV9OSExLRllRM05KWjQ3aUE0bGoxQTBadjdhXzRoVEpMZjRnOEg5UGlIMzdhMmZJU0JJeUE2bmU1QlhPOHlLaDd5dmQ3TTRieXNXeFVOOTFPVWNYQjZNcmxTNTFzNlZsdk9OdGN1MGpGVFZRZENPOEJ6WGxzQQ?oc=5",
-        "domain": "globalsanctionsandexportcontrolsblog",
+        "title": "China’s Anti-Foreign Sanctions Law Goes Private",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ3p6T0o0STdTX2RUUzZ4TDRuZEVqM21YdjZZeGRUUS1vajJyYWs1ZlB2WU85M0NrNXgwQko3aXk0S3p2V2l0SXBEWHVGLUFGR0hWMXFoY2wwN1hxSnkwRERQWTViLWxjRXh6RFBJczlJS1VTQlJfRVZNLXh4amNRTXZvcjViSk01RUZXUV9xMEw?oc=5",
+        "domain": "yalejournalofinternationalaffairs",
         "language": "",
         "tone": 0,
-        "seendate": "20261208T160233Z",
+        "seendate": "20261214T143953Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Security Council 2653 Committee Concerning Haiti Receives Briefing from Representative of Government of Haiti",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1EcWxMcTBQRVRCZTc1TlFPNXNRdnp6RWx6bl9QTDVkb3hUaGREc1RmMWo3c0FObV9ZbFEtbmZHWURhb2ZsVnpuTFFFUkRZM3BtU3EwbWdRWQ?oc=5",
+        "domain": "unmeetingscoverageandpressreleases",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261210T195320Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Russia Sanctions Tracker - UK (2026)",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNUVNb2dqYjJHZXRhWk1aTTBRZmpKelI0b1lFQmhvRlVKbVlBT0xSYVN5OUw3bWZURG1kSXRnckhZRThrR1QwNC1YME5YalpYenhLUWFhd3p4OUkyVjVFcWRlMUVmTVhqT2FhN1M2Q040QmlPNXoyRGdYUjBlS3RXcjdlSFlMM1hyeXFOSmFB?oc=5",
+        "domain": "ashurstperkinscoie",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261211T080000Z",
         "source": "GoogleNews"
       },
       {
@@ -121019,15 +121084,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20261214T172615Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "New U.S. Export Rules Push China's Advanced Chips Back Home",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rVUJxTHRlLUxrSWlHNjFycmtiQnJvbEduN0F2NVNxQ3NSTlppZ1dpaTFNNEhUNENzd1cyN3VpTzRYTkJTQnl6WjNuSHUtMGt2YVdOejJPOGxMbmJhclNtVWg2YVQwcVdSMTBvZE9MTmZZZjJxQ1BCbEZ5aTJmQXc?oc=5",
-        "domain": "trendforce",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261209T080044Z",
         "source": "GoogleNews"
       },
       {
@@ -121049,39 +121105,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "United Nations Security Council votes unanimously to extend sanctions on Sudan",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONGY0SzNPRGVsWmZOdFlJY0tWUEZ4TWd1T1YxRkcwUU45d2dvN0VWWHRmRl9tcG84UXA2WnpHTnNPczh4RzRJbzY1dGprZDh1NmJlMUpxSlcxRS0zV2RKOHpYTzdLVTJ2TVFXZWVPSjFnbUNpUUp1a29zLWhGR0h6aVpMandSS1Jfc3dnSVZlZHRJVVY3b0IweVBtU25xempRQUNqN3VwbGpLbnkwOENFS0tFZWgtX2Mz0gG-AUFVX3lxTE55cXRxdVgtU2FleFo4WkZwdjAtS3l3OVlSZzhGeG9TN2pmd0ZCcDUwRHZOTTZhZFpHRzJUWUhzWGtJOFFkemc0N20waDc0WlBWdy1icWJEeXVtX19yNFFWM2dLc05XRndHblZGUjF1QkhtQVc1X3ZZeFdaUElqeFRVLVNqOFBJSHBlYl9EYzJvTW9LYjhiWmtYMEtKQlV4aFFESVBqS2RPdmpGU1J3R2JyMEdQY1BGY1p6SVQ2Q0E?oc=5",
-        "domain": "africanews",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261212T140805Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Britain Imposes Sanctions on Russian Spy Unit Linked to Cyberattacks on European Energy Infrastructure",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSURvd1drZ0JHckZJd29Sc1IydDBVamQ4MnZ3QmI2dHNzZDBqM2RhZ2I0bGQ2d1E3NlNXR1lnbmlwY2UtdklYdVljcG1fYVBZcWJaOEF5Ty1PeXFCVjFMNnFwMGliVHhNOEw3dm9OcjRGbWcxNW9Ib0dBLUo2UVdoYW1jQVFHYlp0RVo1MU1HYVBfa3dDRWRDLXZoRGV2U1dCNlA4X29GUVhFd09YTE96UTY3eGhCYVN3aDYwMkNzXzBRQVc4YWtSaHZ5c2s3R1I1QWhBOHAyUQ?oc=5",
-        "domain": "united24media",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261214T094048Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "UK Private School Fined $182,309 for Accepting Tuition Fees Linked to Putin Ally",
         "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeFpfZFN4NmhIWE1rNHpMTVU3Z2xlZ0VtQTc2M0Q0ZFdwQXpfQWFzbHk5LXhZRDh4OC1UX0lpNC12bEtPb19jWHlZVlZ5M2RERE5OMTc3U05Ja1pvZ0tvdG9TTFBGX1p0V2hoRGJNNmoxSWhhMm1qWklINUlNSUFMdEUtTVVxYVh3cmNrSjFhV05FbUpjdlR4M2M3V0lHclVXd0wwZl9FSFVsWk9RQnpGZlZ4a05va0Z6cGowS21ucHNfekQ0aWpMdEN2NXg?oc=5",
         "domain": "universityherald",
         "language": "",
         "tone": 0,
         "seendate": "20261209T162219Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "UN Security Council Unanimously Extends Sudan Sanctions for Two Months, Leaves Scope Unchanged",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbDV5OXltWVZtV1lacXFtRkN3X3pjQk03RTNUVTJsSU5XNVpjT2lIMGh2a2JLQlpmZ3RHMnhKby16eTJyaGtLYWRUOWV1djJQS0NRWVdSazdFTVVyU3R4OHlydXFXM0lZX0VxdXZOX3k5LThnYUVtdGd1TDQtNG1hLVo3SXV3MXF2dXlkTl84Z1R6alNRbjF5NzdnTDJxaHVxa0JHTnh4SDJMLU9RRFRNZ0djQWQ3eENxMTR5MU9HTWcxaVBqbEFaZzlXOWxvVmM?oc=5",
-        "domain": "newscord",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261213T052038Z",
         "source": "GoogleNews"
       },
       {
@@ -121094,21 +121123,21 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Britain Imposes Sanctions on Russian Spy Unit Linked to Cyberattacks on European Energy Infrastructure",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSURvd1drZ0JHckZJd29Sc1IydDBVamQ4MnZ3QmI2dHNzZDBqM2RhZ2I0bGQ2d1E3NlNXR1lnbmlwY2UtdklYdVljcG1fYVBZcWJaOEF5Ty1PeXFCVjFMNnFwMGliVHhNOEw3dm9OcjRGbWcxNW9Ib0dBLUo2UVdoYW1jQVFHYlp0RVo1MU1HYVBfa3dDRWRDLXZoRGV2U1dCNlA4X29GUVhFd09YTE96UTY3eGhCYVN3aDYwMkNzXzBRQVc4YWtSaHZ5c2s3R1I1QWhBOHAyUQ?oc=5",
+        "domain": "united24media",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261214T094048Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "EU Eyes New Sanctions for Organized Crime",
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSVFrVHlXTU9pSUdZaHRYbVJOUEZ5RnpjbWlVX0xyS1RzdDQwRUJ1dWpZZVUwcTFha3FkMDVIRUdkODNGeHVoYWJWdF9ad0xnTG96MW1XVktJNmRIVkE5VVVId1dXTXlFamJLZk9uaVpIa3NUeEhoLTNCSVdfeXVMQ0lfSFU?oc=5",
         "domain": "wsj",
         "language": "",
         "tone": 0,
         "seendate": "20261214T134500Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Russian influence operations trigger sweeping EU sanctions against 11 new targets",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZU5aQXl2b0RNdGthZDRvVVp5eS1SSnNkeXBTSWtYNTlNYVN5aGZsWHFqdWRZb3drY1VySkk1cHdEQlY3ekVaOGtjT3R2V1g5bklrczAtbW1lMTVBZTRDYmI4S1VLN3JIQnlncnpVeGhRcDV1UUw4d1E1RnY4bHBpalpnRFNscmN6Q2M0OUFsRkF2RkFscHl1eEZhVkJWUEFnQ1FBSG1YLUM4VDYyc3RDdjBUa1dvY0tSTFlz?oc=5",
-        "domain": "thebrusselstimes",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261214T175556Z",
         "source": "GoogleNews"
       },
       {
@@ -121121,21 +121150,21 @@
         "source": "GoogleNews"
       },
       {
+        "title": "UK sanctions four South Sudan officials for ‘atrocities’",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR01qRDg4cWFIWGVhOU9HVnNYdUd1bHZXWXdINE1LUWhNanhtTkRzMW1pT3YwNl9ZREQteEVjSm5DUF92V01ZVExfcFZ1Rnl5VEpXNndkVEJUYVRJdTI3SDZMU29HSW5rLUxSNk04VHZQS3ZGU2ZGbzVDRE9Bam9ZR1o1VnpFYVBwd0ZUcFc5MzNoZnRqbUZ0ZQ?oc=5",
+        "domain": "arabnews",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261215T135132Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "UK Sanctions Russian FSB Unit Over Energy Sector Cyberattack",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM0wyVHpkTjkxdFZjWWs3OGJ3b0xGRG0weVZRNThFNURSMGgydnRFamNBVjRxZlE3VmQ2MElJWkxnZHJITS1CbGtkaUtaMDlBb1ozdVhjaVRkR2V3cVlMaGlLY3RpVEVyekpuMFhpR2toZGNmZkZkeVd6cDlOUlpINmZ1SmJkYWxyUWs4MldiYndWeGltRzZwZXVsRERFdkgt?oc=5",
         "domain": "securityboulevard",
         "language": "",
         "tone": 0,
         "seendate": "20261214T184408Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "An expensive lesson: OFSI fines Royal Russell School £140,000",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLVB0aXpqNmUxUjNpczlCWkpMSUJCdXRBMGZYa3c2UHp6eFRNUHBkQ1R1RzJIUkVBd3NDVmVLM3JCNHFEWThEUWRzY1k1ek1LcVRvV3I4dEltNnhoQnZBRGg0TmZDTC1ER2FqSVZmMUtnb3ViVHBWaE5WNC1pOUhWeE5XaF9BeEdtd1BvUW5mTGR4T0VzeVBIb1FFQnlWZ1pQLXpKaDVB?oc=5",
-        "domain": "stephensonharwood",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261211T230147Z",
         "source": "GoogleNews"
       },
       {
@@ -121148,57 +121177,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Wider Europe Briefing: More EU Sanctions On Russia, And Brussels Looks To Target Organized Crime",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNkpHRnFLXzFMWTJiU0p1cVVzS1RTd3ZyXzc3U3VFYXptUERPODJMYU9XaElKU3Z6c1FIMWNVaHpjdktBUkhBUWpfTzVZNDI0bFRqdnhHSThwdUVGbkV0a3BJZnV5Z3NJRkI5eDEyX1dEblJNaXc5R2hXc08tblJfMmI3VGNwMFhHcGV4OVNHYXZ3UWZV0gGXAUFVX3lxTE1GQjFiOXJCcDIyc2lhZjBKMEItREtiVldyVEVyZFlMVzdpN1lRY2lkaTdQU09nUWJ2UWRLTHRWSHVRblBZd3VDVFRNWWFocEtXcVpuR18wQUVsN29Ha1dzWDBLVXc2TnJjUS1IRnRNM3lLZXpUb09MWld1dzViSDNIaTNUN0J2eXdYTnpLNXhfamQ2ZGdrWFU?oc=5",
-        "domain": "radiofreeeuroperadioliberty",
+        "title": "UK Sanctions Russia’s FSB 16th Center Over Cyberattacks",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KdmV3V1RqR3A4MEp1ZEhlU2xyWU95R0hkZFQ3RVcxZWticTRsekVZTm9JZlBYWXg0MUhIdFhyRTU0X0VVZTBqbWtEUVRKcFNlVm9IWTdoNTlfZmtOT0JqTUNaekczall2ajFPdVE0VDY1RTZrcWhCZmRvSW1LUQ?oc=5",
+        "domain": "news.google.com",
         "language": "",
         "tone": 0,
-        "seendate": "20261215T130922Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Unprecedented EU Sanctions Against Iran Surpass UN Sanctions and Begin to Align with Stricter U.S. Policies",
-        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPVkF2bVhrR0p3UnlHNDIybm5xVnZuYndITFZSMG5JTzE0VlhILW00X0xQaVdvNmFxWHdXc0xyb0J5RkpZSDZod3BQYVIzX2RKQTVocmdKRzlDUG5RS3dtQW5rM1NsMjJ0OHNrclFTeGMzV05KV0MzSkh6c29TbGpsYVFYdy0zcW9IeGFSN0lJZEpyRmhFb0NGa3AyaXJHVnh2NG4zSEpSRmdtYS1jVFpCdUNFcldSV3BUc0pZbWlMaEU0Q3JFc3UxQk0ydE4wX1pHOFBEUklGZFdnVndWME1WT2ROVGlhd2tCanp1aVVYMWVJdW5VbVN3UTkwUGpncTVua1pJQ3BB?oc=5",
-        "domain": "legal500",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261214T022054Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "New EU sanctions focus on conflict profiteers amid deepening DRC instability",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRlYxTTUtelYyTmtxMVZHQ1E5RE9jRk8wWE1lcDNMdTBpdGdzWnlWSkhqQ2c1Ujh6MEZrVzZpTExuQ3Uzd25RQ3QxSUdfdFk5Sy1NeVFmWU5ZTlVXUDhxZ1QtOEFwQmNwcVJUcGQ2eUE2eFZBb1RXSTEzNzlNV2Q1bl9hdm1aZ1FubXN6TVE4QlJ0bG9Edk9haEVNYnVlQkNuWWo5OG5JVVh4LWFFb1ctd2s2Zmw?oc=5",
-        "domain": "thebrusselstimes",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261215T032049Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Japan sanctions 35 Russia-linked vessels in new crackdown on Moscow",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPajZzTGU1bjJ0V09zZENELWVzaUQyMHZQN2tRNGtTZGtxRC1xX0w5eHNqZ1pLRGxNRDZtLXhFUGhHUTNSbjV5Tk1DNkl0OGthOEJSLXVvVEx2TWEzSnFTcU0xX3d2TS0zSFRLcWpuWFZxOFROYmRxVFd0SVRrR1hsMi1kSmRuejgxYlk2aEw5UXNrQ1BCaTlCeWc5ejlhZk9qcEd1a2IwWHF3V002cFhkRGstbjIwRDB0NG5GM3o2UQ?oc=5",
-        "domain": "shippingtelegraph",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261210T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "EU Sanctions Iran Hackers Over French Supermarket Cyberattack, Listing Names France Published",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa3ZXcXZIX09KYWFCY283YW5qN1BsaVBfNHYtb1B6QnpPU3E4eUZqQ0ZzZ0lTSmtUcWhTUXQ3VkNUX2xlbm11TUw3OXVGOHc2YWtpRUJscnBvYzNIVnpiVlpvY2xHcUo1b1pZZ1VtWFZJbHI3V3VVVDdKcm1aXzh4SDlULWloRjY5OEpoQ3VYZnEyMUROUm1DUlExRVhGTFlZeVU1QXBlcEoxXzBHWDE1Tm5wSXpWempvU21KMWZNMEo4ZGQ3UWhTVGI5QXg3LXJYZ2N5T0xsaFY4Z1d6ZXlRdg?oc=5",
-        "domain": "techtimes",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261215T065036Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Britain sanctions FSB cyber unit over attacks on energy sector",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdlR4bHhyM0dXc25WZ3E4LTZPaGpsUTRjVHdHZl9VNUZNUlRsbFJWbGdmaElxWEtWTnMzamRTVlNKVEFWenhJNGp1T2w5RDBlanRJU1BFYWVBeTRYamV3ZU41cVNNOHJsSS1QVko3SW9BaHcxcWhvUGJPaXpIRnFkUjhybHRJRkU3clJFcUpKaDl4X3VYcXJ6dDJsc1RFaWNtVEY2TmtHVzR6TEpsUmxRdW9fR2dYTjhl0gG-AUFVX3lxTE9OeHVrVDE4QmhVYUJDa0dTN25nY0N4YmRNSWxVTWViMzN1Z0ZpbHQzMUc0R2xocWtaZGFPOVVTU21zWWM3OUliak5QVnV5ZjR5cHI1MzlQR1pDeGhmbm1EN1VEX1MwTGdqZXV4OHIwRzNkbGhRQVBSMGZuRENkWEtUWEFQUmNKNjExZTN4Zmsyd3dhVUpyR3FJT1NNZHFwckNpNjRhUnlELTVTRVc1TGpRd3Z2NnR2UnJxOU55cFE?oc=5",
-        "domain": "ukrinform",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261214T223900Z",
+        "seendate": "20261214T101023Z",
         "source": "GoogleNews"
       },
       {
@@ -121211,24 +121195,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "UK Sanctions Russia’s FSB 16th Center Over Cyberattacks",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KdmV3V1RqR3A4MEp1ZEhlU2xyWU95R0hkZFQ3RVcxZWticTRsekVZTm9JZlBYWXg0MUhIdFhyRTU0X0VVZTBqbWtEUVRKcFNlVm9IWTdoNTlfZmtOT0JqTUNaekczall2ajFPdVE0VDY1RTZrcWhCZmRvSW1LUQ?oc=5",
-        "domain": "news.google.com",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261214T101023Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "EU sanctions Iran over fridge attacks",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLThqWnVLc0xCLUVnMDJjUnUtdzJvMDBYS0h1RkFJUE5NVVVVdlBqN0dCTG9oWU1QOFJaeVNWbFYzdGthRmxaY3JRRkZKd3R2WTlSQTNkT2kxTlpUWnpfY3lDN0hSNmR4UGVBbkUtRUFhTElPNnpWSEZFenl3YlJOMm5vbUxrYVU?oc=5",
-        "domain": "coolingpost",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261214T152416Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "UN Security Council Extends Sudan Sanctions For Two Months",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRy01R29fZFV1RVFDbkhPWmJqQWdsa2E5SXpURWZqd1B2dVpQcDZkbkRtQkRzU2hRTmphT1hacmFCOG51Y2VPbFZwaWIxaWlSVnlHQ2RkLW1KQUhOR2JVS0E5d0VlR1NvcmRsZ2w4amd4MFRwdmFUbVdJc2xjaTcyU1lZR3BXZDFEbW5YYktR0gGWAUFVX3lxTE9NaUROTnkyd2RXaHdfVTYzb2FFODRQZ28xV3BLbEItX1l1ZG92bWgwUm41OVhXWVQzOVhlaHhXbmJtQXlDdzNMUUlLSnNTeWM3emNYdFpJREtNbWRmbVU5dVZiTklKT3pWQzVCamJ6RE1lb2lFN25GUG9qUW41SUpmd24zMDgxbDN4cVlLbUNIZjFEekNPdw?oc=5",
         "domain": "trendsnafrica",
@@ -121238,12 +121204,75 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Libya presses UN over sanctions as water infrastructure strains",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTUtSN05qT0RkU1NKSy1wUFBIOUwzeHNkSk9kSW1RNU9YZFVVWXp1ajlfLS13NExJa1NkRllvWTJldmk2eVdHaXk4Qi00NjRqWFJLUXVBSmxNNHgzYlAtUmdXbktqdXVPengzWkpUM01HQ0U0Q185Nk5OcHdWRk5ENUtVa0NPZThVWVAw?oc=5",
-        "domain": "militaryafrica",
+        "title": "EU Sanctions Iran Hackers Over French Supermarket Cyberattack, Listing Names France Published",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa3ZXcXZIX09KYWFCY283YW5qN1BsaVBfNHYtb1B6QnpPU3E4eUZqQ0ZzZ0lTSmtUcWhTUXQ3VkNUX2xlbm11TUw3OXVGOHc2YWtpRUJscnBvYzNIVnpiVlpvY2xHcUo1b1pZZ1VtWFZJbHI3V3VVVDdKcm1aXzh4SDlULWloRjY5OEpoQ3VYZnEyMUROUm1DUlExRVhGTFlZeVU1QXBlcEoxXzBHWDE1Tm5wSXpWempvU21KMWZNMEo4ZGQ3UWhTVGI5QXg3LXJYZ2N5T0xsaFY4Z1d6ZXlRdg?oc=5",
+        "domain": "techtimes",
         "language": "",
         "tone": 0,
-        "seendate": "20261210T071653Z",
+        "seendate": "20261215T065036Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Wider Europe Briefing: More EU Sanctions On Russia, And Brussels Looks To Target Organized Crime",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNkpHRnFLXzFMWTJiU0p1cVVzS1RTd3ZyXzc3U3VFYXptUERPODJMYU9XaElKU3Z6c1FIMWNVaHpjdktBUkhBUWpfTzVZNDI0bFRqdnhHSThwdUVGbkV0a3BJZnV5Z3NJRkI5eDEyX1dEblJNaXc5R2hXc08tblJfMmI3VGNwMFhHcGV4OVNHYXZ3UWZV0gGXAUFVX3lxTE1GQjFiOXJCcDIyc2lhZjBKMEItREtiVldyVEVyZFlMVzdpN1lRY2lkaTdQU09nUWJ2UWRLTHRWSHVRblBZd3VDVFRNWWFocEtXcVpuR18wQUVsN29Ha1dzWDBLVXc2TnJjUS1IRnRNM3lLZXpUb09MWld1dzViSDNIaTNUN0J2eXdYTnpLNXhfamQ2ZGdrWFU?oc=5",
+        "domain": "radiofreeeuroperadioliberty",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261215T130922Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Frozen Crayfish Price: 61.72 USD/kg (Dec 2026)",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOdHBPNm9jZ0xFMTVFWWNUSVkwX2xRdmg2ZXplc3dQVGNMT2FxcWdTemFXQlhkMDlYekkwa0dJT2wyUzI0Zl81VVFPNVMzNHNfclNnN3Z3dXo1Q0hoV0NIQjM2YlE?oc=5",
+        "domain": "tridge",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261213T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "EU Opens New Sanctions Front Against Organised Crime Beyond Its Borders",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vbXlKemRQWE5SX0VmLWRCM3d6ZjFmbm1hSGRBQ3gxRGtkNGFOLURuMjVpdGZ1ZHJXNVo0ZndiM2Z3SGs3YTVnaXR4OWhaWDZ4THNOUDRGbzFsbkcxTnRFWEdUWWZFT1djTFE?oc=5",
+        "domain": "eutoday",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261215T100241Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "EU Sanctions Shahid Kaveh and Iranian Officials Over Supermarket Attacks · cyber.hendryadrian.com",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5WSXRQMjZwbTN4VGRIbm5KT1JzM0Njd3pLRjVMd2ctSjUxVEFHOUtxMnZEU3Y0Q1VIRmVJ?oc=5",
+        "domain": "howl.link",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261215T200950Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Nvidia Reportedly Freezes China Chip Shipments That US Export Rules Allow, Putting $35B at Risk",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcktCSW1oazhNUWxpTmhJeldpLWVfOGZZX0lxdUw1cWh5RnU2UzhvWjhNNV80T0VBdDN1d0taaHRWNHUwVkxSb1JlNi1HQUZqbGhIT1FkamJnNU5DT0RKRjBwZ3gxSGFHY3FHZHBkNFB2bWhDS3Q0eWoyeHZiYWcyem95NWJOY3pJRmdwWDdLVWh3MlpiLXVoTzdqM0kxQVZpM04xWkt4OVBNVHUyODBHa1lSNjhQd0FQZWdOYWZTVVN1OXdWN2lsX0xYbDhBLTlZMGh6ajhjRGtTSFlJcXc?oc=5",
+        "domain": "techtimes",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261216T061537Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Russia rejects UK claims of cyberattack on British energy sector",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbXBHeTZlUHVxcjJOSFhoSDlzTDNYaTZYRHBKQzRWeGtUekdSbjN0bWk0YWVwRThzNEE0eUpUbnBlVXBlQ2g5UVVwMzFLdkZDaDR1bEFpRFpFM2NwckxCbU5QVzRnSEhQVDFOVHJXZFV3Z3hfRWNQNEJZRkxqMHJxOUx4VmlKMEg2NnlST3RwZW5YQ0FXSmNERWU3Yw?oc=5",
+        "domain": "anewz",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261214T084400Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Britain sanctions four South Sudan leaders over suspected roles in atrocities",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNnhnOENsRGtXdnRFOTZIOTVlWWVEM3NGSEloRFctOXVrX1JXY3J1YVYzVXdKZHMzeVJPOG84dGp3Z2dQTy0yYXJKZVNDTFF2MUtTclZCaXlJSUNwSTBkRVJoZlV0QkE5WkttSEZLa3pKZ1NOeVBIMzQyNHE5U2hYUHU1RXNBcXF5OU1CcVVfNTRmTlo3bjN2bVltNC1fWTUyeWdKbmRMZXp3VHVQTWp1OElpZTJ1UWxlek9XNEw3MXM1ZDlE?oc=5",
+        "domain": "saudigazette",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261215T141800Z",
         "source": "GoogleNews"
       },
       {
@@ -121253,15 +121282,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20261214T100239Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "UK Blames FSB for Russian Cyber Attack on Energy Sector: What Can Britain Lawfully Do?",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Bbnp5NGpVZGRta092SkVPTjgzZ0g3a3BSdVE3bjNyUDRPNWtTSFdneTFERkUtVnZBWnd4TENsRXNwNjBFbFlKNkdZUE1lMzNfZXhUVExSOHc3UnRZTG51R1BOc1hFV2h0NjBFM2I0VXhKYWlENWdMR3ZIc2g2Ukk?oc=5",
-        "domain": "diplomacyandlaw",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261214T133841Z",
         "source": "GoogleNews"
       },
       {
@@ -121283,15 +121303,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "EU Opens New Sanctions Front Against Organised Crime Beyond Its Borders",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vbXlKemRQWE5SX0VmLWRCM3d6ZjFmbm1hSGRBQ3gxRGtkNGFOLURuMjVpdGZ1ZHJXNVo0ZndiM2Z3SGs3YTVnaXR4OWhaWDZ4THNOUDRGbzFsbkcxTnRFWEdUWWZFT1djTFE?oc=5",
-        "domain": "eutoday",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261215T100241Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "EU sanctions on Rwanda’s mines chief exposes push-pull of Brussels-Kigali dynamic",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOTZkZm8yQTFuN3NMVDhrWkxycTB1QlZWYjZJZ09LT3FURnlUbVpZUzEyVXV2U0tIb1poVThmUE13cURXRmRpaDdjbV9wd2pJeUdUa3JWT3VGQk9yajFjUmp3MEpXRlBFSHluZGhjY2Q1ZVQzYjFTU2l3YmxONmhXQllHLTNCekNmbDhTMmZseGdkcXB5WUtYWFJoRDdfSnpEUk1wcnBDbGRqcXFkam95dA?oc=5",
         "domain": "euobserver",
@@ -121301,21 +121312,30 @@
         "source": "GoogleNews"
       },
       {
-        "title": "French Treasury Intrusion Coincides With Sanctions Register Outage · cyber.hendryadrian.com",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9fMjZXZ3B2SndCQmdTSUduUXN0R0x0ZnEwVnJYTmJQbnZtWlYtS0tEUW1vVEkxd0dOcWZ3?oc=5",
-        "domain": "howl.link",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261215T005247Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "UK Plans Falklands Retaliation Against Argentina: Is Seizing Assets Legal?",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNenJ1ZnlpV3Uxalc2UUpSZDV0b0Uyc0FmUFdzQlhVRlBDbjdLMmRWamlDNzZMa3VTTTlhVDhVS3kzX3hYZEU4RDJwSnQ5OUVWdWM5MVppdnFBT2lrZUV4T2FEc3RQZ1lMUHNoOWt1Y0paSUZxbXdUVy04TWdCcGM1WV9iOWU4SlBGajlUSGtB?oc=5",
         "domain": "diplomacyandlaw",
         "language": "",
         "tone": 0,
-        "seendate": "20261211T170330Z",
+        "seendate": "20261211T164714Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Libya presses UN over sanctions as water infrastructure strains",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTUtSN05qT0RkU1NKSy1wUFBIOUwzeHNkSk9kSW1RNU9YZFVVWXp1ajlfLS13NExJa1NkRllvWTJldmk2eVdHaXk4Qi00NjRqWFJLUXVBSmxNNHgzYlAtUmdXbktqdXVPengzWkpUM01HQ0U0Q185Nk5OcHdWRk5ENUtVa0NPZThVWVAw?oc=5",
+        "domain": "militaryafrica",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261210T071653Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "New EU sanctions focus on conflict profiteers amid deepening DRC instability",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeHpEUU5wRXRpdFJ2VmcyaGdfZGNlazF6em1VS29PRHNFbUFuV3B5RjItdFh1cnp2QU9Cd1BibTlhV0lhd29aWl9rcEFNNnd0OEFHd2FhbHp0dXplWmxjRWQ5OG9TcUVPa0UwR0lqZXlwVkFNeUN5b2k1ZGRUREE4ZmMyanI0dm84ZV9lRkU3TkxRblh0dTFiT1NKUWVxOVZ1TnpqSVJOTm5Hc0RPRDkxMVMtY0FuSGEyMTA1RFFyOVp3MVU?oc=5",
+        "domain": "thebrusselstimes",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261215T032049Z",
         "source": "GoogleNews"
       },
       {
@@ -121328,12 +121348,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "United Nations Security Council votes unanimously to extend sanctions on Sudan",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV1hSZEVMSXJ2SkpGTVdEb3o1ZzM1cmE1UTV4TlNWSkFvSFo5bkd0SzhtRWt5WmdxeUN4STVLb19mSG5Zb0JpZE1WbWNqWTczb3U2LVByQXBMemdqVWx4S1NOY2xMdkFWSmFVaS0ycnI2RHlzb0l1NElrRDA4RllFek9acnRrMkZTdW0wempqNWVLa01ERXFTbkVHNjBOdC1qdDBzQ3FSbzQ1TWNJeW5USjFobzBKUlN6cU5felhkdTh6b01mYVY2Rkc2YkNQa1ZUd1ZQY3FScWIyZw?oc=5",
-        "domain": "ghanaweb",
+        "title": "EU sanctions Iranian cyber unit it blames for supermarket fridge attacks",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSkd2c1lBWjNvZkZRU080VTZQZEZFWWxYNjZ5cUpvVGxDSkZnbV9GYVdtOWpVbEdFc0pVYnNfbkhQLVZUU2tTVmxIMnNvMkhmZXBJMU9ReGlSRVAyb2pMejFIT0UtWWxlZXlyNlIzUnV3ZGY0NWZWa1JZYjdtY1hDVjNPbWs5Y1M3Y0FpXzVfT1ZROWJyb1dUcQ?oc=5",
+        "domain": "mlq.ai",
         "language": "",
         "tone": 0,
-        "seendate": "20261214T200102Z",
+        "seendate": "20261215T135405Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "UK sanctions Russian intelligence unit",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQVRhemt1WjUtZmk2QUVrVmN2RFotNXNlYjdkQ0lzUWlZN1BSZjNCajBJLWFWSUsxbURRQkZ3dUp4eFhDYTgwTllBeE16eFE1ME1FVTZjaU9EczZXakNXdWc0WWEzaTlYU3F6eUQ5Y01VX1JiV3ZRczhPTF9rTlZYQXZGamlPdUZtSUthTjZQVVhkX2FUNDVDeE9najU?oc=5",
+        "domain": "solicitorsjournal",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261214T123800Z",
         "source": "GoogleNews"
       },
       {
@@ -121364,39 +121393,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "UK sanctions Russian intelligence unit",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUjNxMWpFTHBNOU93czNXZkZfUFlHbGRZcV9KLXlrOGJ3NU9OTXNHWjZLMTlWbTE0RVJ3X3ZxdFF6V05FUl9Bamh2dktaVW1xTUxyMElDMFpsWWZyQzRMRG5XdDJ4MWd4cHVKTXliQTFscHdnV1RoX3E2TTc3X0ctd0Rnc0V0Y3I0VFQ2ekhVa1BXbl9mbDZPdHByZm0?oc=5",
-        "domain": "solicitorsjournal",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261214T123800Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "‘Almost Certain’: Burnham Blames Russia's FSB For UK Energy Cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcmRMMXUxbXB5cFlzSm1Lc01ERHZwNFVrV3BNdWlsa1RuSmN5dFNGdkh6WUhsV3FBNmJBNVMybmJ0YnNaLWxQZlVsczdWWUE5WThKMUpFV3dXSkIyVHdTMVRtNHl2ZkVjZ3F0M2dtX0E2NW9xcTdTcTdDSG8zYVFwdi1VUDFsMHc0eXlWZHFES1hMVEluOWdaZGlVMkItVEZkbllGNzhjOU_SAagBQVVfeXFMUHJkTDF1MW1weXBZc0ptS3NNRER2cDRVa1dwTXVpbGtUbkpjeXRTRnZIellIbFdxQTZiQTVTMm5idGJzWi1sUGZVbHM3VllBOVk4SjFKRVd3V0pCMlR3UzFUbTR5dmZFY2dxdDNnbV9BNjVvcXE3U3E3Q0hvM2FRcHYtVVAxbDB3NHl5VmRxREtYTFRJbjlnWmRpVTJCLVRGZG5ZRjc4YzlP?oc=5",
-        "domain": "outlookindia",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261214T092123Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "UN Adds Kabila’s FRN Movement to Existing AFC Sanctions Listing",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSk1pRjBZQkEtckJnbnEzRTk1dEdYSGViUHZZV0dDbmEtQkdEVnVRWFZTMGdOdTNGN0dNMGVsOHMxakxSajRZcEJWeWhCd0Itcm1Jc1RmekpiOGo0TDlTX0E2b2NiZnhrLWlYQ0REMk5MLXZqQjExU1FkNDNGM3pHb1A2Vm9mMUt1cTNmaTRPbUlBT0NFbklNRkZMaWM?oc=5",
         "domain": "ugdiplomat",
         "language": "",
         "tone": 0,
         "seendate": "20261212T075124Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Private school trust fined for breaching sanctions on Russia",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOTJlN3RzbUFDaGdEdko4RGFIbDBzc3RvYjBzSU9XYXE4TTRROGZ1VktlQ1VhLVJNYjBLblJYVTJPaGFsZDhJbXZYN2c2bFJ0bVVZaFVtR0tjTVlBSTN2M29la1JhamtNMGdrVkpZU1lDSWZzUWszT1R0akZWRTFCWlBmSTV0NTNUMG1TOHF6OUZjV0xfZ1pjMmxiRDgwZkQwN3JBS3RkZUQ5dFdi?oc=5",
-        "domain": "independentschoolmanagement",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261208T170644Z",
         "source": "GoogleNews"
       },
       {
@@ -121418,21 +121420,30 @@
         "source": "GoogleNews"
       },
       {
-        "title": "FSB Centre 16: Britain accuses Russia of energy attack",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9KbExxajM3VWJ4RVR3dTZEdEVZNzFmdEtIZXIxbDdaZDZNZVRyQUxpS09GTE1hQW56N1YzT09IN0ktS1JMRWIzb01GU2RiYVlUWm5fS0tBSU5heW5oZmtIYzNrU0VWRk9zVHBOV0E1eXVmdE1tbkNWRGhR?oc=5",
-        "domain": "secnews.gr",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261214T075236Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Tether’s illicit asset freezes exceed $3.7 billion in 2026",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ycG5YS2k3dk00UF9USTlvR2swNG5NcDNXZGhaR25fZnhxUHVQSFdZY2NNOFhqdEFla0p3dmt5VEUxb21zeEk5emRQWFlBYjc2U0RxbnBtLUhOT1czdnlyMFdKMDlUdjQzXy1vbjl2QXpnR3hBNWc?oc=5",
         "domain": "thecryptonomist",
         "language": "",
         "tone": 0,
         "seendate": "20261214T143408Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "United Nations Security Council votes unanimously to extend sanctions on Sudan",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV1hSZEVMSXJ2SkpGTVdEb3o1ZzM1cmE1UTV4TlNWSkFvSFo5bkd0SzhtRWt5WmdxeUN4STVLb19mSG5Zb0JpZE1WbWNqWTczb3U2LVByQXBMemdqVWx4S1NOY2xMdkFWSmFVaS0ycnI2RHlzb0l1NElrRDA4RllFek9acnRrMkZTdW0wempqNWVLa01ERXFTbkVHNjBOdC1qdDBzQ3FSbzQ1TWNJeW5USjFobzBKUlN6cU5felhkdTh6b01mYVY2Rkc2YkNQa1ZUd1ZQY3FScWIyZw?oc=5",
+        "domain": "ghanaweb",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261214T200102Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "United Nations Security Council votes unanimously to extend sanctions on Sudan",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQzNUYno4emdjVV90eE9rRFlFY3JWbEQ2dUl3NjhyNXBTcUcxYkZfSHpsRUwyRGNnVTN3YzhGbWpid1BMLU1GY3IwWGhLSTEyWkJYZktpVFdWTVVvSXl6dUEyX2c2UGg3WlZkVU5WcDJuOFNxWHRQZFZic1lHYjhReXJXLXN3RjhXV3BaVlJudUI3bE4xeUlpbm9XRkdmYXMwd3dlamp0alF1RlBFV1FibENIUC1pbkpQSmx4NkphUHdRcmxocHVNMFYzMjE?oc=5",
+        "domain": "ghanaweb",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261213T111230Z",
         "source": "GoogleNews"
       },
       {
@@ -121443,10 +121454,54 @@
         "tone": 0,
         "seendate": "20261214T235433Z",
         "source": "GoogleNews"
+      },
+      {
+        "title": "Kallas wants Delcy Rodríguez sanctions gone, Spain hits pause",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tRmZ6aENKR002YkxZVEVhZW1ZUmlLRFoxQWZ1NENzRVlZdXQ0OW1mNEpPUVpacFJGbFJwallnY29abDkyOWVTUkpWNmhrY19obU00dDRjRDhzOFUtTm9sMjREdWZOQ2JkUmFpX1VUWDhZZTVCaEtCWUFsWW12MDg?oc=5",
+        "domain": "ilpoliticoweb",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261214T130003Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Britain Sanctions FSB Cyber Unit Over Attacks On Energy Sector",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPR0tkLThXWkpLeU9mcHZlMzRTWDhSV3FrS3QxZS04MmZ0ZDBib21ybm4tc1drREpKZHlxSXpQSmNVX2RqM0J5S0JBNWIzYU1ublEtM0p5djNBZ2RNaF9IQXBIUXJtS2ZUdWNnYjZFbzJWb0JLR1pTUmNESXYtbk55UXQ1NnhmUVZZRzJCOG10REV3dDJhRkVv?oc=5",
+        "domain": "menafn",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261214T113443Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "EU Council extends sanctions concerning the DRC and adds Rwanda’s mining authority chief to the list",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTGI0aHRtelRaY3NYbHU5OGVQTjVxeDZ6NFhNR1hwWnNLWC16Nkx2bUZNMTlxNGhUa0gxcU1zSGNtckw4NEVlaEN6bV9KU1NITG5Ba2N3S0h2SGgyZjZwU3NhRTM3SGZTOGpLTG85Rk44cWJTVW8zdjRSR3RSOUtHcmFIMDZMaG43YXRrSnAybVJmRXFUbU12T1k5NW1LeFZVdlFxM01QbDlycElIN2x2TjFMTm8xTTdoNEJQU0wxZzRES194NjMxVksxWUw?oc=5",
+        "domain": "informat.ro",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261215T184532Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "EU sanctions Palestinian journalist on trial for ‘financing terror’ with aid to Gaza",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWEJiOFZsQ2EweVl2SlpfTVRhcUVQdWozZ1FZdzFKYXNoQ050TmpQWVdnaGpTWW1DWXhwelBvVEh5WVRJY2h1a3JTeE1TZTlSdE5kM1NUbnpkaE13d3BwdWt0M0loV1BWUjhMR2RuLVB5Nms1XzJyY0VHLXkyUy1UUkJfcmlIeW_SAYwBQVVfeXFMTzUyN2VmYl9wcEJ1YVJjUUZJWjYyX1NGb2h2UElPWUxEN2VJSzNfVV9YQVIzNDc2aTJURDBTREN4Wm1jbXR0eGFDWUZ6dnpSMUxiNV9YY3g4QlFyRk5BbWdrYzZRRHh0clRLWDZwMkF6UWVJaWZuMUZZQ3Y4Zk4zUWNaTDRYY2FaYmYwd2Y?oc=5",
+        "domain": "thegrayzone",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261210T184845Z",
+        "source": "GoogleNews"
       }
     ]
   },
   "events": [
+    {
+      "title": "Treasury Targets Enablers of Human Trafficking and Scam Compounds",
+      "url": "https://home.treasury.gov/news/press-releases/sb0711/",
+      "action_title": "Cyber-related Designations",
+      "action_url": "https://ofac.treasury.gov/recent-actions/20261215",
+      "date": "2026-12-15",
+      "source": "OFAC/Treasury"
+    },
     {
       "title": "Terrorist Designation of AQAP Leaders",
       "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/terrorist-designation-of-aqap-leaders/",
@@ -121554,14 +121609,6 @@
     {
       "title": "U.S. Sanctions Hizballah Front Organization and Iran-Backed Financial Network",
       "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/u-s-sanctions-hizballah-front-organization-and-iran-backed-financial-network/",
-      "action_title": "Counter Terrorism Designations",
-      "action_url": "https://ofac.treasury.gov/recent-actions/20261118",
-      "date": "2026-11-18",
-      "source": "OFAC/Treasury"
-    },
-    {
-      "title": "Operation Economic Outcast Targets Iran's Proxy Networks",
-      "url": "https://home.treasury.gov/news/press-releases/sb0692/",
       "action_title": "Counter Terrorism Designations",
       "action_url": "https://ofac.treasury.gov/recent-actions/20261118",
       "date": "2026-11-18",
