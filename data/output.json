@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2026-12-18T12:34:56.158436+00:00",
+    "generated": "2026-12-18T21:55:13.414921+00:00",
     "mode": "live",
     "sources": [
       "OFAC Sanctions List Service",
@@ -12,11 +12,11 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-18T12:33:09.920876+00:00",
+    "issued_at": "2026-12-18T21:53:27.174979+00:00",
     "horizon": "0-30 days",
     "classification": "sanctions-expansion-pressure-not-designation-probability",
-    "score": 21.6,
-    "level": "BASELINE",
+    "score": 56.6,
+    "level": "ELEVATED",
     "confidence": "HIGH",
     "confidence_score": 96.2,
     "components": [
@@ -24,19 +24,109 @@
         "id": "ofac_action_velocity",
         "label": "OFAC action velocity",
         "available": true,
-        "score": 44.2,
-        "releases_considered": 96,
-        "current_7d_designation_releases": 4,
-        "current_7d_all_releases": 4,
+        "score": 86.1,
+        "releases_considered": 99,
+        "current_7d_designation_releases": 8,
+        "current_7d_all_releases": 8,
         "prior_7d_designation_releases": 6,
         "baseline_weeks": 12,
         "baseline_weekly_median": 3.0,
-        "anomaly_z": 0.34,
+        "anomaly_z": 1.69,
         "themes": [
           "counter_narcotics",
-          "cyber"
+          "counter_terrorism",
+          "cuba",
+          "cyber",
+          "iran",
+          "russia"
         ],
         "evidence": [
+          {
+            "title": "Sanctioning Irans Trade in Petroleum Products and Petrochemical Products",
+            "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
+            "action_title": "Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Amended Russia-related General Licenses and Frequently Asked Questions",
+            "action_url": "https://ofac.treasury.gov/recent-actions/20261218",
+            "date": "2026-12-18",
+            "source": "OFAC/Treasury",
+            "posture_terms": [],
+            "relief_terms": [
+              "general license",
+              "removal"
+            ],
+            "themes": [
+              "counter_terrorism",
+              "cuba",
+              "iran",
+              "russia"
+            ],
+            "designation_signal": true
+          },
+          {
+            "title": "Terrorist Designation of Maniac Murder Cult",
+            "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/terrorist-designation-of-maniac-murder-cult/",
+            "action_title": "Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Amended Russia-related General Licenses and Frequently Asked Questions",
+            "action_url": "https://ofac.treasury.gov/recent-actions/20261218",
+            "date": "2026-12-18",
+            "source": "OFAC/Treasury",
+            "posture_terms": [],
+            "relief_terms": [
+              "general license",
+              "removal"
+            ],
+            "themes": [
+              "counter_terrorism",
+              "cuba",
+              "iran",
+              "russia"
+            ],
+            "designation_signal": true
+          },
+          {
+            "title": "Further Sanctions on the Cuban Regime's Financial Facilitators and Economic Enablers",
+            "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers-fact-sheet/",
+            "action_title": "Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Amended Russia-related General Licenses and Frequently Asked Questions",
+            "action_url": "https://ofac.treasury.gov/recent-actions/20261218",
+            "date": "2026-12-18",
+            "source": "OFAC/Treasury",
+            "posture_terms": [
+              "sanctions"
+            ],
+            "relief_terms": [
+              "general license",
+              "removal"
+            ],
+            "themes": [
+              "counter_terrorism",
+              "cuba",
+              "iran",
+              "russia"
+            ],
+            "designation_signal": true
+          },
+          {
+            "title": "Operation Economic Outcast Continues with Sanctions Targeting Iran's Trade of Petroleum Products and Petrochemical Products",
+            "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/operation-economic-outcast-continues-with-sanctions-targeting-irans-trade-of-petroleum-products-and-petrochemical-products-fact-sheet/",
+            "action_title": "Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Amended Russia-related General Licenses and Frequently Asked Questions",
+            "action_url": "https://ofac.treasury.gov/recent-actions/20261218",
+            "date": "2026-12-18",
+            "source": "OFAC/Treasury",
+            "posture_terms": [
+              "economic outcast",
+              "sanctions",
+              "targeting"
+            ],
+            "relief_terms": [
+              "general license",
+              "removal"
+            ],
+            "themes": [
+              "counter_terrorism",
+              "cuba",
+              "iran",
+              "russia"
+            ],
+            "designation_signal": true
+          },
           {
             "title": "Treasury Sanctions Corruption-Fueled Bahamian Drug Trafficking Network Threatening the United States",
             "url": "https://home.treasury.gov/news/press-releases/sb0716/",
@@ -110,14 +200,14 @@
         "id": "sdn_delta_breadth",
         "label": "Exact SDN list delta",
         "available": true,
-        "score": 0.0,
-        "current_count": 19617,
+        "score": 97.5,
+        "current_count": 19635,
         "previous_count": 19617,
-        "added_count": 0,
-        "removed_count": 0,
-        "changed": false,
+        "added_count": 33,
+        "removed_count": 15,
+        "changed": true,
         "publish_date": "2026-12-17",
-        "sha256": "efa69e961214e7b12526e4a4c9b6b67ca133d50316f67d784e058eb193492b93",
+        "sha256": "067395a42033cca889fc746155a93f79a566d625c94673ae0e34c12714ceb0f8",
         "top_programs": [
           {
             "program": "RUSSIA-EO14024",
@@ -133,7 +223,7 @@
           },
           {
             "program": "IRAN-EO13902",
-            "count": 1089
+            "count": 1074
           },
           {
             "program": "GLOMAG",
@@ -144,16 +234,16 @@
             "count": 644
           },
           {
+            "program": "IRAN-EO13846",
+            "count": 519
+          },
+          {
             "program": "ILLICIT-DRUGS-EO14059",
             "count": 516
           },
           {
             "program": "UKRAINE-EO13662] [RUSSIA-EO14024",
             "count": 507
-          },
-          {
-            "program": "IRAN-EO13846",
-            "count": 502
           },
           {
             "program": "IRAN",
@@ -171,37 +261,295 @@
         "types": [
           {
             "type": "Unspecified",
-            "count": 10116
+            "count": 10133
           },
           {
             "type": "individual",
-            "count": 7594
+            "count": 7603
           },
           {
             "type": "vessel",
-            "count": 1564
+            "count": 1556
           },
           {
             "type": "aircraft",
             "count": 343
           }
         ],
-        "added": [],
-        "removed": [],
+        "added": [
+          {
+            "id": "59364",
+            "name": "ROCA SANCHEZ, Gustavo Renan",
+            "type": "individual",
+            "program": "CUBA-EO14404"
+          },
+          {
+            "id": "59365",
+            "name": "CORONA CHAVEZ, Yuri",
+            "type": "individual",
+            "program": "CUBA-EO14404"
+          },
+          {
+            "id": "59366",
+            "name": "RECIO CARBAJAL, Roy Luis",
+            "type": "individual",
+            "program": "CUBA-EO14404"
+          },
+          {
+            "id": "59367",
+            "name": "KHALIQ, Iltaph",
+            "type": "individual",
+            "program": "CUBA-EO14404"
+          },
+          {
+            "id": "59368",
+            "name": "SOCIEDAD DE RESPONSABILIDAD LIMITADA MULTISERF",
+            "type": "",
+            "program": "CUBA-EO14404"
+          },
+          {
+            "id": "59369",
+            "name": "MULTISERF TRADE SA",
+            "type": "",
+            "program": "CUBA-EO14404"
+          },
+          {
+            "id": "59370",
+            "name": "ESTRADA JIMENEZ, Leonor de los Dolores",
+            "type": "individual",
+            "program": "CUBA-EO14404"
+          },
+          {
+            "id": "59371",
+            "name": "INTERAUDIT SA",
+            "type": "",
+            "program": "CUBA-EO14404"
+          },
+          {
+            "id": "59372",
+            "name": "CONSULTORIA ECONOMICA CANEC SA",
+            "type": "",
+            "program": "CUBA-EO14404"
+          },
+          {
+            "id": "59373",
+            "name": "CENTRO INTERNACIONAL DE LA HABANA SA",
+            "type": "",
+            "program": "CUBA-EO14404"
+          },
+          {
+            "id": "59374",
+            "name": "EMPRESA MECANICA DE TRANSFORMADO DEL ACERO",
+            "type": "",
+            "program": "CUBA-EO14404"
+          },
+          {
+            "id": "59375",
+            "name": "EMPRESA DE PRODUCCIONES MECANICAS FABRIC AGUILAR NORIEGA",
+            "type": "",
+            "program": "CUBA-EO14404"
+          },
+          {
+            "id": "59376",
+            "name": "SOCIEDAD MERCANTIL ALBUS SA",
+            "type": "",
+            "program": "CUBA-EO14404"
+          },
+          {
+            "id": "59377",
+            "name": "SUMAI SA",
+            "type": "",
+            "program": "CUBA-EO14404"
+          },
+          {
+            "id": "59390",
+            "name": "SHANGHAI BREEZE SHIPPING CO LTD",
+            "type": "",
+            "program": "IRAN-EO13846"
+          },
+          {
+            "id": "59391",
+            "name": "AACEN SHIPPING AGENCIES PRIVATE LIMITED",
+            "type": "",
+            "program": "IRAN-EO13846"
+          },
+          {
+            "id": "59392",
+            "name": "KRISHNAMURTHI, Gangaikondan Ramasubramaniyan",
+            "type": "individual",
+            "program": "IRAN-EO13846"
+          },
+          {
+            "id": "59397",
+            "name": "MANIAC MURDER CULT",
+            "type": "",
+            "program": "FTO] [SDGT"
+          },
+          {
+            "id": "59403",
+            "name": "U M KHONA AND CO",
+            "type": "",
+            "program": "IRAN-EO13846"
+          },
+          {
+            "id": "59404",
+            "name": "LAPSIA, Harsh Jayant",
+            "type": "individual",
+            "program": "IRAN-EO13846"
+          }
+        ],
+        "removed": [
+          {
+            "id": "55083",
+            "name": "BABYLON NAVIGATION DMCC",
+            "type": "",
+            "program": "IRAN-EO13902"
+          },
+          {
+            "id": "55084",
+            "name": "ADENA",
+            "type": "vessel",
+            "program": "IRAN-EO13902"
+          },
+          {
+            "id": "55085",
+            "name": "TRYFO NAVIGATION INC.",
+            "type": "",
+            "program": "IRAN-EO13902"
+          },
+          {
+            "id": "55086",
+            "name": "LILIANA",
+            "type": "vessel",
+            "program": "IRAN-EO13902"
+          },
+          {
+            "id": "55089",
+            "name": "ODIAR MANAGEMENT S.A.",
+            "type": "",
+            "program": "IRAN-EO13902"
+          },
+          {
+            "id": "55090",
+            "name": "CAMILLA",
+            "type": "vessel",
+            "program": "IRAN-EO13902"
+          },
+          {
+            "id": "55091",
+            "name": "TOPSAIL SHIPHOLDING INC.",
+            "type": "",
+            "program": "IRAN-EO13902"
+          },
+          {
+            "id": "55092",
+            "name": "DELFINA",
+            "type": "vessel",
+            "program": "IRAN-EO13902"
+          },
+          {
+            "id": "55093",
+            "name": "KEELY SHIPTRADE LIMITED",
+            "type": "",
+            "program": "IRAN-EO13902"
+          },
+          {
+            "id": "55094",
+            "name": "BIANCA",
+            "type": "vessel",
+            "program": "IRAN-EO13902"
+          },
+          {
+            "id": "55095",
+            "name": "PANAREA MARINE S.A.",
+            "type": "",
+            "program": "IRAN-EO13902"
+          },
+          {
+            "id": "55096",
+            "name": "ROBERTA",
+            "type": "vessel",
+            "program": "IRAN-EO13902"
+          },
+          {
+            "id": "55097",
+            "name": "ALEXANDRA",
+            "type": "vessel",
+            "program": "IRAN-EO13902"
+          },
+          {
+            "id": "55098",
+            "name": "BELLAGIO",
+            "type": "vessel",
+            "program": "IRAN-EO13902"
+          },
+          {
+            "id": "55100",
+            "name": "PAOLA",
+            "type": "vessel",
+            "program": "IRAN-EO13902"
+          }
+        ],
         "retained": false
       },
       {
         "id": "official_posture_shift",
         "label": "Official coercive-language shift",
         "available": true,
-        "score": 4.5,
-        "current_7d_releases": 4,
-        "current_weighted_term_rate": 0.625,
+        "score": 8.1,
+        "current_7d_releases": 8,
+        "current_weighted_term_rate": 1.125,
         "baseline_weeks": 11,
-        "anomaly_z": -2.19,
-        "matched_release_count": 2,
-        "relief_release_count": 3,
+        "anomaly_z": -1.03,
+        "matched_release_count": 4,
+        "relief_release_count": 7,
         "evidence": [
+          {
+            "title": "Further Sanctions on the Cuban Regime's Financial Facilitators and Economic Enablers",
+            "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers-fact-sheet/",
+            "action_title": "Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Amended Russia-related General Licenses and Frequently Asked Questions",
+            "action_url": "https://ofac.treasury.gov/recent-actions/20261218",
+            "date": "2026-12-18",
+            "source": "OFAC/Treasury",
+            "posture_terms": [
+              "sanctions"
+            ],
+            "relief_terms": [
+              "general license",
+              "removal"
+            ],
+            "themes": [
+              "counter_terrorism",
+              "cuba",
+              "iran",
+              "russia"
+            ],
+            "designation_signal": true
+          },
+          {
+            "title": "Operation Economic Outcast Continues with Sanctions Targeting Iran's Trade of Petroleum Products and Petrochemical Products",
+            "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/operation-economic-outcast-continues-with-sanctions-targeting-irans-trade-of-petroleum-products-and-petrochemical-products-fact-sheet/",
+            "action_title": "Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Amended Russia-related General Licenses and Frequently Asked Questions",
+            "action_url": "https://ofac.treasury.gov/recent-actions/20261218",
+            "date": "2026-12-18",
+            "source": "OFAC/Treasury",
+            "posture_terms": [
+              "economic outcast",
+              "sanctions",
+              "targeting"
+            ],
+            "relief_terms": [
+              "general license",
+              "removal"
+            ],
+            "themes": [
+              "counter_terrorism",
+              "cuba",
+              "iran",
+              "russia"
+            ],
+            "designation_signal": true
+          },
           {
             "title": "Treasury Sanctions Corruption-Fueled Bahamian Drug Trafficking Network Threatening the United States",
             "url": "https://home.treasury.gov/news/press-releases/sb0716/",
@@ -309,32 +657,29 @@
     "concurrence": {
       "active": false,
       "official_components": [
-        "ofac_action_velocity"
+        "ofac_action_velocity",
+        "sdn_delta_breadth"
       ],
       "market_component_elevated": false,
       "score_bonus": 0.0
     },
     "alerts": [
       {
+        "id": "sdn_delta_breadth",
+        "title": "Exact SDN list delta",
+        "score": 97.5,
+        "level": "SEVERE",
+        "why": "The official SDN file changed materially since the previous accepted snapshot."
+      },
+      {
         "id": "ofac_action_velocity",
         "title": "OFAC action velocity",
-        "score": 44.2,
-        "level": "WATCH",
+        "score": 86.1,
+        "level": "SEVERE",
         "why": "Official designation-linked releases are elevated against prior weekly activity."
       }
     ],
     "history": [
-      {
-        "timestamp": "2026-10-07T13:14:36.501391+00:00",
-        "score": 32.1,
-        "level": "BASELINE",
-        "components": {
-          "ofac_action_velocity": 51.2,
-          "sdn_delta_breadth": 0.0,
-          "official_posture_shift": 36.8,
-          "energy_market_dislocation": 24.9
-        }
-      },
       {
         "timestamp": "2026-10-07T23:02:05.640230+00:00",
         "score": 32.1,
@@ -2303,11 +2648,22 @@
           "official_posture_shift": 4.5,
           "energy_market_dislocation": 24.9
         }
+      },
+      {
+        "timestamp": "2026-12-18T21:53:27.174979+00:00",
+        "score": 56.6,
+        "level": "ELEVATED",
+        "components": {
+          "ofac_action_velocity": 86.1,
+          "sdn_delta_breadth": 97.5,
+          "official_posture_shift": 8.1,
+          "energy_market_dislocation": 24.9
+        }
       }
     ],
     "data_health": {
-      "sdn_entries": 19617,
-      "ofac_releases": 96,
+      "sdn_entries": 19635,
+      "ofac_releases": 99,
       "market_series_available": 2,
       "available_components": 4,
       "retained_components": [
@@ -2367,17 +2723,17 @@
   "stats": [
     {
       "label": "Expansion Pressure",
-      "value": "21.6/100",
-      "delta": "BASELINE"
+      "value": "56.6/100",
+      "delta": "ELEVATED"
     },
     {
       "label": "Official SDN Entries",
-      "value": "19,617",
-      "delta": "+0 since accepted snapshot"
+      "value": "19,635",
+      "delta": "+33 since accepted snapshot"
     },
     {
       "label": "Official Releases",
-      "value": "96",
+      "value": "99",
       "delta": "rolling official baseline"
     },
     {
@@ -2389,8 +2745,8 @@
   "live_data": {
     "ofac_sdn": {
       "publish_date": "2026-12-17",
-      "sha256": "efa69e961214e7b12526e4a4c9b6b67ca133d50316f67d784e058eb193492b93",
-      "count": 19617,
+      "sha256": "067395a42033cca889fc746155a93f79a566d625c94673ae0e34c12714ceb0f8",
+      "count": 19635,
       "entries": [
         {
           "id": "36",
@@ -2594,7 +2950,7 @@
           "id": "906",
           "name": "HAVIN BANK LIMITED",
           "type": "",
-          "program": "CUBA"
+          "program": "CUBA] [CUBA-EO14404"
         },
         {
           "id": "907",
@@ -106187,99 +106543,9 @@
           "program": "IRAN-EO13902"
         },
         {
-          "id": "55083",
-          "name": "BABYLON NAVIGATION DMCC",
-          "type": "",
-          "program": "IRAN-EO13902"
-        },
-        {
-          "id": "55084",
-          "name": "ADENA",
-          "type": "vessel",
-          "program": "IRAN-EO13902"
-        },
-        {
-          "id": "55085",
-          "name": "TRYFO NAVIGATION INC.",
-          "type": "",
-          "program": "IRAN-EO13902"
-        },
-        {
-          "id": "55086",
-          "name": "LILIANA",
-          "type": "vessel",
-          "program": "IRAN-EO13902"
-        },
-        {
-          "id": "55089",
-          "name": "ODIAR MANAGEMENT S.A.",
-          "type": "",
-          "program": "IRAN-EO13902"
-        },
-        {
-          "id": "55090",
-          "name": "CAMILLA",
-          "type": "vessel",
-          "program": "IRAN-EO13902"
-        },
-        {
-          "id": "55091",
-          "name": "TOPSAIL SHIPHOLDING INC.",
-          "type": "",
-          "program": "IRAN-EO13902"
-        },
-        {
-          "id": "55092",
-          "name": "DELFINA",
-          "type": "vessel",
-          "program": "IRAN-EO13902"
-        },
-        {
-          "id": "55093",
-          "name": "KEELY SHIPTRADE LIMITED",
-          "type": "",
-          "program": "IRAN-EO13902"
-        },
-        {
-          "id": "55094",
-          "name": "BIANCA",
-          "type": "vessel",
-          "program": "IRAN-EO13902"
-        },
-        {
-          "id": "55095",
-          "name": "PANAREA MARINE S.A.",
-          "type": "",
-          "program": "IRAN-EO13902"
-        },
-        {
-          "id": "55096",
-          "name": "ROBERTA",
-          "type": "vessel",
-          "program": "IRAN-EO13902"
-        },
-        {
-          "id": "55097",
-          "name": "ALEXANDRA",
-          "type": "vessel",
-          "program": "IRAN-EO13902"
-        },
-        {
-          "id": "55098",
-          "name": "BELLAGIO",
-          "type": "vessel",
-          "program": "IRAN-EO13902"
-        },
-        {
           "id": "55099",
           "name": "GALAXY OIL FZ LLC",
           "type": "",
-          "program": "IRAN-EO13902"
-        },
-        {
-          "id": "55100",
-          "name": "PAOLA",
-          "type": "vessel",
           "program": "IRAN-EO13902"
         },
         {
@@ -120089,16 +120355,246 @@
           "program": "CYBER4"
         },
         {
+          "id": "59364",
+          "name": "ROCA SANCHEZ, Gustavo Renan",
+          "type": "individual",
+          "program": "CUBA-EO14404"
+        },
+        {
+          "id": "59365",
+          "name": "CORONA CHAVEZ, Yuri",
+          "type": "individual",
+          "program": "CUBA-EO14404"
+        },
+        {
+          "id": "59366",
+          "name": "RECIO CARBAJAL, Roy Luis",
+          "type": "individual",
+          "program": "CUBA-EO14404"
+        },
+        {
+          "id": "59367",
+          "name": "KHALIQ, Iltaph",
+          "type": "individual",
+          "program": "CUBA-EO14404"
+        },
+        {
+          "id": "59368",
+          "name": "SOCIEDAD DE RESPONSABILIDAD LIMITADA MULTISERF",
+          "type": "",
+          "program": "CUBA-EO14404"
+        },
+        {
+          "id": "59369",
+          "name": "MULTISERF TRADE SA",
+          "type": "",
+          "program": "CUBA-EO14404"
+        },
+        {
+          "id": "59370",
+          "name": "ESTRADA JIMENEZ, Leonor de los Dolores",
+          "type": "individual",
+          "program": "CUBA-EO14404"
+        },
+        {
+          "id": "59371",
+          "name": "INTERAUDIT SA",
+          "type": "",
+          "program": "CUBA-EO14404"
+        },
+        {
+          "id": "59372",
+          "name": "CONSULTORIA ECONOMICA CANEC SA",
+          "type": "",
+          "program": "CUBA-EO14404"
+        },
+        {
+          "id": "59373",
+          "name": "CENTRO INTERNACIONAL DE LA HABANA SA",
+          "type": "",
+          "program": "CUBA-EO14404"
+        },
+        {
+          "id": "59374",
+          "name": "EMPRESA MECANICA DE TRANSFORMADO DEL ACERO",
+          "type": "",
+          "program": "CUBA-EO14404"
+        },
+        {
+          "id": "59375",
+          "name": "EMPRESA DE PRODUCCIONES MECANICAS FABRIC AGUILAR NORIEGA",
+          "type": "",
+          "program": "CUBA-EO14404"
+        },
+        {
+          "id": "59376",
+          "name": "SOCIEDAD MERCANTIL ALBUS SA",
+          "type": "",
+          "program": "CUBA-EO14404"
+        },
+        {
+          "id": "59377",
+          "name": "SUMAI SA",
+          "type": "",
+          "program": "CUBA-EO14404"
+        },
+        {
+          "id": "59390",
+          "name": "SHANGHAI BREEZE SHIPPING CO LTD",
+          "type": "",
+          "program": "IRAN-EO13846"
+        },
+        {
+          "id": "59391",
+          "name": "AACEN SHIPPING AGENCIES PRIVATE LIMITED",
+          "type": "",
+          "program": "IRAN-EO13846"
+        },
+        {
+          "id": "59392",
+          "name": "KRISHNAMURTHI, Gangaikondan Ramasubramaniyan",
+          "type": "individual",
+          "program": "IRAN-EO13846"
+        },
+        {
           "id": "59396",
           "name": "LAOS MOBILE COMMUNICATIONS SOLE CO LTD",
           "type": "",
           "program": "CYBER4"
+        },
+        {
+          "id": "59397",
+          "name": "MANIAC MURDER CULT",
+          "type": "",
+          "program": "FTO] [SDGT"
+        },
+        {
+          "id": "59403",
+          "name": "U M KHONA AND CO",
+          "type": "",
+          "program": "IRAN-EO13846"
+        },
+        {
+          "id": "59404",
+          "name": "LAPSIA, Harsh Jayant",
+          "type": "individual",
+          "program": "IRAN-EO13846"
+        },
+        {
+          "id": "59405",
+          "name": "LAPSIA, Jayant Laxmichand",
+          "type": "individual",
+          "program": "IRAN-EO13846"
+        },
+        {
+          "id": "59407",
+          "name": "SARMAYEH BONYAN FARAD COMPANY",
+          "type": "",
+          "program": "IRAN-EO13846"
+        },
+        {
+          "id": "59408",
+          "name": "BHD DIS TICARET ANONIM SIRKETI",
+          "type": "",
+          "program": "IRAN-EO13846"
+        },
+        {
+          "id": "59409",
+          "name": "ARYA POLIMER NIKAN MEHR CO",
+          "type": "",
+          "program": "IRAN-EO13846"
+        },
+        {
+          "id": "59410",
+          "name": "EKONET TEKSTIL VE AMBALAJ SANAYI TICARET ANONIM SIRKETI",
+          "type": "",
+          "program": "IRAN-EO13846"
+        },
+        {
+          "id": "59411",
+          "name": "GULYUVA, Kadir Fikret",
+          "type": "individual",
+          "program": "IRAN-EO13846"
+        },
+        {
+          "id": "59422",
+          "name": "QAA ALBAHAR MARINE SERVICES",
+          "type": "",
+          "program": "IRAN-EO13846"
+        },
+        {
+          "id": "59423",
+          "name": "GAS CONCEPT",
+          "type": "vessel",
+          "program": "IRAN-EO13846"
+        },
+        {
+          "id": "59424",
+          "name": "SONIC PETROKIMYA URUNLERI SANAYI VE DIS TICARET LIMITED SIRKETI",
+          "type": "",
+          "program": "IRAN-EO13846"
+        },
+        {
+          "id": "59425",
+          "name": "AGS PARAFIN SANAYI VE TICARET ANONIM SIRKETI",
+          "type": "",
+          "program": "IRAN-EO13846"
+        },
+        {
+          "id": "59426",
+          "name": "BRIDGE ALNAHDAH UNITED INVESTMENT",
+          "type": "",
+          "program": "IRAN-EO13846"
+        },
+        {
+          "id": "59427",
+          "name": "SALAM AND CO",
+          "type": "",
+          "program": "IRAN-EO13846"
+        },
+        {
+          "id": "59430",
+          "name": "EMPRESA DE PERFORACION Y EXTRACCION DE PETROLEO DE OCCIDENTE",
+          "type": "",
+          "program": "CUBA-EO14404"
         }
       ],
       "cached": false
     },
     "ofac_releases": {
       "releases": [
+        {
+          "title": "Sanctioning Irans Trade in Petroleum Products and Petrochemical Products",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
+          "action_title": "Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Amended Russia-related General Licenses and Frequently Asked Questions",
+          "action_url": "https://ofac.treasury.gov/recent-actions/20261218",
+          "date": "2026-12-18",
+          "source": "OFAC/Treasury"
+        },
+        {
+          "title": "Terrorist Designation of Maniac Murder Cult",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/terrorist-designation-of-maniac-murder-cult/",
+          "action_title": "Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Amended Russia-related General Licenses and Frequently Asked Questions",
+          "action_url": "https://ofac.treasury.gov/recent-actions/20261218",
+          "date": "2026-12-18",
+          "source": "OFAC/Treasury"
+        },
+        {
+          "title": "Further Sanctions on the Cuban Regime's Financial Facilitators and Economic Enablers",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers-fact-sheet/",
+          "action_title": "Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Amended Russia-related General Licenses and Frequently Asked Questions",
+          "action_url": "https://ofac.treasury.gov/recent-actions/20261218",
+          "date": "2026-12-18",
+          "source": "OFAC/Treasury"
+        },
+        {
+          "title": "Operation Economic Outcast Continues with Sanctions Targeting Iran's Trade of Petroleum Products and Petrochemical Products",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/operation-economic-outcast-continues-with-sanctions-targeting-irans-trade-of-petroleum-products-and-petrochemical-products-fact-sheet/",
+          "action_title": "Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Amended Russia-related General Licenses and Frequently Asked Questions",
+          "action_url": "https://ofac.treasury.gov/recent-actions/20261218",
+          "date": "2026-12-18",
+          "source": "OFAC/Treasury"
+        },
         {
           "title": "Treasury Sanctions Corruption-Fueled Bahamian Drug Trafficking Network Threatening the United States",
           "url": "https://home.treasury.gov/news/press-releases/sb0716/",
@@ -120212,8 +120708,8 @@
           "source": "OFAC/Treasury"
         },
         {
-          "title": "Treasury Targets Cyber Scam Operators and Armed Group Facilitators in Southeast Asia",
-          "url": "https://home.treasury.gov/news/press-releases/sb0695/",
+          "title": "CHART - 'Ndrangheta Operations in Canada - November 2026",
+          "url": "https://ofac.treasury.gov/media/937336/download?inline",
           "action_title": "Counter Narcotics Designations; Cyber-related Designations; Issuance of Illicit Drugs General License; Issuance of Amended Russia-related General License and Frequently Asked Questions",
           "action_url": "https://ofac.treasury.gov/recent-actions/20261119",
           "date": "2026-11-19",
@@ -120228,24 +120724,24 @@
           "source": "OFAC/Treasury"
         },
         {
-          "title": "CHART - 'Ndrangheta Operations in Canada - November 2026",
-          "url": "https://ofac.treasury.gov/media/937336/download?inline",
+          "title": "Treasury Targets Cyber Scam Operators and Armed Group Facilitators in Southeast Asia",
+          "url": "https://home.treasury.gov/news/press-releases/sb0695/",
           "action_title": "Counter Narcotics Designations; Cyber-related Designations; Issuance of Illicit Drugs General License; Issuance of Amended Russia-related General License and Frequently Asked Questions",
           "action_url": "https://ofac.treasury.gov/recent-actions/20261119",
           "date": "2026-11-19",
           "source": "OFAC/Treasury"
         },
         {
-          "title": "Operation Economic Outcast Targets Iran's Proxy Networks",
-          "url": "https://home.treasury.gov/news/press-releases/sb0692/",
+          "title": "U.S. Sanctions Hizballah Front Organization and Iran-Backed Financial Network",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/u-s-sanctions-hizballah-front-organization-and-iran-backed-financial-network/",
           "action_title": "Counter Terrorism Designations",
           "action_url": "https://ofac.treasury.gov/recent-actions/20261118",
           "date": "2026-11-18",
           "source": "OFAC/Treasury"
         },
         {
-          "title": "U.S. Sanctions Hizballah Front Organization and Iran-Backed Financial Network",
-          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/u-s-sanctions-hizballah-front-organization-and-iran-backed-financial-network/",
+          "title": "Operation Economic Outcast Targets Iran's Proxy Networks",
+          "url": "https://home.treasury.gov/news/press-releases/sb0692/",
           "action_title": "Counter Terrorism Designations",
           "action_url": "https://ofac.treasury.gov/recent-actions/20261118",
           "date": "2026-11-18",
@@ -120302,6 +120798,14 @@
         {
           "title": "Operation Economic Outcast Targets Global Maritime Fraud Network Supporting Iranian Regime",
           "url": "https://home.treasury.gov/news/press-releases/sb0681/",
+          "action_title": "Iran-related Designations; Updates to Certain Iran-related Listings; Publication of Iran-related OFAC Alert; Issuance of Amended Venezuela-related General License and Frequently Asked Question",
+          "action_url": "https://ofac.treasury.gov/recent-actions/20261104",
+          "date": "2026-11-04",
+          "source": "OFAC/Treasury"
+        },
+        {
+          "title": "Disrupting Iran's Pursuit of Man-Portable Air-Defense Systems",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/disrupting-irans-pursuit-of-man-portable-air-defense-systems-fact-sheet/",
           "action_title": "Iran-related Designations; Updates to Certain Iran-related Listings; Publication of Iran-related OFAC Alert; Issuance of Amended Venezuela-related General License and Frequently Asked Question",
           "action_url": "https://ofac.treasury.gov/recent-actions/20261104",
           "date": "2026-11-04",
@@ -120428,16 +120932,16 @@
           "source": "OFAC/Treasury"
         },
         {
-          "title": "Operation Economic Outcast Targets Iran’s Remaining Industrial Lifelines",
-          "url": "https://home.treasury.gov/news/press-releases/sb0643/",
+          "title": "Operation Economic Outcast Takes Unprecedented Action Against Sanctions Evasion Network Used by Iran",
+          "url": "https://home.treasury.gov/news/press-releases/sb0644/",
           "action_title": "Iran-related Designations and Designations Updates; Transnational Criminal Organizations Designation; Publication of Iran-related Determination; Publication of Amended Iran-related Frequently Asked Question",
           "action_url": "https://ofac.treasury.gov/recent-actions/20261001",
           "date": "2026-10-01",
           "source": "OFAC/Treasury"
         },
         {
-          "title": "Operation Economic Outcast Takes Unprecedented Action Against Sanctions Evasion Network Used by Iran",
-          "url": "https://home.treasury.gov/news/press-releases/sb0644/",
+          "title": "Operation Economic Outcast Targets Iran’s Remaining Industrial Lifelines",
+          "url": "https://home.treasury.gov/news/press-releases/sb0643/",
           "action_title": "Iran-related Designations and Designations Updates; Transnational Criminal Organizations Designation; Publication of Iran-related Determination; Publication of Amended Iran-related Frequently Asked Question",
           "action_url": "https://ofac.treasury.gov/recent-actions/20261001",
           "date": "2026-10-01",
@@ -120449,6 +120953,14 @@
           "action_title": "Counter Terrorism and Transnational Criminal Organizations Designations; Belarus, Counter Narcotics, and Libya Designations Removals",
           "action_url": "https://ofac.treasury.gov/recent-actions/20260930",
           "date": "2026-09-30",
+          "source": "OFAC/Treasury"
+        },
+        {
+          "title": "CHART - Los Mayos Narco-Corruption in Baja California - September 2026",
+          "url": "https://ofac.treasury.gov/media/937021/download?inline",
+          "action_title": "Counter Narcotics, Counter Terrorism, Iran-related, and Non-Proliferation Designations",
+          "action_url": "https://ofac.treasury.gov/recent-actions/20260929",
+          "date": "2026-09-29",
           "source": "OFAC/Treasury"
         },
         {
@@ -120468,19 +120980,11 @@
           "source": "OFAC/Treasury"
         },
         {
-          "title": "CHART - Los Mayos Narco-Corruption in Baja California - September 2026",
-          "url": "https://ofac.treasury.gov/media/937021/download?inline",
-          "action_title": "Counter Narcotics, Counter Terrorism, Iran-related, and Non-Proliferation Designations",
-          "action_url": "https://ofac.treasury.gov/recent-actions/20260929",
-          "date": "2026-09-29",
-          "source": "OFAC/Treasury"
-        },
-        {
-          "title": "Treasury Sanctions Sinaloa Cartel Leadership and Corruption Networks",
-          "url": "https://home.treasury.gov/news/press-releases/sb0636/",
-          "action_title": "Counter Narcotics, Counter Terrorism, Iran-related, and Non-Proliferation Designations",
-          "action_url": "https://ofac.treasury.gov/recent-actions/20260929",
-          "date": "2026-09-29",
+          "title": "Further Sanctions on Cuba's Mineral Wealth and Military Modernization Apparatus",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/09/further-sanctions-on-cubas-mineral-wealth-and-military-modernization-apparatus-fact-sheet/",
+          "action_title": "Iran-related Designations; Cuba Designations; Belarus-related Designations Removals",
+          "action_url": "https://ofac.treasury.gov/recent-actions/20260917",
+          "date": "2026-09-17",
           "source": "OFAC/Treasury"
         },
         {
@@ -120572,8 +121076,8 @@
           "source": "OFAC/Treasury"
         },
         {
-          "title": "Treasury Launches Unprecedented Campaign Against Iranian Regime on Economic D-Day",
-          "url": "https://home.treasury.gov/news/press-releases/sb0613/",
+          "title": "Treasury and State Departments Deliver Additional Sanctions Relief on Syria",
+          "url": "https://home.treasury.gov/news/press-releases/sb0612/",
           "action_title": "Removal of Syria's designation as a State Sponsor of Terrorism and Associated Sanctions List Updates; Iran-related Designations; Updates to Iran-related General Licenses",
           "action_url": "https://ofac.treasury.gov/recent-actions/20260824",
           "date": "2026-08-24",
@@ -120588,8 +121092,8 @@
           "source": "OFAC/Treasury"
         },
         {
-          "title": "Treasury and State Departments Deliver Additional Sanctions Relief on Syria",
-          "url": "https://home.treasury.gov/news/press-releases/sb0612/",
+          "title": "Treasury Launches Unprecedented Campaign Against Iranian Regime on Economic D-Day",
+          "url": "https://home.treasury.gov/news/press-releases/sb0613/",
           "action_title": "Removal of Syria's designation as a State Sponsor of Terrorism and Associated Sanctions List Updates; Iran-related Designations; Updates to Iran-related General Licenses",
           "action_url": "https://ofac.treasury.gov/recent-actions/20260824",
           "date": "2026-08-24",
@@ -120604,8 +121108,8 @@
           "source": "OFAC/Treasury"
         },
         {
-          "title": "Treasury Increases Sanctions on Hizballah and Targets Network Smuggling Millions in Cash for Hizballah",
-          "url": "https://home.treasury.gov/news/press-releases/sb0611",
+          "title": "CHART - Ecuadorian Maritime Cocaine Trafficking Network - August 2026",
+          "url": "https://ofac.treasury.gov/media/936726/download?inline",
           "action_title": "Counter Narcotics, Counter Terrorism, Cuba-related, and Iran-related Designations; Issuance of Russia-related General License; Issuance of Associated Frequently Asked Questions",
           "action_url": "https://ofac.treasury.gov/recent-actions/20260820",
           "date": "2026-08-20",
@@ -120620,8 +121124,8 @@
           "source": "OFAC/Treasury"
         },
         {
-          "title": "CHART - Ecuadorian Maritime Cocaine Trafficking Network - August 2026",
-          "url": "https://ofac.treasury.gov/media/936726/download?inline",
+          "title": "Treasury Increases Sanctions on Hizballah and Targets Network Smuggling Millions in Cash for Hizballah",
+          "url": "https://home.treasury.gov/news/press-releases/sb0611",
           "action_title": "Counter Narcotics, Counter Terrorism, Cuba-related, and Iran-related Designations; Issuance of Russia-related General License; Issuance of Associated Frequently Asked Questions",
           "action_url": "https://ofac.treasury.gov/recent-actions/20260820",
           "date": "2026-08-20",
@@ -120673,6 +121177,22 @@
           "action_title": "Sanctions List Removals; Sanctions List Updates",
           "action_url": "https://ofac.treasury.gov/recent-actions/20260727",
           "date": "2026-07-27",
+          "source": "OFAC/Treasury"
+        },
+        {
+          "title": "Additional Sanctions Designations Targeting the Corrupt Cuban Communist Regime and its Financial Backers",
+          "url": "https://www.state.gov/releases/office-of-the-spokesperson/2026/07/additional-sanctions-designations-targeting-the-corrupt-cuban-communist-regime-and-its-financial-backers/",
+          "action_title": "Counter Terrorism Designations; Counter Narcotics Designations; Cuba Designations; Belarus-related Designation Removal; Issuance of Cuba-related General Licenses",
+          "action_url": "https://ofac.treasury.gov/recent-actions/20260723",
+          "date": "2026-07-23",
+          "source": "OFAC/Treasury"
+        },
+        {
+          "title": "Treasury Takes Largest Action Ever Targeting Cartel de Jalisco Nueva Generacion",
+          "url": "https://home.treasury.gov/news/press-releases/sb0573",
+          "action_title": "Counter Terrorism Designations; Counter Narcotics Designations; Cuba Designations; Belarus-related Designation Removal; Issuance of Cuba-related General Licenses",
+          "action_url": "https://ofac.treasury.gov/recent-actions/20260723",
+          "date": "2026-07-23",
           "source": "OFAC/Treasury"
         },
         {
@@ -120834,38 +121354,6 @@
           "action_url": "https://ofac.treasury.gov/recent-actions/20260611",
           "date": "2026-06-11",
           "source": "OFAC/Treasury"
-        },
-        {
-          "title": "Economic Fury Disrupts Foreign Networks Supporting Iran’s Military and Weapons Programs",
-          "url": "https://home.treasury.gov/news/press-releases/sb0528",
-          "action_title": "Non-Proliferation Designations; Iran-related Designations; Issuance of Venezuela-related Amended General Licenses and Frequently Asked Questions",
-          "action_url": "https://ofac.treasury.gov/recent-actions/20260610",
-          "date": "2026-06-10",
-          "source": "OFAC/Treasury"
-        },
-        {
-          "title": "Economic Fury Targets Iranian LPG Smuggling and Shadow Banking Networks",
-          "url": "https://home.treasury.gov/news/press-releases/sb0524",
-          "action_title": "Iran-related Designations; Counter Terrorism Designations Updates",
-          "action_url": "https://ofac.treasury.gov/recent-actions/20260605",
-          "date": "2026-06-05",
-          "source": "OFAC/Treasury"
-        },
-        {
-          "title": "Sanctions on Cuban Actors Responsible for Subversive Anti-American Activities",
-          "url": "https://www.state.gov/releases/office-of-the-spokesperson/2026/06/sanctions-on-cuban-actors-responsible-for-subversive-anti-american-activities-fact-sheet/",
-          "action_title": "Cuba Designations; Issuance of Cuba-related Frequently Asked Question",
-          "action_url": "https://ofac.treasury.gov/recent-actions/20260604",
-          "date": "2026-06-04",
-          "source": "OFAC/Treasury"
-        },
-        {
-          "title": "Economic Fury Targets Iran’s Largest Digital Asset Exchange for Terror Finance and Sanctions Evasion",
-          "url": "https://home.treasury.gov/news/press-releases/sb0519",
-          "action_title": "Counter Terrorism and Iran-related Designations; Democratic Republic of the Congo-related Designations; Issuance of Iran-related Frequently Asked Question",
-          "action_url": "https://ofac.treasury.gov/recent-actions/20260602",
-          "date": "2026-06-02",
-          "source": "OFAC/Treasury"
         }
       ],
       "pages": 4,
@@ -120879,6 +121367,15 @@
         "language": "",
         "tone": 0,
         "seendate": "20261214T170529Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "EU's 22nd Russia Sanctions Package: Key Business Impacts",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMFVCTkhJNjhCS0hOa1hHaDVKdTdSUHo1dE50aG1FY1FyMW9JX3BQd0hQeDdETEl3YzZlREkyZUlLenp3V2ZtYzNDdGdzMzNsX2cwRS1mZVhYalA1MEN3anh6LXBOTHkxQVdwb2tlQ194SW1MRV9qQkFMaUExbkRRV1A0bWNjeWZZSXBObHBYNC02aDgxVV9UQQ?oc=5",
+        "domain": "clarkhill",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261218T201111Z",
         "source": "GoogleNews"
       },
       {
@@ -120909,21 +121406,30 @@
         "source": "GoogleNews"
       },
       {
-        "title": "EU sanctions Russian businessman who helped fund Trump Jr's Bahamas wedding",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWloxM2VlUm9YWkg0NlJtemVVampsZ3ZibVFKU0psU0NfZ2NPQk1NZnZ2cWN5WGdScmRadGg2YjVSSGZJcHpTN0VvUmxBNWFvOWhRSGdleTdRdmdaQVZubC1hWDN2RFlWV010eXZ5NmFub0JXWUNQWm1sbUY0V2xjdTBWQndIZ3Y4ck1PZTJnMlZVNzRwOU9hY1Vpd3VpVG4zVHltUHFnbUN2dXRSQ3BQWmE5dHIwaXFNbGpORmdPX3Y?oc=5",
-        "domain": "reuters",
+        "title": "U.S. Escalates Sanctions With A Freeze On Russian Central Bank Assets",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWXNZOXRhQ2l6eXVrQVNuNDRkU19EY1JlcHJMY1dOd3YzVnNXaTFaX180ckpzaDR2eVNuNG85cEpMX2dFZVE5aUNzNTJ2a09JR1UxdEszT0Q5bk5IT050VC1yaEpORGE0MlZYNmttbjZvLWlmbk56R0QxNGdXNTVvRnlaWFlWSnNIcDFRQUd2LXRJa3FMSVZGTy1rS3ZjTWhLelNxUnkzcFhrc08ycDRYZUhyQlZrMXVWV2pad0ltN2xrN01OVko3dUE1T0RtM2JFNFQ4?oc=5",
+        "domain": "legal500",
         "language": "",
         "tone": 0,
-        "seendate": "20261217T131608Z",
+        "seendate": "20261216T181452Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "EU sanctions Russian billionaire who helped fund Trump Jr.'s wedding",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM2VFLWt3bDZFaWR2RHNkRWZFajdFdFFZR1ZJVHctZ2NlSkxkLXhnazFiMDRRR2lZTG9wUEJtTkx1NC1CSkgwTXdvZTdVeERTYlhnQkR6RVFHNnFJTGw0WkhvbURBODIzTmt5Wmo0SVFNbDE3cnRPOWFyelo1TG5Ld1B0aU95UjBRbmozQk81Y0hQR0RvUVF0QS02VUR5MXduZ1A2VUFTd2paM2V6a19R0gG0AUFVX3lxTE1oRzQwN2Y2TkVUNXpfeW44eDNSLW5VM2NRdkZ4S1FJdHZ0NXJFUl9WdS1BUDNEOV83T0RvYTNhQ1Z4OFVKdUh2SnpNLTN5ZlRDa01TWFMxbUN0aGFTNWNIZVBYSENyaGNicUNMR1lvTm5RZFVGZVpCOTFGMDdmVWFsU2NnRENYSU5NMFA2aFN6V2dyNGlON2lHWHlfZ0dTYUthMmdYSzB6OVhmZzcwXzU4cXpfdA?oc=5",
+        "domain": "upi",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261217T185059Z",
         "source": "GoogleNews"
       },
       {
         "title": "EU adopts 22nd package of sanctions against Russia",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM2JDZGJsNklSZmhVcjRheEppam9EVks5NmdnNTJsalUxTEZMOHRfT3dzZC1jRWlzdU1HcGo1NGlkZENHT2haMUhjME5xb1ZuSksya3pHeWRCSmFHRTVtWmFyY21OTkJWWVQ0dWtMZGlGWVFkak9DUUtzd1lXZWdZV3V4ZGN1MklSY25fTHZuMEM1Zw?oc=5",
-        "domain": "theeuropeansting",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaHhBeFU1enBrTE5aMUJBSlBVRjI3ZGJReDN1bmtCTF91VDdua3Q5djJSZFE3Z1BBN1pnSEttVWkxcHBvaTRkVmpvUWlmNEs5a0Rhc2lNcWhRRlRlbXJKeGxoZll4WTk4TExwSzVfVFoxRWhjRmpCQXpLbjZYcXZ6cXBFdG5MMFFmaUhnUlAtOExpSHdnOVRHdTZvZE9pYkxjLTFjODVMQQ?oc=5",
+        "domain": "finchannel",
         "language": "",
         "tone": 0,
-        "seendate": "20261218T090742Z",
+        "seendate": "20261218T202016Z",
         "source": "GoogleNews"
       },
       {
@@ -120954,12 +121460,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "EU sanctions Russian billionaire who helped fund Trump Jr.'s wedding",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM2VFLWt3bDZFaWR2RHNkRWZFajdFdFFZR1ZJVHctZ2NlSkxkLXhnazFiMDRRR2lZTG9wUEJtTkx1NC1CSkgwTXdvZTdVeERTYlhnQkR6RVFHNnFJTGw0WkhvbURBODIzTmt5Wmo0SVFNbDE3cnRPOWFyelo1TG5Ld1B0aU95UjBRbmozQk81Y0hQR0RvUVF0QS02VUR5MXduZ1A2VUFTd2paM2V6a19R0gG0AUFVX3lxTE1oRzQwN2Y2TkVUNXpfeW44eDNSLW5VM2NRdkZ4S1FJdHZ0NXJFUl9WdS1BUDNEOV83T0RvYTNhQ1Z4OFVKdUh2SnpNLTN5ZlRDa01TWFMxbUN0aGFTNWNIZVBYSENyaGNicUNMR1lvTm5RZFVGZVpCOTFGMDdmVWFsU2NnRENYSU5NMFA2aFN6V2dyNGlON2lHWHlfZ0dTYUthMmdYSzB6OVhmZzcwXzU4cXpfdA?oc=5",
-        "domain": "upi",
+        "title": "E.U. sanctions Umar Kremlev, boxing chief tied to Trump Jr. wedding",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4ybklMSEc0UHN2bFFMem91UjVGRGxhVGViSjdfSGFjdW1oTWJyby1Ka2Y0ZWx5Z3VDZ2VPSzlJQXlBRlRyY0FhNUZDTTgwNk03V3hXUDI2Yy10c2tPdGx3blY5MEViMEZKZnBKRTJPVjMtVUZBeXpnUy1KUQ?oc=5",
+        "domain": "qz.com",
         "language": "",
         "tone": 0,
-        "seendate": "20261217T185059Z",
+        "seendate": "20261218T094500Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Lutnick says Nvidia chip licences were cleared despite internal objections",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tUnNyNTVIaTRSQ0JLTzhVTmFCeEs2Um5nSDRDdFZjZ2YweFg1NHA4VDF5NmdXOEFWNVRmRmRQQnNOUXd2a0llNmYyN0YtY2dMNVFreS1rUEtKOG55ZkpYVnNZQlNvSjQwNmNGck9NT3NJMWxyNUtSWngxNW9qd1U?oc=5",
+        "domain": "thenextweb",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261217T174507Z",
         "source": "GoogleNews"
       },
       {
@@ -120999,6 +121514,24 @@
         "source": "GoogleNews"
       },
       {
+        "title": "EU Opens New Sanctions Front Against Organised Crime Beyond Its Borders",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vbXlKemRQWE5SX0VmLWRCM3d6ZjFmbm1hSGRBQ3gxRGtkNGFOLURuMjVpdGZ1ZHJXNVo0ZndiM2Z3SGs3YTVnaXR4OWhaWDZ4THNOUDRGbzFsbkcxTnRFWEdUWWZFT1djTFE?oc=5",
+        "domain": "eutoday",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261215T100241Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "KuCoin \"Rejects\" Russia Sanctions Allegations, Plans EU Legal Challenge",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbm41enVwZHFXNHJrZGxGUWV2X2FQa2ktbW0yaW5GR054eEdjUjhYUEdQczBZc2NFNEctdUUxejNPWU5wUTdKQnZGUFEybE9ZdmRDWEpJTnJKSjY4bXdkYm9xWkJFUlExeUl2eTlwU2t4b19VMjlFenFaa2hOWm9XcmUxWDhhcExZM09LVFFWaGlxUHc3aXRzVF8yX3FITjlIeXF2WEdxRUVfdEFQOHFQYXVfOFNma28?oc=5",
+        "domain": "financemagnates",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261217T143236Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "EU Targets KuCoin and Kyrgyz Crypto in Russia Sanctions",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN3JTcnYyaGVsLVJGeldyZ2h4NFFiTjFZbWs2YkRsRGRxVmE2MThiU0RNOWZYdWxhWWlOZGZoTk5UZjlBSTRfNXVkR05TM2d6MWJPNHhDdzZsem1NWDEwUDVwZHg1ano0eExqWDRpQTZsZ095aER1aW4wUVJNZzhHU0pseHBFUFFZS1dhSUU3NXdhSFNKWUFwYw?oc=5",
         "domain": "thedefiant",
@@ -121017,30 +121550,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "E.U. sanctions Umar Kremlev, boxing chief tied to Trump Jr. wedding",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4ybklMSEc0UHN2bFFMem91UjVGRGxhVGViSjdfSGFjdW1oTWJyby1Ka2Y0ZWx5Z3VDZ2VPSzlJQXlBRlRyY0FhNUZDTTgwNk03V3hXUDI2Yy10c2tPdGx3blY5MEViMEZKZnBKRTJPVjMtVUZBeXpnUy1KUQ?oc=5",
-        "domain": "qz.com",
+        "title": "KuCoin reacts to EU ban around Russia sanctions",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVGRfcUhDb3hzWlMwblRyeXJHblBiTnRBN0YtcGZvRGhZc0lVUjVkNExleFk4MW5obmlRb0tlYWotV01tc184SlRnTklTbXkxblZQUDRNakxBOXdfWkVfWVgwc1liZl9XM19waUVMRlJhY05nM3hLTU0yejgyTUJaQ1J6SDNNOU01ZHJjbEFfZmhJLU80VExxcWZMLXR0VXM?oc=5",
+        "domain": "fxnewsgroup",
         "language": "",
         "tone": 0,
-        "seendate": "20261218T094500Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "KuCoin \"Rejects\" Russia Sanctions Allegations, Plans EU Legal Challenge",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONzNlakNZVkNLUFYwV3BxTlNuLWl5WVNWc2pJb1FOdlpIamVxSHY0TER5MHhvY2laX3ZVSHlJcEtBcXRyWkZWY2diVDMxVDlDd3lFa3ZFUHhLWnFKY2tpT2s1d3FKWTJyRDliZG0yQklBMFlNV21fMDZTOEc1bGc1NGhTTmRCbk1lOThzQTV0WDJEazAyS1dxNjlDTURBQW9TUXh3Z0UycjNfZkd6MnVrTHJIYVlpUmpxNGdYZFJaRjNMNEpScVNGYjhibm4wNmc?oc=5",
-        "domain": "tradingview",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261217T143236Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "EU Sanctions Iran Hackers Over French Supermarket Cyberattack, Listing Names France Published",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa3ZXcXZIX09KYWFCY283YW5qN1BsaVBfNHYtb1B6QnpPU3E4eUZqQ0ZzZ0lTSmtUcWhTUXQ3VkNUX2xlbm11TUw3OXVGOHc2YWtpRUJscnBvYzNIVnpiVlpvY2xHcUo1b1pZZ1VtWFZJbHI3V3VVVDdKcm1aXzh4SDlULWloRjY5OEpoQ3VYZnEyMUROUm1DUlExRVhGTFlZeVU1QXBlcEoxXzBHWDE1Tm5wSXpWempvU21KMWZNMEo4ZGQ3UWhTVGI5QXg3LXJYZ2N5T0xsaFY4Z1d6ZXlRdg?oc=5",
-        "domain": "techtimes",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261215T065036Z",
+        "seendate": "20261217T144332Z",
         "source": "GoogleNews"
       },
       {
@@ -121053,12 +121568,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "KuCoin reacts to EU ban around Russia sanctions",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVGRfcUhDb3hzWlMwblRyeXJHblBiTnRBN0YtcGZvRGhZc0lVUjVkNExleFk4MW5obmlRb0tlYWotV01tc184SlRnTklTbXkxblZQUDRNakxBOXdfWkVfWVgwc1liZl9XM19waUVMRlJhY05nM3hLTU0yejgyTUJaQ1J6SDNNOU01ZHJjbEFfZmhJLU80VExxcWZMLXR0VXM?oc=5",
-        "domain": "fxnewsgroup",
+        "title": "EU Sanctions Iran Hackers Over French Supermarket Cyberattack, Listing Names France Published",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa3ZXcXZIX09KYWFCY283YW5qN1BsaVBfNHYtb1B6QnpPU3E4eUZqQ0ZzZ0lTSmtUcWhTUXQ3VkNUX2xlbm11TUw3OXVGOHc2YWtpRUJscnBvYzNIVnpiVlpvY2xHcUo1b1pZZ1VtWFZJbHI3V3VVVDdKcm1aXzh4SDlULWloRjY5OEpoQ3VYZnEyMUROUm1DUlExRVhGTFlZeVU1QXBlcEoxXzBHWDE1Tm5wSXpWempvU21KMWZNMEo4ZGQ3UWhTVGI5QXg3LXJYZ2N5T0xsaFY4Z1d6ZXlRdg?oc=5",
+        "domain": "techtimes",
         "language": "",
         "tone": 0,
-        "seendate": "20261217T144332Z",
+        "seendate": "20261215T065036Z",
         "source": "GoogleNews"
       },
       {
@@ -121098,21 +121613,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "EU Opens New Sanctions Front Against Organised Crime Beyond Its Borders",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vbXlKemRQWE5SX0VmLWRCM3d6ZjFmbm1hSGRBQ3gxRGtkNGFOLURuMjVpdGZ1ZHJXNVo0ZndiM2Z3SGs3YTVnaXR4OWhaWDZ4THNOUDRGbzFsbkcxTnRFWEdUWWZFT1djTFE?oc=5",
-        "domain": "eutoday",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261215T100241Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "EU sanctions Russian businessman who helped fund Trump Jr’s Bahamas wedding",
         "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSjd2NmlscUlqLXh5T0ZCbUtMejN4UEVzYkp6UXpMN2tZMkdnRG5hX2QxRW9KZFBRMGpyMEUxbHlSY19VWl91MDRmd19MZkoxUS0yTmFXT2Rudmp1ZHhvVG9SdkRGdDRJS1ZnSDZoSXdPa2Q1c3BJX3RfMExRcGVzRlhoc3VITGtkTVpkMjRUQjY1dEpuQ2dSSHZ5WHp5N0hNS1VpYU9yUk1tTmZLNlZ0Wlh6NUhFbHVIZ3lEQTVaQU9TR0luVEVJeDdFYmEtelV5WndiNUFn?oc=5",
         "domain": "internazionale",
         "language": "",
         "tone": 0,
         "seendate": "20261217T131121Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "EU sanctions Russian businessman who helped fund Trump Jr's Bahamas wedding",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZG9sbkxWQldkOEJMWFF6anVtRWJpYWpuWGpwNWRWdUNhSUIyV2VtTG1qT2NKQWx6YU9hNzRtaXZ4N09OckxoZ2g1c2w1WURWeVpBZjRWcmNCR2RmVWRxa051amNrTjlMcjRySHVwd0duaGZzR3hhNENLRkZwaWc2THUxTUIwYTdVamhMdGNfa1M1NWNOZWgyZjU0b0gyd0cyNzNTU2VUVHpLVjFVSzd3YVZObkRfZEU?oc=5",
+        "domain": "thestraitstimes",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261217T131500Z",
         "source": "GoogleNews"
       },
       {
@@ -121170,6 +121685,24 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Why Binance Blocked KuCoin Transfers: EU Rules Explained",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9lWWZfNVVSVThSRURtVjdXNEMzb0xzVERmWlF4Umo1YngwLWpzVUFwRWo2NjFmZDEzWDZN?oc=5",
+        "domain": "howl.link",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261218T172522Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "British Foreign, Commonwealth and Development Office",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNjRncmhwVTdublozMFdLMWJfbW1QYUlEMF9TLXNqbkZsR096MmZLVXFPcHZ5ZkI1bUk1Z0dPNE5SQUpKYWQ0clVsYlRHbWdqaVp2NTNhSTQ0TVBjMDF0UjJSQjZHV0JwcngzS0hudl9iZHJYMHd4RVdqZHl4VG94aG1B?oc=5",
+        "domain": "birrmetrics",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261216T160710Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "EU sanctions Kremlin aide Kiriyenko and Readovka over Russian interference",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNXJnS2QxNUFmc2V5YWRRQVN5R01fQlN6b3VmcmgwMDhTY29RMXlJRjc5UjNkb1EwczM4M0prZWRCQkRsMjlBb1BpZFEzWkZOb2dLX1JNWFdWRVVWWTFrQjMtRmItWGYzeEZ6RWNsZGhSQkdpZGR6WEgxRVZTdHc2SjRiTTBqVmpPUEdGRG1JQlFMXzBUVU96TEc5Yw?oc=5",
         "domain": "mlq.ai",
@@ -121180,20 +121713,11 @@
       },
       {
         "title": "UK sanctions Russian intelligence unit",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUjNxMWpFTHBNOU93czNXZkZfUFlHbGRZcV9KLXlrOGJ3NU9OTXNHWjZLMTlWbTE0RVJ3X3ZxdFF6V05FUl9Bamh2dktaVW1xTUxyMElDMFpsWWZyQzRMRG5XdDJ4MWd4cHVKTXliQTFscHdnV1RoX3E2TTc3X0ctd0Rnc0V0Y3I0VFQ2ekhVa1BXbl9mbDZPdHByZm0?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaml0TzFURWNOS3JRVWdiV1FGSldoY1NlZUQyNC0zdW1KNkdmdF8wSDQzZlA5WVJ4RHc5YTktNmN6MHFGbDB0ZERTU3dsamNhWm8wUExZYmxRYWUzMzBJWHQ4SDNfMERFWGJ0VzFGWDJEZ2ljQ1FZYjlkb0VWRUNzZXdYbzEtS0djNnc?oc=5",
         "domain": "solicitorsjournal",
         "language": "",
         "tone": 0,
         "seendate": "20261214T123800Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "British Foreign, Commonwealth and Development Office",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNjRncmhwVTdublozMFdLMWJfbW1QYUlEMF9TLXNqbkZsR096MmZLVXFPcHZ5ZkI1bUk1Z0dPNE5SQUpKYWQ0clVsYlRHbWdqaVp2NTNhSTQ0TVBjMDF0UjJSQjZHV0JwcngzS0hudl9iZHJYMHd4RVdqZHl4VG94aG1B?oc=5",
-        "domain": "birrmetrics",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261216T160710Z",
         "source": "GoogleNews"
       },
       {
@@ -121233,12 +121757,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "EU Sanctions Shahid Kaveh and Iranian Officials Over Supermarket Attacks · cyber.hendryadrian.com",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5WSXRQMjZwbTN4VGRIbm5KT1JzM0Njd3pLRjVMd2ctSjUxVEFHOUtxMnZEU3Y0Q1VIRmVJ?oc=5",
-        "domain": "howl.link",
+        "title": "EU Extends Russia Sanctions to 2029, Targets Finance and Shipping",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN3hQM2ZERGlkQXc4amZkZkM4R1FyNHQ0UFlxTDJqRzZIYnFkb3pSSTB4YU5Tc0NQNzBGMHdPOTVqWXIwMmtvR2lobV9zUVdZeFV3b21FRGNmNzVSem1ON1dINWhDZXF3RXE3dHZPalhpV3ktZ1lFTWdxbVJWaGtlUnJ3dFc4QQ?oc=5",
+        "domain": "findarticles.com",
         "language": "",
         "tone": 0,
-        "seendate": "20261215T200950Z",
+        "seendate": "20261218T004632Z",
         "source": "GoogleNews"
       },
       {
@@ -121248,6 +121772,15 @@
         "language": "",
         "tone": 0,
         "seendate": "20261214T143408Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "KuCoin CEO BC Wong Says EU Ban Is \"Not an Asset Freeze,\" Vows Court Challenge",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb2Q4b3YyZzV4Nm5IcC0tRm5qNERZUE80TDA2RDJIWE93OFRTeEJlX1lHbEZYbEpXd21mNWRWV1VWSVcxQ0hwWS03QnJ5d05BTy1IV1dlbnpVQXN1N2pacWtHbWpqRWtkMUYya1Z0ZTBTVEdkWVhyVFotN21sM2pWcGlEUVRCejVQeTlUMXJIVWd5Y1gtOFZUMnFVaWhULW5pQ2pXcXNLa1ptekkwcDByMHNadw?oc=5",
+        "domain": "thecryptotimes",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261218T134520Z",
         "source": "GoogleNews"
       },
       {
@@ -121262,6 +121795,38 @@
     ]
   },
   "events": [
+    {
+      "title": "Sanctioning Irans Trade in Petroleum Products and Petrochemical Products",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
+      "action_title": "Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Amended Russia-related General Licenses and Frequently Asked Questions",
+      "action_url": "https://ofac.treasury.gov/recent-actions/20261218",
+      "date": "2026-12-18",
+      "source": "OFAC/Treasury"
+    },
+    {
+      "title": "Terrorist Designation of Maniac Murder Cult",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/terrorist-designation-of-maniac-murder-cult/",
+      "action_title": "Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Amended Russia-related General Licenses and Frequently Asked Questions",
+      "action_url": "https://ofac.treasury.gov/recent-actions/20261218",
+      "date": "2026-12-18",
+      "source": "OFAC/Treasury"
+    },
+    {
+      "title": "Further Sanctions on the Cuban Regime's Financial Facilitators and Economic Enablers",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers-fact-sheet/",
+      "action_title": "Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Amended Russia-related General Licenses and Frequently Asked Questions",
+      "action_url": "https://ofac.treasury.gov/recent-actions/20261218",
+      "date": "2026-12-18",
+      "source": "OFAC/Treasury"
+    },
+    {
+      "title": "Operation Economic Outcast Continues with Sanctions Targeting Iran's Trade of Petroleum Products and Petrochemical Products",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/operation-economic-outcast-continues-with-sanctions-targeting-irans-trade-of-petroleum-products-and-petrochemical-products-fact-sheet/",
+      "action_title": "Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Amended Russia-related General Licenses and Frequently Asked Questions",
+      "action_url": "https://ofac.treasury.gov/recent-actions/20261218",
+      "date": "2026-12-18",
+      "source": "OFAC/Treasury"
+    },
     {
       "title": "Treasury Sanctions Corruption-Fueled Bahamian Drug Trafficking Network Threatening the United States",
       "url": "https://home.treasury.gov/news/press-releases/sb0716/",
@@ -121348,38 +121913,6 @@
       "action_title": "Iran-related Designation",
       "action_url": "https://ofac.treasury.gov/recent-actions/20261202",
       "date": "2026-12-02",
-      "source": "OFAC/Treasury"
-    },
-    {
-      "title": "Operation Economic Outcast Disrupts Iran's Global Shadow Banking Networks",
-      "url": "https://home.treasury.gov/news/press-releases/sb0699/",
-      "action_title": "Iran-related Designations",
-      "action_url": "https://ofac.treasury.gov/recent-actions/20261123",
-      "date": "2026-11-23",
-      "source": "OFAC/Treasury"
-    },
-    {
-      "title": "Operation Economic Outcast Targets Corrupt Regime Insiders Exploiting Iran's Oil Sector for Personal Gain",
-      "url": "https://home.treasury.gov/news/press-releases/sb0697/",
-      "action_title": "Iran Designations; Issuance of Cuba Frequently Asked Questions",
-      "action_url": "https://ofac.treasury.gov/recent-actions/20261120",
-      "date": "2026-11-20",
-      "source": "OFAC/Treasury"
-    },
-    {
-      "title": "Treasury Sanctions Major Drug Trafficking Organizations Supporting Terrorist Cartels",
-      "url": "https://home.treasury.gov/news/press-releases/sb0696/",
-      "action_title": "Counter Narcotics Designations; Cyber-related Designations; Issuance of Illicit Drugs General License; Issuance of Amended Russia-related General License and Frequently Asked Questions",
-      "action_url": "https://ofac.treasury.gov/recent-actions/20261119",
-      "date": "2026-11-19",
-      "source": "OFAC/Treasury"
-    },
-    {
-      "title": "Treasury Targets Cyber Scam Operators and Armed Group Facilitators in Southeast Asia",
-      "url": "https://home.treasury.gov/news/press-releases/sb0695/",
-      "action_title": "Counter Narcotics Designations; Cyber-related Designations; Issuance of Illicit Drugs General License; Issuance of Amended Russia-related General License and Frequently Asked Questions",
-      "action_url": "https://ofac.treasury.gov/recent-actions/20261119",
-      "date": "2026-11-19",
       "source": "OFAC/Treasury"
     }
   ],
