@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2026-12-17T22:01:08.827887+00:00",
+    "generated": "2026-12-18T05:11:44.257077+00:00",
     "mode": "live",
     "sources": [
       "OFAC Sanctions List Service",
@@ -12,10 +12,10 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-17T21:59:22.630884+00:00",
+    "issued_at": "2026-12-18T05:09:57.610082+00:00",
     "horizon": "0-30 days",
     "classification": "sanctions-expansion-pressure-not-designation-probability",
-    "score": 21.8,
+    "score": 21.6,
     "level": "BASELINE",
     "confidence": "HIGH",
     "confidence_score": 96.2,
@@ -110,12 +110,12 @@
         "id": "sdn_delta_breadth",
         "label": "Exact SDN list delta",
         "available": true,
-        "score": 1.0,
+        "score": 0.0,
         "current_count": 19617,
-        "previous_count": 19618,
+        "previous_count": 19617,
         "added_count": 0,
-        "removed_count": 1,
-        "changed": true,
+        "removed_count": 0,
+        "changed": false,
         "publish_date": "2026-12-17",
         "sha256": "efa69e961214e7b12526e4a4c9b6b67ca133d50316f67d784e058eb193492b93",
         "top_programs": [
@@ -187,14 +187,7 @@
           }
         ],
         "added": [],
-        "removed": [
-          {
-            "id": "51269",
-            "name": "CABELLO CONTRERAS, Daniella Desiree",
-            "type": "individual",
-            "program": "VENEZUELA"
-          }
-        ],
+        "removed": [],
         "retained": false
       },
       {
@@ -205,7 +198,7 @@
         "current_7d_releases": 4,
         "current_weighted_term_rate": 0.625,
         "baseline_weeks": 11,
-        "anomaly_z": -1.55,
+        "anomaly_z": -2.19,
         "matched_release_count": 2,
         "relief_release_count": 3,
         "evidence": [
@@ -331,17 +324,6 @@
       }
     ],
     "history": [
-      {
-        "timestamp": "2026-10-06T18:18:54.093995+00:00",
-        "score": 40.0,
-        "level": "WATCH",
-        "components": {
-          "ofac_action_velocity": 73.1,
-          "sdn_delta_breadth": 0.0,
-          "official_posture_shift": 37.8,
-          "energy_market_dislocation": 24.9
-        }
-      },
       {
         "timestamp": "2026-10-07T05:50:59.397998+00:00",
         "score": 32.1,
@@ -2310,6 +2292,17 @@
           "official_posture_shift": 4.5,
           "energy_market_dislocation": 24.9
         }
+      },
+      {
+        "timestamp": "2026-12-18T05:09:57.610082+00:00",
+        "score": 21.6,
+        "level": "BASELINE",
+        "components": {
+          "ofac_action_velocity": 44.2,
+          "sdn_delta_breadth": 0.0,
+          "official_posture_shift": 4.5,
+          "energy_market_dislocation": 24.9
+        }
       }
     ],
     "data_health": {
@@ -2374,7 +2367,7 @@
   "stats": [
     {
       "label": "Expansion Pressure",
-      "value": "21.8/100",
+      "value": "21.6/100",
       "delta": "BASELINE"
     },
     {
@@ -120943,6 +120936,15 @@
         "source": "GoogleNews"
       },
       {
+        "title": "EU adopts 22nd package of sanctions to further increase pressure on Russia on several fronts",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMWh6LVN2UUxhNjhWaEQ2QW5aN3kxTEtuRFk0MHBsUXBTZXRsdkdhYkR5cjk2ejZoMFV1S2FJaUNjQ0JmWmxoV2dkbFpsT1ZiVC0wdG5NUlhEQXR4c3A3REJrNjgzWGhoV1R1TmEwU0NZLVhPbWczX2thdldxekdDZWNXVjJMVF9qUHBFVlhYVWd6SXNKMHZHWkdLYnlRcloyYWx3Y2ZhYnFyWlE5SkFyVGNiOXRCSFo0TFFnbEo2U3hJNW00VjlvOGdTNVJxRGdGUWxwUg?oc=5",
+        "domain": "euneighbourseast",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261217T113807Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "EU Targets Traffickers With Sanctions",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwaWJWVnZPdExWMHRXN1pYb3ZqWGxTWGt3RlphRFQzQS1jQWdfY1EtMmJkamlvaThVeEQzd3NuYVNGZjNzX19xbEZzczF5MXFET2ZBM2Z3?oc=5",
         "domain": "kurdistan24",
@@ -120988,12 +120990,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Nvidia Reportedly Freezes China Chip Shipments That US Export Rules Allow, Putting $35B at Risk",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcktCSW1oazhNUWxpTmhJeldpLWVfOGZZX0lxdUw1cWh5RnU2UzhvWjhNNV80T0VBdDN1d0taaHRWNHUwVkxSb1JlNi1HQUZqbGhIT1FkamJnNU5DT0RKRjBwZ3gxSGFHY3FHZHBkNFB2bWhDS3Q0eWoyeHZiYWcyem95NWJOY3pJRmdwWDdLVWh3MlpiLXVoTzdqM0kxQVZpM04xWkt4OVBNVHUyODBHa1lSNjhQd0FQZWdOYWZTVVN1OXdWN2lsX0xYbDhBLTlZMGh6ajhjRGtTSFlJcXc?oc=5",
-        "domain": "techtimes",
+        "title": "UK Sanctions Russian FSB Unit Over Energy Sector Cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM0wyVHpkTjkxdFZjWWs3OGJ3b0xGRG0weVZRNThFNURSMGgydnRFamNBVjRxZlE3VmQ2MElJWkxnZHJITS1CbGtkaUtaMDlBb1ozdVhjaVRkR2V3cVlMaGlLY3RpVEVyekpuMFhpR2toZGNmZkZkeVd6cDlOUlpINmZ1SmJkYWxyUWs4MldiYndWeGltRzZwZXVsRERFdkgt?oc=5",
+        "domain": "securityboulevard",
         "language": "",
         "tone": 0,
-        "seendate": "20261216T061537Z",
+        "seendate": "20261214T184408Z",
         "source": "GoogleNews"
       },
       {
@@ -121006,12 +121008,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "UK Sanctions Russian FSB Unit Over Energy Sector Cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM0wyVHpkTjkxdFZjWWs3OGJ3b0xGRG0weVZRNThFNURSMGgydnRFamNBVjRxZlE3VmQ2MElJWkxnZHJITS1CbGtkaUtaMDlBb1ozdVhjaVRkR2V3cVlMaGlLY3RpVEVyekpuMFhpR2toZGNmZkZkeVd6cDlOUlpINmZ1SmJkYWxyUWs4MldiYndWeGltRzZwZXVsRERFdkgt?oc=5",
-        "domain": "securityboulevard",
+        "title": "Nvidia Reportedly Freezes China Chip Shipments That US Export Rules Allow, Putting $35B at Risk",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcktCSW1oazhNUWxpTmhJeldpLWVfOGZZX0lxdUw1cWh5RnU2UzhvWjhNNV80T0VBdDN1d0taaHRWNHUwVkxSb1JlNi1HQUZqbGhIT1FkamJnNU5DT0RKRjBwZ3gxSGFHY3FHZHBkNFB2bWhDS3Q0eWoyeHZiYWcyem95NWJOY3pJRmdwWDdLVWh3MlpiLXVoTzdqM0kxQVZpM04xWkt4OVBNVHUyODBHa1lSNjhQd0FQZWdOYWZTVVN1OXdWN2lsX0xYbDhBLTlZMGh6ajhjRGtTSFlJcXc?oc=5",
+        "domain": "techtimes",
         "language": "",
         "tone": 0,
-        "seendate": "20261214T184408Z",
+        "seendate": "20261216T061537Z",
         "source": "GoogleNews"
       },
       {
@@ -121033,6 +121035,24 @@
         "source": "GoogleNews"
       },
       {
+        "title": "KuCoin Global to fight EU transaction ban in new Russia sanctions package",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMDhOQVRiYVdpX2NoZ1Fob2Q0MXc4N3hOMzVGVi1CTkdBdUE4ejNpUEJSOWhMaUI0azVoaXF3alBHaF9TSEJXdG1HOGkyNGZySW5SbGc3bGpYWEJGbnhyYUFhWDcyWkVBZ0JyV05LLVluRFJUenoxV2Q0eEZWdEhkdGxmanVsaThscEVsX1RKQy16b1BkY0hlSGFaVzNYMmhqTEFZZDBjSkdoLWNkNkNnM1RhRFpNMDR6MTJNZHFCSHppLWxBaXVDS25B?oc=5",
+        "domain": "tradingview",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261217T164926Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "EU Sanctions Iran Hackers Over French Supermarket Cyberattack, Listing Names France Published",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa3ZXcXZIX09KYWFCY283YW5qN1BsaVBfNHYtb1B6QnpPU3E4eUZqQ0ZzZ0lTSmtUcWhTUXQ3VkNUX2xlbm11TUw3OXVGOHc2YWtpRUJscnBvYzNIVnpiVlpvY2xHcUo1b1pZZ1VtWFZJbHI3V3VVVDdKcm1aXzh4SDlULWloRjY5OEpoQ3VYZnEyMUROUm1DUlExRVhGTFlZeVU1QXBlcEoxXzBHWDE1Tm5wSXpWempvU21KMWZNMEo4ZGQ3UWhTVGI5QXg3LXJYZ2N5T0xsaFY4Z1d6ZXlRdg?oc=5",
+        "domain": "techtimes",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261215T065036Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "KuCoin reacts to EU ban around Russia sanctions",
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVGRfcUhDb3hzWlMwblRyeXJHblBiTnRBN0YtcGZvRGhZc0lVUjVkNExleFk4MW5obmlRb0tlYWotV01tc184SlRnTklTbXkxblZQUDRNakxBOXdfWkVfWVgwc1liZl9XM19waUVMRlJhY05nM3hLTU0yejgyTUJaQ1J6SDNNOU01ZHJjbEFfZmhJLU80VExxcWZMLXR0VXM?oc=5",
         "domain": "fxnewsgroup",
@@ -121051,15 +121071,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "EU Sanctions Iran Hackers Over French Supermarket Cyberattack, Listing Names France Published",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa3ZXcXZIX09KYWFCY283YW5qN1BsaVBfNHYtb1B6QnpPU3E4eUZqQ0ZzZ0lTSmtUcWhTUXQ3VkNUX2xlbm11TUw3OXVGOHc2YWtpRUJscnBvYzNIVnpiVlpvY2xHcUo1b1pZZ1VtWFZJbHI3V3VVVDdKcm1aXzh4SDlULWloRjY5OEpoQ3VYZnEyMUROUm1DUlExRVhGTFlZeVU1QXBlcEoxXzBHWDE1Tm5wSXpWempvU21KMWZNMEo4ZGQ3UWhTVGI5QXg3LXJYZ2N5T0xsaFY4Z1d6ZXlRdg?oc=5",
-        "domain": "techtimes",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261215T065036Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "UK Sanctions Russia’s FSB 16th Center Over Cyberattacks",
         "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KdmV3V1RqR3A4MEp1ZEhlU2xyWU95R0hkZFQ3RVcxZWticTRsekVZTm9JZlBYWXg0MUhIdFhyRTU0X0VVZTBqbWtEUVRKcFNlVm9IWTdoNTlfZmtOT0JqTUNaekczall2ajFPdVE0VDY1RTZrcWhCZmRvSW1LUQ?oc=5",
         "domain": "news.google.com",
@@ -121069,12 +121080,30 @@
         "source": "GoogleNews"
       },
       {
+        "title": "EU adopts its 22nd sanctions package",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQnRFSnk2ZWo3MEpqaEZDQWNabUlBOGYwVFViZ3oxdjFaNk9DT3RRTFE0Wi1hQXBqS01JRS1VcFRib01OSVVubkdoSVhZanE1R0xkR2wteUlGdXVaS2xLemcwd3RlQm1kTXpCaHg3X0VJQmhGSFUxb2xFUW5UMjVhRGgzS2I1VnRBVjF6eWxYYkdaUQ?oc=5",
+        "domain": "agenceeurope",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261216T230000Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "KuCoin Global Disagrees With EU Transaction Ban and Will Seek Its Review",
         "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORmZJNk9RMXBwVHhBTmZOM1hWbXd0M2d5akFhbjFmMXFfb2ZsV000dlhiWEp3SWQ0dDFiSTA3akN5T1Z3d2RLWEVweGpEc0JkOThFcGxCeXp0TTZBYV9Xc3RQZFctMDlrNUdwaXNpdnhwVWVoMWxVOWJsTnZ5dl8zTTlQTVh4dmpKLWtWbmp2NDFfS0NqcFhDSUUzNnFadDFjRlJpeVJlWU5LSzBIWDE3ejVLcEN5RzRkcno0OW1FSmJ1YWlEQVZpVTI4eDA?oc=5",
         "domain": "tradingview",
         "language": "",
         "tone": 0,
         "seendate": "20261217T124701Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Britain sanctions four South Sudan leaders over suspected roles in atrocities",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNnhnOENsRGtXdnRFOTZIOTVlWWVEM3NGSEloRFctOXVrX1JXY3J1YVYzVXdKZHMzeVJPOG84dGp3Z2dQTy0yYXJKZVNDTFF2MUtTclZCaXlJSUNwSTBkRVJoZlV0QkE5WkttSEZLa3pKZ1NOeVBIMzQyNHE5U2hYUHU1RXNBcXF5OU1CcVVfNTRmTlo3bjN2bVltNC1fWTUyeWdKbmRMZXp3VHVQTWp1OElpZTJ1UWxlek9XNEw3MXM1ZDlE?oc=5",
+        "domain": "saudigazette",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261215T141800Z",
         "source": "GoogleNews"
       },
       {
@@ -121096,24 +121125,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Britain sanctions four South Sudan leaders over suspected roles in atrocities",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNnhnOENsRGtXdnRFOTZIOTVlWWVEM3NGSEloRFctOXVrX1JXY3J1YVYzVXdKZHMzeVJPOG84dGp3Z2dQTy0yYXJKZVNDTFF2MUtTclZCaXlJSUNwSTBkRVJoZlV0QkE5WkttSEZLa3pKZ1NOeVBIMzQyNHE5U2hYUHU1RXNBcXF5OU1CcVVfNTRmTlo3bjN2bVltNC1fWTUyeWdKbmRMZXp3VHVQTWp1OElpZTJ1UWxlek9XNEw3MXM1ZDlE?oc=5",
-        "domain": "saudigazette",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261215T141800Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "EU sanctions Russian businessman who helped fund Trump Jr's Bahamas wedding",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBiT0JyQ053c0xPVDlWQWNwUHZyMFZ5cHZ2QjdNVlV6dHBBdVdXNDVkWV9NOHZZQlNiZXNISmJTNFJjMFlNZ1Exbg?oc=5",
-        "domain": "1lurer",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261217T150322Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "KuCoin bars EU users under Russia sanctions, sets Jan. 7 deadline",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOGNWc3lPTTNnY0FSR3dFNDVLXzZOeWJOdHFfOFBiQmsxbjFVUERXdFk2ellrZFgxTGZwbjJpall1N1h2bGYtcy1RQnZiTVZRa0NtYVJDTXl1NXZZZHNNRmZZXzNsa2NkTDhtUmpkeDdybl9mLTdLVm5ORl9Ga0c2U1k4b2pybkRuTkhjcHJqckZtdHVRRk55NzUzQlc3WDI3M1V4cTdNcFhfVXBacl9ISVNHcEtncmktLVU5TFk3ekRTZkVGVmc?oc=5",
         "domain": "mlq.ai",
@@ -121123,12 +121134,30 @@
         "source": "GoogleNews"
       },
       {
+        "title": "United Nations Security Council votes unanimously to extend sanctions on Sudan",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQzNUYno4emdjVV90eE9rRFlFY3JWbEQ2dUl3NjhyNXBTcUcxYkZfSHpsRUwyRGNnVTN3YzhGbWpid1BMLU1GY3IwWGhLSTEyWkJYZktpVFdWTVVvSXl6dUEyX2c2UGg3WlZkVU5WcDJuOFNxWHRQZFZic1lHYjhReXJXLXN3RjhXV3BaVlJudUI3bE4xeUlpbm9XRkdmYXMwd3dlamp0alF1RlBFV1FibENIUC1pbkpQSmx4NkphUHdRcmxocHVNMFYzMjE?oc=5",
+        "domain": "ghanaweb",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261213T111230Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "UK Sanctions Russian FSB Cyber Unit Over Energy Grid Attacks - Oj",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSS1ETGpsSTYzWUVsdjNFM2xuOEtQWW01eWI4dUI3V0FmMmNIQVQ4V1ZKSjZMeEJTamxHTTBIczdGb20takN6RGVhcXZPamR4NXY4X0EtNjVLNXpIMk9XZWpDZ1RWamdjTnY0ZWg2TUN6NVJjaGdLMi1tVnJvZHA1b19XRmlXc0dDalpWbnNpQzF0cUVfaThZOHNFV1l2aFg5?oc=5",
         "domain": "odessajournal",
         "language": "",
         "tone": 0,
         "seendate": "20261214T100239Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "United Nations Security Council votes unanimously to extend sanctions on Sudan",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV1hSZEVMSXJ2SkpGTVdEb3o1ZzM1cmE1UTV4TlNWSkFvSFo5bkd0SzhtRWt5WmdxeUN4STVLb19mSG5Zb0JpZE1WbWNqWTczb3U2LVByQXBMemdqVWx4S1NOY2xMdkFWSmFVaS0ycnI2RHlzb0l1NElrRDA4RllFek9acnRrMkZTdW0wempqNWVLa01ERXFTbkVHNjBOdC1qdDBzQ3FSbzQ1TWNJeW5USjFobzBKUlN6cU5felhkdTh6b01mYVY2Rkc2YkNQa1ZUd1ZQY3FScWIyZw?oc=5",
+        "domain": "ghanaweb",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261214T200102Z",
         "source": "GoogleNews"
       },
       {
@@ -121177,6 +121206,15 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Gov’t welcomes blocking of sanctions against Malong",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ielVVTzhIcUtrZmkwMUNRaDN4NWp3aVNDTTRCR1Z0VWl4VkRobnJuQV9mbFpZMVJrajN0Q1BRcDlzcXZDUHo4cjdDU3lpQkQtSFRTQWlOTXhHZy1WMVY0U0l0RGFwX1I3MXB0YmZB0gFzQVVfeXFMUDg5X0oxOGc5MExPd2pQWklNeWJWdlZMdlZreFZ1TWZjMUFUdkVJdmxZMGpvOTYxZ29BVkJ0TDlvTU52djJtWVlsR21rcU51Tlo5cjRROWJib3NkT1Etdmp5M1Y2NzU2QWtNWDJnZV8tTVZyTQ?oc=5",
+        "domain": "eyeradio",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261217T154720Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "'EU Punishing Rwanda With Sanctions': Kagame Rejects DRC Mineral Theft Claims | Firstpost Africa",
         "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTXVEbXB0OVpUbzBiNmx3Nk8xRjhITkhoTkxzYUl6ZjNzam1sS3dUSXVpVDYxdVdIVUw5RS1SN1dqblBYU3hmbE9ILXZPdXpmckdyS016djBlX0xQU0l5SVZJMjQ2NEF3V1JTSDNoRHJwTHFrblphVzdEd0RYZTNCTGdvR2wwOF9QWTNtajQteWJvR2RNaU1YTmlGQ2JMTXRpZUI0bWg3NU9GVVNRclVZdG9JSFhvMUFHZ0pTVzdBaDk3bUdFTF9tQklXWW94U1hjUnlCdENIOVY0SDRDellSTXlRU0RuR2QwczJidNIB7AFBVV95cUxOTXVEbXB0OVpUbzBiNmx3Nk8xRjhITkhoTkxzYUl6ZjNzam1sS3dUSXVpVDYxdVdIVUw5RS1SN1dqblBYU3hmbE9ILXZPdXpmckdyS016djBlX0xQU0l5SVZJMjQ2NEF3V1JTSDNoRHJwTHFrblphVzdEd0RYZTNCTGdvR2wwOF9QWTNtajQteWJvR2RNaU1YTmlGQ2JMTXRpZUI0bWg3NU9GVVNRclVZdG9JSFhvMUFHZ0pTVzdBaDk3bUdFTF9tQklXWW94U1hjUnlCdENIOVY0SDRDellSTXlRU0RuR2QwczJidA?oc=5",
         "domain": "firstpost",
@@ -121204,6 +121242,15 @@
         "source": "GoogleNews"
       },
       {
+        "title": "EU Extends Russia Sanctions to 2029, Targets Finance and Shipping",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN3hQM2ZERGlkQXc4amZkZkM4R1FyNHQ0UFlxTDJqRzZIYnFkb3pSSTB4YU5Tc0NQNzBGMHdPOTVqWXIwMmtvR2lobV9zUVdZeFV3b21FRGNmNzVSem1ON1dINWhDZXF3RXE3dHZPalhpV3ktZ1lFTWdxbVJWaGtlUnJ3dFc4QQ?oc=5",
+        "domain": "findarticles.com",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261218T004632Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Tether’s illicit asset freezes exceed $3.7 billion in 2026",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ycG5YS2k3dk00UF9USTlvR2swNG5NcDNXZGhaR25fZnhxUHVQSFdZY2NNOFhqdEFla0p3dmt5VEUxb21zeEk5emRQWFlBYjc2U0RxbnBtLUhOT1czdnlyMFdKMDlUdjQzXy1vbjl2QXpnR3hBNWc?oc=5",
         "domain": "thecryptonomist",
@@ -121213,39 +121260,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "United Nations Security Council votes unanimously to extend sanctions on Sudan",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQzNUYno4emdjVV90eE9rRFlFY3JWbEQ2dUl3NjhyNXBTcUcxYkZfSHpsRUwyRGNnVTN3YzhGbWpid1BMLU1GY3IwWGhLSTEyWkJYZktpVFdWTVVvSXl6dUEyX2c2UGg3WlZkVU5WcDJuOFNxWHRQZFZic1lHYjhReXJXLXN3RjhXV3BaVlJudUI3bE4xeUlpbm9XRkdmYXMwd3dlamp0alF1RlBFV1FibENIUC1pbkpQSmx4NkphUHdRcmxocHVNMFYzMjE?oc=5",
-        "domain": "ghanaweb",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261213T111230Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "United Nations Security Council votes unanimously to extend sanctions on Sudan",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV1hSZEVMSXJ2SkpGTVdEb3o1ZzM1cmE1UTV4TlNWSkFvSFo5bkd0SzhtRWt5WmdxeUN4STVLb19mSG5Zb0JpZE1WbWNqWTczb3U2LVByQXBMemdqVWx4S1NOY2xMdkFWSmFVaS0ycnI2RHlzb0l1NElrRDA4RllFek9acnRrMkZTdW0wempqNWVLa01ERXFTbkVHNjBOdC1qdDBzQ3FSbzQ1TWNJeW5USjFobzBKUlN6cU5felhkdTh6b01mYVY2Rkc2YkNQa1ZUd1ZQY3FScWIyZw?oc=5",
-        "domain": "ghanaweb",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261214T200102Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Kallas wants Delcy Rodríguez sanctions gone, Spain hits pause",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tRmZ6aENKR002YkxZVEVhZW1ZUmlLRFoxQWZ1NENzRVlZdXQ0OW1mNEpPUVpacFJGbFJwallnY29abDkyOWVTUkpWNmhrY19obU00dDRjRDhzOFUtTm9sMjREdWZOQ2JkUmFpX1VUWDhZZTVCaEtCWUFsWW12MDg?oc=5",
         "domain": "ilpoliticoweb",
         "language": "",
         "tone": 0,
         "seendate": "20261214T130003Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "EU Council extends sanctions concerning the DRC and adds Rwanda’s mining authority chief to the list",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTGI0aHRtelRaY3NYbHU5OGVQTjVxeDZ6NFhNR1hwWnNLWC16Nkx2bUZNMTlxNGhUa0gxcU1zSGNtckw4NEVlaEN6bV9KU1NITG5Ba2N3S0h2SGgyZjZwU3NhRTM3SGZTOGpLTG85Rk44cWJTVW8zdjRSR3RSOUtHcmFIMDZMaG43YXRrSnAybVJmRXFUbU12T1k5NW1LeFZVdlFxM01QbDlycElIN2x2TjFMTm8xTTdoNEJQU0wxZzRES194NjMxVksxWUw?oc=5",
-        "domain": "informat.ro",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261215T184532Z",
         "source": "GoogleNews"
       },
       {
