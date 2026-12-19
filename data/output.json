@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2026-12-19T16:59:06.125338+00:00",
+    "generated": "2026-12-19T21:13:47.643346+00:00",
     "mode": "partial",
     "sources": [
       "OFAC Sanctions List Service",
@@ -12,7 +12,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-19T16:57:19.797780+00:00",
+    "issued_at": "2026-12-19T21:12:01.058050+00:00",
     "horizon": "0-30 days",
     "classification": "sanctions-expansion-pressure-not-designation-probability",
     "score": 37.1,
@@ -460,17 +460,6 @@
       }
     ],
     "history": [
-      {
-        "timestamp": "2026-10-08T23:17:59.764636+00:00",
-        "score": 48.6,
-        "level": "WATCH",
-        "components": {
-          "ofac_action_velocity": 46.8,
-          "sdn_delta_breadth": 100.0,
-          "official_posture_shift": 28.8,
-          "energy_market_dislocation": 24.9
-        }
-      },
       {
         "timestamp": "2026-10-09T06:02:19.163151+00:00",
         "score": 23.5,
@@ -2431,6 +2420,17 @@
       },
       {
         "timestamp": "2026-12-19T16:57:19.797780+00:00",
+        "score": 37.1,
+        "level": "WATCH",
+        "components": {
+          "ofac_action_velocity": 86.1,
+          "sdn_delta_breadth": 0.0,
+          "official_posture_shift": 8.1,
+          "energy_market_dislocation": 24.9
+        }
+      },
+      {
+        "timestamp": "2026-12-19T21:12:01.058050+00:00",
         "score": 37.1,
         "level": "WATCH",
         "components": {
@@ -121197,15 +121197,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "EU sanctions Russian businessman who helped fund Trump Jr's Bahamas wedding",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWloxM2VlUm9YWkg0NlJtemVVampsZ3ZibVFKU0psU0NfZ2NPQk1NZnZ2cWN5WGdScmRadGg2YjVSSGZJcHpTN0VvUmxBNWFvOWhRSGdleTdRdmdaQVZubC1hWDN2RFlWV010eXZ5NmFub0JXWUNQWm1sbUY0V2xjdTBWQndIZ3Y4ck1PZTJnMlZVNzRwOU9hY1Vpd3VpVG4zVHltUHFnbUN2dXRSQ3BQWmE5dHIwaXFNbGpORmdPX3Y?oc=5",
-        "domain": "reuters",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261217T131608Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "U.S. Escalates Sanctions With A Freeze On Russian Central Bank Assets",
         "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWXNZOXRhQ2l6eXVrQVNuNDRkU19EY1JlcHJMY1dOd3YzVnNXaTFaX180ckpzaDR2eVNuNG85cEpMX2dFZVE5aUNzNTJ2a09JR1UxdEszT0Q5bk5IT050VC1yaEpORGE0MlZYNmttbjZvLWlmbk56R0QxNGdXNTVvRnlaWFlWSnNIcDFRQUd2LXRJa3FMSVZGTy1rS3ZjTWhLelNxUnkzcFhrc08ycDRYZUhyQlZrMXVWV2pad0ltN2xrN01OVko3dUE1T0RtM2JFNFQ4?oc=5",
         "domain": "legal500",
@@ -121404,6 +121395,24 @@
         "source": "GoogleNews"
       },
       {
+        "title": "EU sanctions Russian businessman who helped fund Trump Jr's Bahamas wedding",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZG9sbkxWQldkOEJMWFF6anVtRWJpYWpuWGpwNWRWdUNhSUIyV2VtTG1qT2NKQWx6YU9hNzRtaXZ4N09OckxoZ2g1c2w1WURWeVpBZjRWcmNCR2RmVWRxa051amNrTjlMcjRySHVwd0duaGZzR3hhNENLRkZwaWc2THUxTUIwYTdVamhMdGNfa1M1NWNOZWgyZjU0b0gyd0cyNzNTU2VUVHpLVjFVSzd3YVZObkRfZEU?oc=5",
+        "domain": "thestraitstimes",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261217T131500Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "EU sanctions Russian businessman who helped fund Trump Jr's Bahamas wedding",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBiT0JyQ053c0xPVDlWQWNwUHZyMFZ5cHZ2QjdNVlV6dHBBdVdXNDVkWV9NOHZZQlNiZXNISmJTNFJjMFlNZ1Exbg?oc=5",
+        "domain": "1lurer",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261217T150322Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "KuCoin bars EU users under Russia sanctions, sets Jan. 7 deadline",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOGNWc3lPTTNnY0FSR3dFNDVLXzZOeWJOdHFfOFBiQmsxbjFVUERXdFk2ellrZFgxTGZwbjJpall1N1h2bGYtcy1RQnZiTVZRa0NtYVJDTXl1NXZZZHNNRmZZXzNsa2NkTDhtUmpkeDdybl9mLTdLVm5ORl9Ga0c2U1k4b2pybkRuTkhjcHJqckZtdHVRRk55NzUzQlc3WDI3M1V4cTdNcFhfVXBacl9ISVNHcEtncmktLVU5TFk3ekRTZkVGVmc?oc=5",
         "domain": "mlq.ai",
@@ -121518,15 +121527,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20261217T234300Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Why Binance Blocked KuCoin Transfers: EU Rules Explained",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9lWWZfNVVSVThSRURtVjdXNEMzb0xzVERmWlF4Umo1YngwLWpzVUFwRWo2NjFmZDEzWDZN?oc=5",
-        "domain": "howl.link",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261218T172522Z",
         "source": "GoogleNews"
       },
       {
