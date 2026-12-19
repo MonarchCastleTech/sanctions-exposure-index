@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2026-12-19T11:56:57.927822+00:00",
+    "generated": "2026-12-19T16:59:06.125338+00:00",
     "mode": "partial",
     "sources": [
       "OFAC Sanctions List Service",
@@ -12,7 +12,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-19T11:55:11.532331+00:00",
+    "issued_at": "2026-12-19T16:57:19.797780+00:00",
     "horizon": "0-30 days",
     "classification": "sanctions-expansion-pressure-not-designation-probability",
     "score": 37.1,
@@ -460,17 +460,6 @@
       }
     ],
     "history": [
-      {
-        "timestamp": "2026-10-08T13:21:10.479883+00:00",
-        "score": 16.1,
-        "level": "BASELINE",
-        "components": {
-          "ofac_action_velocity": 24.0,
-          "sdn_delta_breadth": 0.0,
-          "official_posture_shift": 10.8,
-          "energy_market_dislocation": 24.9
-        }
-      },
       {
         "timestamp": "2026-10-08T23:17:59.764636+00:00",
         "score": 48.6,
@@ -2431,6 +2420,17 @@
       },
       {
         "timestamp": "2026-12-19T11:55:11.532331+00:00",
+        "score": 37.1,
+        "level": "WATCH",
+        "components": {
+          "ofac_action_velocity": 86.1,
+          "sdn_delta_breadth": 0.0,
+          "official_posture_shift": 8.1,
+          "energy_market_dislocation": 24.9
+        }
+      },
+      {
+        "timestamp": "2026-12-19T16:57:19.797780+00:00",
         "score": 37.1,
         "level": "WATCH",
         "components": {
@@ -121197,6 +121197,15 @@
         "source": "GoogleNews"
       },
       {
+        "title": "EU sanctions Russian businessman who helped fund Trump Jr's Bahamas wedding",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWloxM2VlUm9YWkg0NlJtemVVampsZ3ZibVFKU0psU0NfZ2NPQk1NZnZ2cWN5WGdScmRadGg2YjVSSGZJcHpTN0VvUmxBNWFvOWhRSGdleTdRdmdaQVZubC1hWDN2RFlWV010eXZ5NmFub0JXWUNQWm1sbUY0V2xjdTBWQndIZ3Y4ck1PZTJnMlZVNzRwOU9hY1Vpd3VpVG4zVHltUHFnbUN2dXRSQ3BQWmE5dHIwaXFNbGpORmdPX3Y?oc=5",
+        "domain": "reuters",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261217T131608Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "U.S. Escalates Sanctions With A Freeze On Russian Central Bank Assets",
         "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWXNZOXRhQ2l6eXVrQVNuNDRkU19EY1JlcHJMY1dOd3YzVnNXaTFaX180ckpzaDR2eVNuNG85cEpMX2dFZVE5aUNzNTJ2a09JR1UxdEszT0Q5bk5IT050VC1yaEpORGE0MlZYNmttbjZvLWlmbk56R0QxNGdXNTVvRnlaWFlWSnNIcDFRQUd2LXRJa3FMSVZGTy1rS3ZjTWhLelNxUnkzcFhrc08ycDRYZUhyQlZrMXVWV2pad0ltN2xrN01OVko3dUE1T0RtM2JFNFQ4?oc=5",
         "domain": "legal500",
@@ -121386,21 +121395,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "EU sanctions Russian businessman who helped fund Trump Jr's Bahamas wedding",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZG9sbkxWQldkOEJMWFF6anVtRWJpYWpuWGpwNWRWdUNhSUIyV2VtTG1qT2NKQWx6YU9hNzRtaXZ4N09OckxoZ2g1c2w1WURWeVpBZjRWcmNCR2RmVWRxa051amNrTjlMcjRySHVwd0duaGZzR3hhNENLRkZwaWc2THUxTUIwYTdVamhMdGNfa1M1NWNOZWgyZjU0b0gyd0cyNzNTU2VUVHpLVjFVSzd3YVZObkRfZEU?oc=5",
-        "domain": "thestraitstimes",
+        "title": "UN Security Council Extends Sudan Sanctions For Two Months",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRy01R29fZFV1RVFDbkhPWmJqQWdsa2E5SXpURWZqd1B2dVpQcDZkbkRtQkRzU2hRTmphT1hacmFCOG51Y2VPbFZwaWIxaWlSVnlHQ2RkLW1KQUhOR2JVS0E5d0VlR1NvcmRsZ2w4amd4MFRwdmFUbVdJc2xjaTcyU1lZR3BXZDFEbW5YYktR0gGWAUFVX3lxTE9NaUROTnkyd2RXaHdfVTYzb2FFODRQZ28xV3BLbEItX1l1ZG92bWgwUm41OVhXWVQzOVhlaHhXbmJtQXlDdzNMUUlLSnNTeWM3emNYdFpJREtNbWRmbVU5dVZiTklKT3pWQzVCamJ6RE1lb2lFN25GUG9qUW41SUpmd24zMDgxbDN4cVlLbUNIZjFEekNPdw?oc=5",
+        "domain": "trendsnafrica",
         "language": "",
         "tone": 0,
-        "seendate": "20261217T131500Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "EU sanctions Russian businessman who helped fund Trump Jr's Bahamas wedding",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBiT0JyQ053c0xPVDlWQWNwUHZyMFZ5cHZ2QjdNVlV6dHBBdVdXNDVkWV9NOHZZQlNiZXNISmJTNFJjMFlNZ1Exbg?oc=5",
-        "domain": "1lurer",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261217T150322Z",
+        "seendate": "20261213T191341Z",
         "source": "GoogleNews"
       },
       {
@@ -121455,15 +121455,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20261215T135405Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "British Foreign, Commonwealth and Development Office",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNjRncmhwVTdublozMFdLMWJfbW1QYUlEMF9TLXNqbkZsR096MmZLVXFPcHZ5ZkI1bUk1Z0dPNE5SQUpKYWQ0clVsYlRHbWdqaVp2NTNhSTQ0TVBjMDF0UjJSQjZHV0JwcngzS0hudl9iZHJYMHd4RVdqZHl4VG94aG1B?oc=5",
-        "domain": "birrmetrics",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261216T160710Z",
         "source": "GoogleNews"
       },
       {
@@ -121530,6 +121521,15 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Why Binance Blocked KuCoin Transfers: EU Rules Explained",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9lWWZfNVVSVThSRURtVjdXNEMzb0xzVERmWlF4Umo1YngwLWpzVUFwRWo2NjFmZDEzWDZN?oc=5",
+        "domain": "howl.link",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261218T172522Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "EU court upholds original sanctions against Fridman. Why is he still one of the owners of Ukraine’s Kyivstar?",
         "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOem1sZklDYXJLWXJPUnF5WHpQRFlyRGRKTnpCMG5LVWtmYTNZclhCRko2bmNlTnZuUTAxQVd3U251S0N6cTFtRmlDWktzM3VZS2hDNkhKZWNGSEp4a0VnZk9zNmJHVFh5a0MxbjZQdlpmUE5lWi1CRFZjTlE0a2lpNjhDYzNIWWhacUtEVDRkVzZKY0EwU0ZQVm5jVzlMaTR5bk1UbGhlMDJ5U0hWQ2lidkxGLWQzS29EMWFEdHU1Vm5SaEl2eUVBUw?oc=5",
         "domain": "universul.net",
@@ -121548,12 +121548,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Tether’s illicit asset freezes exceed $3.7 billion in 2026",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ycG5YS2k3dk00UF9USTlvR2swNG5NcDNXZGhaR25fZnhxUHVQSFdZY2NNOFhqdEFla0p3dmt5VEUxb21zeEk5emRQWFlBYjc2U0RxbnBtLUhOT1czdnlyMFdKMDlUdjQzXy1vbjl2QXpnR3hBNWc?oc=5",
-        "domain": "thecryptonomist",
+        "title": "Russian billionaire Roman Abramovich's appeal over $7 billion Jersey asset freeze formally closed",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWFJtYVNOa3dkTWZrVDB1ajFNVndNVVg3T3AwOTItcjNoM3QxVWtJUWRZbWNhbWJfTV8xQmlrc3Y3d1d6aHE1YXdOYW1GaW9SQkRfdVFxc3dKRWdLM1Y2cXZtdm1QRW9UQTFVbWxROUxTT2FXTkdmSWdZRnZHR0ZPYnFqVUx5SXhMWjZtVXBoM0JsbHpqQkdQWkxDWjdpekhjV09pSHI1UENhUm0yVGJRY0YxV0c3emcwTk5MYkN5bkd3TlBBYXZMc05kNXpGMEM4WGJFeGp3?oc=5",
+        "domain": "billionaires.africa",
         "language": "",
         "tone": 0,
-        "seendate": "20261214T143408Z",
+        "seendate": "20261214T235433Z",
         "source": "GoogleNews"
       },
       {
