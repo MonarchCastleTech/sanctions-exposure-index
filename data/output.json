@@ -1,8 +1,8 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2026-12-18T21:55:13.414921+00:00",
-    "mode": "live",
+    "generated": "2026-12-19T05:01:42.340897+00:00",
+    "mode": "partial",
     "sources": [
       "OFAC Sanctions List Service",
       "OFAC press releases",
@@ -12,13 +12,13 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-18T21:53:27.174979+00:00",
+    "issued_at": "2026-12-19T04:59:55.896331+00:00",
     "horizon": "0-30 days",
     "classification": "sanctions-expansion-pressure-not-designation-probability",
-    "score": 56.6,
-    "level": "ELEVATED",
+    "score": 37.1,
+    "level": "WATCH",
     "confidence": "HIGH",
-    "confidence_score": 96.2,
+    "confidence_score": 91.0,
     "components": [
       {
         "id": "ofac_action_velocity",
@@ -194,18 +194,18 @@
             "designation_signal": true
           }
         ],
-        "retained": false
+        "retained": true
       },
       {
         "id": "sdn_delta_breadth",
         "label": "Exact SDN list delta",
         "available": true,
-        "score": 97.5,
+        "score": 0.0,
         "current_count": 19635,
-        "previous_count": 19617,
-        "added_count": 33,
-        "removed_count": 15,
-        "changed": true,
+        "previous_count": 19635,
+        "added_count": 0,
+        "removed_count": 0,
+        "changed": false,
         "publish_date": "2026-12-17",
         "sha256": "067395a42033cca889fc746155a93f79a566d625c94673ae0e34c12714ceb0f8",
         "top_programs": [
@@ -276,220 +276,8 @@
             "count": 343
           }
         ],
-        "added": [
-          {
-            "id": "59364",
-            "name": "ROCA SANCHEZ, Gustavo Renan",
-            "type": "individual",
-            "program": "CUBA-EO14404"
-          },
-          {
-            "id": "59365",
-            "name": "CORONA CHAVEZ, Yuri",
-            "type": "individual",
-            "program": "CUBA-EO14404"
-          },
-          {
-            "id": "59366",
-            "name": "RECIO CARBAJAL, Roy Luis",
-            "type": "individual",
-            "program": "CUBA-EO14404"
-          },
-          {
-            "id": "59367",
-            "name": "KHALIQ, Iltaph",
-            "type": "individual",
-            "program": "CUBA-EO14404"
-          },
-          {
-            "id": "59368",
-            "name": "SOCIEDAD DE RESPONSABILIDAD LIMITADA MULTISERF",
-            "type": "",
-            "program": "CUBA-EO14404"
-          },
-          {
-            "id": "59369",
-            "name": "MULTISERF TRADE SA",
-            "type": "",
-            "program": "CUBA-EO14404"
-          },
-          {
-            "id": "59370",
-            "name": "ESTRADA JIMENEZ, Leonor de los Dolores",
-            "type": "individual",
-            "program": "CUBA-EO14404"
-          },
-          {
-            "id": "59371",
-            "name": "INTERAUDIT SA",
-            "type": "",
-            "program": "CUBA-EO14404"
-          },
-          {
-            "id": "59372",
-            "name": "CONSULTORIA ECONOMICA CANEC SA",
-            "type": "",
-            "program": "CUBA-EO14404"
-          },
-          {
-            "id": "59373",
-            "name": "CENTRO INTERNACIONAL DE LA HABANA SA",
-            "type": "",
-            "program": "CUBA-EO14404"
-          },
-          {
-            "id": "59374",
-            "name": "EMPRESA MECANICA DE TRANSFORMADO DEL ACERO",
-            "type": "",
-            "program": "CUBA-EO14404"
-          },
-          {
-            "id": "59375",
-            "name": "EMPRESA DE PRODUCCIONES MECANICAS FABRIC AGUILAR NORIEGA",
-            "type": "",
-            "program": "CUBA-EO14404"
-          },
-          {
-            "id": "59376",
-            "name": "SOCIEDAD MERCANTIL ALBUS SA",
-            "type": "",
-            "program": "CUBA-EO14404"
-          },
-          {
-            "id": "59377",
-            "name": "SUMAI SA",
-            "type": "",
-            "program": "CUBA-EO14404"
-          },
-          {
-            "id": "59390",
-            "name": "SHANGHAI BREEZE SHIPPING CO LTD",
-            "type": "",
-            "program": "IRAN-EO13846"
-          },
-          {
-            "id": "59391",
-            "name": "AACEN SHIPPING AGENCIES PRIVATE LIMITED",
-            "type": "",
-            "program": "IRAN-EO13846"
-          },
-          {
-            "id": "59392",
-            "name": "KRISHNAMURTHI, Gangaikondan Ramasubramaniyan",
-            "type": "individual",
-            "program": "IRAN-EO13846"
-          },
-          {
-            "id": "59397",
-            "name": "MANIAC MURDER CULT",
-            "type": "",
-            "program": "FTO] [SDGT"
-          },
-          {
-            "id": "59403",
-            "name": "U M KHONA AND CO",
-            "type": "",
-            "program": "IRAN-EO13846"
-          },
-          {
-            "id": "59404",
-            "name": "LAPSIA, Harsh Jayant",
-            "type": "individual",
-            "program": "IRAN-EO13846"
-          }
-        ],
-        "removed": [
-          {
-            "id": "55083",
-            "name": "BABYLON NAVIGATION DMCC",
-            "type": "",
-            "program": "IRAN-EO13902"
-          },
-          {
-            "id": "55084",
-            "name": "ADENA",
-            "type": "vessel",
-            "program": "IRAN-EO13902"
-          },
-          {
-            "id": "55085",
-            "name": "TRYFO NAVIGATION INC.",
-            "type": "",
-            "program": "IRAN-EO13902"
-          },
-          {
-            "id": "55086",
-            "name": "LILIANA",
-            "type": "vessel",
-            "program": "IRAN-EO13902"
-          },
-          {
-            "id": "55089",
-            "name": "ODIAR MANAGEMENT S.A.",
-            "type": "",
-            "program": "IRAN-EO13902"
-          },
-          {
-            "id": "55090",
-            "name": "CAMILLA",
-            "type": "vessel",
-            "program": "IRAN-EO13902"
-          },
-          {
-            "id": "55091",
-            "name": "TOPSAIL SHIPHOLDING INC.",
-            "type": "",
-            "program": "IRAN-EO13902"
-          },
-          {
-            "id": "55092",
-            "name": "DELFINA",
-            "type": "vessel",
-            "program": "IRAN-EO13902"
-          },
-          {
-            "id": "55093",
-            "name": "KEELY SHIPTRADE LIMITED",
-            "type": "",
-            "program": "IRAN-EO13902"
-          },
-          {
-            "id": "55094",
-            "name": "BIANCA",
-            "type": "vessel",
-            "program": "IRAN-EO13902"
-          },
-          {
-            "id": "55095",
-            "name": "PANAREA MARINE S.A.",
-            "type": "",
-            "program": "IRAN-EO13902"
-          },
-          {
-            "id": "55096",
-            "name": "ROBERTA",
-            "type": "vessel",
-            "program": "IRAN-EO13902"
-          },
-          {
-            "id": "55097",
-            "name": "ALEXANDRA",
-            "type": "vessel",
-            "program": "IRAN-EO13902"
-          },
-          {
-            "id": "55098",
-            "name": "BELLAGIO",
-            "type": "vessel",
-            "program": "IRAN-EO13902"
-          },
-          {
-            "id": "55100",
-            "name": "PAOLA",
-            "type": "vessel",
-            "program": "IRAN-EO13902"
-          }
-        ],
+        "added": [],
+        "removed": [],
         "retained": false
       },
       {
@@ -602,7 +390,7 @@
           "targeting": 1.5,
           "sanctions": 1.0
         },
-        "retained": false
+        "retained": true
       },
       {
         "id": "energy_market_dislocation",
@@ -657,20 +445,12 @@
     "concurrence": {
       "active": false,
       "official_components": [
-        "ofac_action_velocity",
-        "sdn_delta_breadth"
+        "ofac_action_velocity"
       ],
       "market_component_elevated": false,
       "score_bonus": 0.0
     },
     "alerts": [
-      {
-        "id": "sdn_delta_breadth",
-        "title": "Exact SDN list delta",
-        "score": 97.5,
-        "level": "SEVERE",
-        "why": "The official SDN file changed materially since the previous accepted snapshot."
-      },
       {
         "id": "ofac_action_velocity",
         "title": "OFAC action velocity",
@@ -680,17 +460,6 @@
       }
     ],
     "history": [
-      {
-        "timestamp": "2026-10-07T23:02:05.640230+00:00",
-        "score": 32.1,
-        "level": "BASELINE",
-        "components": {
-          "ofac_action_velocity": 51.2,
-          "sdn_delta_breadth": 0.0,
-          "official_posture_shift": 36.8,
-          "energy_market_dislocation": 24.9
-        }
-      },
       {
         "timestamp": "2026-10-08T05:55:48.264226+00:00",
         "score": 16.1,
@@ -2659,6 +2428,17 @@
           "official_posture_shift": 8.1,
           "energy_market_dislocation": 24.9
         }
+      },
+      {
+        "timestamp": "2026-12-19T04:59:55.896331+00:00",
+        "score": 37.1,
+        "level": "WATCH",
+        "components": {
+          "ofac_action_velocity": 86.1,
+          "sdn_delta_breadth": 0.0,
+          "official_posture_shift": 8.1,
+          "energy_market_dislocation": 24.9
+        }
       }
     ],
     "data_health": {
@@ -2667,6 +2447,8 @@
       "market_series_available": 2,
       "available_components": 4,
       "retained_components": [
+        "ofac_action_velocity",
+        "official_posture_shift",
         "energy_market_dislocation"
       ]
     },
@@ -2723,13 +2505,13 @@
   "stats": [
     {
       "label": "Expansion Pressure",
-      "value": "56.6/100",
-      "delta": "ELEVATED"
+      "value": "37.1/100",
+      "delta": "WATCH"
     },
     {
       "label": "Official SDN Entries",
       "value": "19,635",
-      "delta": "+33 since accepted snapshot"
+      "delta": "+0 since accepted snapshot"
     },
     {
       "label": "Official Releases",
@@ -121357,7 +121139,7 @@
         }
       ],
       "pages": 4,
-      "cached": false
+      "cached": true
     },
     "news_articles": [
       {
@@ -121429,7 +121211,7 @@
         "domain": "finchannel",
         "language": "",
         "tone": 0,
-        "seendate": "20261218T202016Z",
+        "seendate": "20261218T202418Z",
         "source": "GoogleNews"
       },
       {
@@ -121577,15 +121359,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "UK Sanctions Russia’s FSB 16th Center Over Cyberattacks",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KdmV3V1RqR3A4MEp1ZEhlU2xyWU95R0hkZFQ3RVcxZWticTRsekVZTm9JZlBYWXg0MUhIdFhyRTU0X0VVZTBqbWtEUVRKcFNlVm9IWTdoNTlfZmtOT0JqTUNaekczall2ajFPdVE0VDY1RTZrcWhCZmRvSW1LUQ?oc=5",
-        "domain": "news.google.com",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261214T101023Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "EU adopts its 22nd sanctions package",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQnRFSnk2ZWo3MEpqaEZDQWNabUlBOGYwVFViZ3oxdjFaNk9DT3RRTFE0Wi1hQXBqS01JRS1VcFRib01OSVVubkdoSVhZanE1R0xkR2wteUlGdXVaS2xLemcwd3RlQm1kTXpCaHg3X0VJQmhGSFUxb2xFUW5UMjVhRGgzS2I1VnRBVjF6eWxYYkdaUQ?oc=5",
         "domain": "agenceeurope",
@@ -121667,15 +121440,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Oyet’s SPLM-IO faction slams UK sanctions, accuses London of sparing Kiir",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeU9nVkpaLTJLSzhDYUN3bldwUXFVd3FmQk9Va04zSlg3X0JrSWdjazY4MzVfMVVfV0tDOExDY1hFNmo3TXJLWjEtcUJTQnZ3QkozTWFQVWd0N0lZSkNad0ZWS2J5TDU0MjUzN3hOREp5YlNCczJiOWdseEI2aVN5SGJ5Z3VZVnc3eXRXX3NoSGEtNE9DdEpvTTcxWUJHMHlU?oc=5",
-        "domain": "sudanspost",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261216T125748Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "EU sanctions Iranian cyber unit it blames for supermarket fridge attacks",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSkd2c1lBWjNvZkZRU080VTZQZEZFWWxYNjZ5cUpvVGxDSkZnbV9GYVdtOWpVbEdFc0pVYnNfbkhQLVZUU2tTVmxIMnNvMkhmZXBJMU9ReGlSRVAyb2pMejFIT0UtWWxlZXlyNlIzUnV3ZGY0NWZWa1JZYjdtY1hDVjNPbWs5Y1M3Y0FpXzVfT1ZROWJyb1dUcQ?oc=5",
         "domain": "mlq.ai",
@@ -121685,12 +121449,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Why Binance Blocked KuCoin Transfers: EU Rules Explained",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9lWWZfNVVSVThSRURtVjdXNEMzb0xzVERmWlF4Umo1YngwLWpzVUFwRWo2NjFmZDEzWDZN?oc=5",
-        "domain": "howl.link",
+        "title": "Oyet’s SPLM-IO faction slams UK sanctions, accuses London of sparing Kiir",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeU9nVkpaLTJLSzhDYUN3bldwUXFVd3FmQk9Va04zSlg3X0JrSWdjazY4MzVfMVVfV0tDOExDY1hFNmo3TXJLWjEtcUJTQnZ3QkozTWFQVWd0N0lZSkNad0ZWS2J5TDU0MjUzN3hOREp5YlNCczJiOWdseEI2aVN5SGJ5Z3VZVnc3eXRXX3NoSGEtNE9DdEpvTTcxWUJHMHlU?oc=5",
+        "domain": "sudanspost",
         "language": "",
         "tone": 0,
-        "seendate": "20261218T172522Z",
+        "seendate": "20261216T125748Z",
         "source": "GoogleNews"
       },
       {
@@ -121721,21 +121485,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Gov’t welcomes blocking of sanctions against Malong",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ielVVTzhIcUtrZmkwMUNRaDN4NWp3aVNDTTRCR1Z0VWl4VkRobnJuQV9mbFpZMVJrajN0Q1BRcDlzcXZDUHo4cjdDU3lpQkQtSFRTQWlOTXhHZy1WMVY0U0l0RGFwX1I3MXB0YmZB0gFzQVVfeXFMUDg5X0oxOGc5MExPd2pQWklNeWJWdlZMdlZreFZ1TWZjMUFUdkVJdmxZMGpvOTYxZ29BVkJ0TDlvTU52djJtWVlsR21rcU51Tlo5cjRROWJib3NkT1Etdmp5M1Y2NzU2QWtNWDJnZV8tTVZyTQ?oc=5",
-        "domain": "eyeradio",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261217T154720Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "'EU Punishing Rwanda With Sanctions': Kagame Rejects DRC Mineral Theft Claims | Firstpost Africa",
         "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTXVEbXB0OVpUbzBiNmx3Nk8xRjhITkhoTkxzYUl6ZjNzam1sS3dUSXVpVDYxdVdIVUw5RS1SN1dqblBYU3hmbE9ILXZPdXpmckdyS016djBlX0xQU0l5SVZJMjQ2NEF3V1JTSDNoRHJwTHFrblphVzdEd0RYZTNCTGdvR2wwOF9QWTNtajQteWJvR2RNaU1YTmlGQ2JMTXRpZUI0bWg3NU9GVVNRclVZdG9JSFhvMUFHZ0pTVzdBaDk3bUdFTF9tQklXWW94U1hjUnlCdENIOVY0SDRDellSTXlRU0RuR2QwczJidNIB7AFBVV95cUxOTXVEbXB0OVpUbzBiNmx3Nk8xRjhITkhoTkxzYUl6ZjNzam1sS3dUSXVpVDYxdVdIVUw5RS1SN1dqblBYU3hmbE9ILXZPdXpmckdyS016djBlX0xQU0l5SVZJMjQ2NEF3V1JTSDNoRHJwTHFrblphVzdEd0RYZTNCTGdvR2wwOF9QWTNtajQteWJvR2RNaU1YTmlGQ2JMTXRpZUI0bWg3NU9GVVNRclVZdG9JSFhvMUFHZ0pTVzdBaDk3bUdFTF9tQklXWW94U1hjUnlCdENIOVY0SDRDellSTXlRU0RuR2QwczJidA?oc=5",
         "domain": "firstpost",
         "language": "",
         "tone": 0,
         "seendate": "20261217T145854Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Gov’t welcomes blocking of sanctions against Malong",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ielVVTzhIcUtrZmkwMUNRaDN4NWp3aVNDTTRCR1Z0VWl4VkRobnJuQV9mbFpZMVJrajN0Q1BRcDlzcXZDUHo4cjdDU3lpQkQtSFRTQWlOTXhHZy1WMVY0U0l0RGFwX1I3MXB0YmZB0gFzQVVfeXFMUDg5X0oxOGc5MExPd2pQWklNeWJWdlZMdlZreFZ1TWZjMUFUdkVJdmxZMGpvOTYxZ29BVkJ0TDlvTU52djJtWVlsR21rcU51Tlo5cjRROWJib3NkT1Etdmp5M1Y2NzU2QWtNWDJnZV8tTVZyTQ?oc=5",
+        "domain": "eyeradio",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261217T154720Z",
         "source": "GoogleNews"
       },
       {
@@ -121754,6 +121518,15 @@
         "language": "",
         "tone": 0,
         "seendate": "20261217T234300Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "EU court upholds original sanctions against Fridman. Why is he still one of the owners of Ukraine’s Kyivstar?",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOem1sZklDYXJLWXJPUnF5WHpQRFlyRGRKTnpCMG5LVWtmYTNZclhCRko2bmNlTnZuUTAxQVd3U251S0N6cTFtRmlDWktzM3VZS2hDNkhKZWNGSEp4a0VnZk9zNmJHVFh5a0MxbjZQdlpmUE5lWi1CRFZjTlE0a2lpNjhDYzNIWWhacUtEVDRkVzZKY0EwU0ZQVm5jVzlMaTR5bk1UbGhlMDJ5U0hWQ2lidkxGLWQzS29EMWFEdHU1Vm5SaEl2eUVBUw?oc=5",
+        "domain": "universul.net",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261218T193243Z",
         "source": "GoogleNews"
       },
       {
