@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2026-12-20T17:16:44.837459+00:00",
+    "generated": "2026-12-20T21:31:36.567363+00:00",
     "mode": "partial",
     "sources": [
       "OFAC Sanctions List Service",
@@ -12,7 +12,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-20T17:14:58.581094+00:00",
+    "issued_at": "2026-12-20T21:29:49.993286+00:00",
     "horizon": "0-30 days",
     "classification": "sanctions-expansion-pressure-not-designation-probability",
     "score": 37.1,
@@ -460,17 +460,6 @@
       }
     ],
     "history": [
-      {
-        "timestamp": "2026-10-10T05:44:51.476249+00:00",
-        "score": 25.7,
-        "level": "BASELINE",
-        "components": {
-          "ofac_action_velocity": 42.8,
-          "sdn_delta_breadth": 0.0,
-          "official_posture_shift": 22.9,
-          "energy_market_dislocation": 24.9
-        }
-      },
       {
         "timestamp": "2026-10-10T12:24:55.961019+00:00",
         "score": 25.7,
@@ -2431,6 +2420,17 @@
       },
       {
         "timestamp": "2026-12-20T17:14:58.581094+00:00",
+        "score": 37.1,
+        "level": "WATCH",
+        "components": {
+          "ofac_action_velocity": 86.1,
+          "sdn_delta_breadth": 0.0,
+          "official_posture_shift": 8.1,
+          "energy_market_dislocation": 24.9
+        }
+      },
+      {
+        "timestamp": "2026-12-20T21:29:49.993286+00:00",
         "score": 37.1,
         "level": "WATCH",
         "components": {
@@ -121179,6 +121179,15 @@
         "source": "GoogleNews"
       },
       {
+        "title": "News US sanctions can catch freight forwarders – even after screening",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLV9lUWM2ZEdTLTBTbEwtYW40LWY2dTVQbDc3U05kaXdyY0g0SEZJZzVsRjZCaGVnUDhLSDlINTk4VjczMzNTcDFtNnZNRXZZVko3a2h5N25udXdMRUdZNW12d1lGQ1hrOFp5ZEM1M0t1elBUdEJPM0ltR29lcVhzcXV2V3Z6SjdkRkRXU2lwWXA?oc=5",
+        "domain": "theloadstar",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261217T112113Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "UK names FSB Centre 16 in June energy-sector cyberattack and sanctions the unit",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ0owdkt6dWdYNEw3TGVueUVQV24yWFJiMkVhZ3hCV3RUMjh1TUVIVnJaNjQyTUVPejZTbHdCUzlmeDlIZzdqaF9UUFhFcW5CVUxfZlJ1aWMyOTA4QUdZYXhtb1B6OEFvdW9VLXNrVVZaVHRDQlItUERBVnZBTFpEZUF4cE1yRXc?oc=5",
         "domain": "jdsupra",
@@ -121194,6 +121203,15 @@
         "language": "",
         "tone": 0,
         "seendate": "20261216T140618Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "EU sanctions Russian businessman who helped fund Trump Jr's Bahamas wedding",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWloxM2VlUm9YWkg0NlJtemVVampsZ3ZibVFKU0psU0NfZ2NPQk1NZnZ2cWN5WGdScmRadGg2YjVSSGZJcHpTN0VvUmxBNWFvOWhRSGdleTdRdmdaQVZubC1hWDN2RFlWV010eXZ5NmFub0JXWUNQWm1sbUY0V2xjdTBWQndIZ3Y4ck1PZTJnMlZVNzRwOU9hY1Vpd3VpVG4zVHltUHFnbUN2dXRSQ3BQWmE5dHIwaXFNbGpORmdPX3Y?oc=5",
+        "domain": "reuters",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261217T131608Z",
         "source": "GoogleNews"
       },
       {
@@ -121332,15 +121350,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "EU sanctions Putin's deputy chief of staff in latest Russian hybrid operations crackdown",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZVJOQV9GNVpQVU1KMVgwWnRJRmVOYVU2QzdZcHduRVFLdzlucGtjMXdyaHdjQmpDMEdxN19lOWhPSENpR1VkenM5dHNmd1VHdlMwSm9xZk5ReFFNYXg5T3NSV1VtNUFpbWV6RVRfRFZkLVZVY3lZRGZfUDBIZDFadVhDczdwbjlYNUFpSnFOZE14VjV6THRWSkYwZUlyM2cyQ0w1Qi10Q3FQMWZSejV6TTRUdG5MTVU?oc=5",
-        "domain": "thekyivindependent",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261214T122203Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "KuCoin reacts to EU ban around Russia sanctions",
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVGRfcUhDb3hzWlMwblRyeXJHblBiTnRBN0YtcGZvRGhZc0lVUjVkNExleFk4MW5obmlRb0tlYWotV01tc184SlRnTklTbXkxblZQUDRNakxBOXdfWkVfWVgwc1liZl9XM19waUVMRlJhY05nM3hLTU0yejgyTUJaQ1J6SDNNOU01ZHJjbEFfZmhJLU80VExxcWZMLXR0VXM?oc=5",
         "domain": "fxnewsgroup",
@@ -121377,30 +121386,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "UN Security Council Extends Sudan Sanctions For Two Months",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRy01R29fZFV1RVFDbkhPWmJqQWdsa2E5SXpURWZqd1B2dVpQcDZkbkRtQkRzU2hRTmphT1hacmFCOG51Y2VPbFZwaWIxaWlSVnlHQ2RkLW1KQUhOR2JVS0E5d0VlR1NvcmRsZ2w4amd4MFRwdmFUbVdJc2xjaTcyU1lZR3BXZDFEbW5YYktR0gGWAUFVX3lxTE9NaUROTnkyd2RXaHdfVTYzb2FFODRQZ28xV3BLbEItX1l1ZG92bWgwUm41OVhXWVQzOVhlaHhXbmJtQXlDdzNMUUlLSnNTeWM3emNYdFpJREtNbWRmbVU5dVZiTklKT3pWQzVCamJ6RE1lb2lFN25GUG9qUW41SUpmd24zMDgxbDN4cVlLbUNIZjFEekNPdw?oc=5",
-        "domain": "trendsnafrica",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261213T191341Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Britain sanctions four South Sudan leaders over suspected roles in atrocities",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNnhnOENsRGtXdnRFOTZIOTVlWWVEM3NGSEloRFctOXVrX1JXY3J1YVYzVXdKZHMzeVJPOG84dGp3Z2dQTy0yYXJKZVNDTFF2MUtTclZCaXlJSUNwSTBkRVJoZlV0QkE5WkttSEZLa3pKZ1NOeVBIMzQyNHE5U2hYUHU1RXNBcXF5OU1CcVVfNTRmTlo3bjN2bVltNC1fWTUyeWdKbmRMZXp3VHVQTWp1OElpZTJ1UWxlek9XNEw3MXM1ZDlE?oc=5",
         "domain": "saudigazette",
         "language": "",
         "tone": 0,
         "seendate": "20261215T141800Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "EU sanctions Russian businessman who helped fund Trump Jr's Bahamas wedding",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZG9sbkxWQldkOEJMWFF6anVtRWJpYWpuWGpwNWRWdUNhSUIyV2VtTG1qT2NKQWx6YU9hNzRtaXZ4N09OckxoZ2g1c2w1WURWeVpBZjRWcmNCR2RmVWRxa051amNrTjlMcjRySHVwd0duaGZzR3hhNENLRkZwaWc2THUxTUIwYTdVamhMdGNfa1M1NWNOZWgyZjU0b0gyd0cyNzNTU2VUVHpLVjFVSzd3YVZObkRfZEU?oc=5",
-        "domain": "thestraitstimes",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261217T131500Z",
         "source": "GoogleNews"
       },
       {
@@ -121557,12 +121548,30 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Rwanda says EU sanctions on mining minister are aimed at Kigali",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeC0xVHdSb1E2Qk96bEtGbmZVR0JCMW5WQ255c2oxOXVSeU55eHdVUE8yTkRpaXlOY3dueV9Ydm9uUkhkSjVJaHdsRFlIWTI1NWlTZVRfYU5UNkJQakpRcHBCbWtPOVdxcjNMN3lfTWNiSVp2NFJ1MERsM2tEUHZ5cVVUQUFudkx5bHMw0gGQAUFVX3lxTFBlQzhULWVWZWpmQUZrWHpvUFk0Zk5DcjBzQWxlN3NySVk4MnpPOVBDT3AzS0tUQUZQTmxBSkhoMU1LdkZkTzRjZjY4MC1DY2pRY3VOMGRQMHItOFYxd0tTVjdiRC1ZMWFPMVVQWi1lUzFrZk5STjNTTlZaazlzZFlaeEx4c1QzbXFLei1FRElXOA?oc=5",
+        "domain": "rtinternational",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261216T120949Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "KuCoin CEO BC Wong Says EU Ban Is \"Not an Asset Freeze,\" Vows Court Challenge",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb2Q4b3YyZzV4Nm5IcC0tRm5qNERZUE80TDA2RDJIWE93OFRTeEJlX1lHbEZYbEpXd21mNWRWV1VWSVcxQ0hwWS03QnJ5d05BTy1IV1dlbnpVQXN1N2pacWtHbWpqRWtkMUYya1Z0ZTBTVEdkWVhyVFotN21sM2pWcGlEUVRCejVQeTlUMXJIVWd5Y1gtOFZUMnFVaWhULW5pQ2pXcXNLa1ptekkwcDByMHNadw?oc=5",
         "domain": "thecryptotimes",
         "language": "",
         "tone": 0,
         "seendate": "20261218T134520Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Binance Blocks KuCoin Transfers as EU Sanctions Take Effect",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB6ajktWlpuSllRTElCZXN2N0RlcGViUEV2ZmNnZ0RHQ1M2V3Qwd1pWTVBMTlNsekpnYlZUQ1ZLelZxbUZFYUN3UGRwVXd5MEZTcWZ6NkV3c01ZSmRrTlZnbklZeUZ5WUJ6R09oQkc3T19LYTBwdVV5Q1NPUQ?oc=5",
+        "domain": "altcoinbuzz",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261220T090713Z",
         "source": "GoogleNews"
       },
       {
