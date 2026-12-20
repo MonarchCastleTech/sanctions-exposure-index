@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2026-12-20T04:52:46.345826+00:00",
+    "generated": "2026-12-20T12:03:08.252155+00:00",
     "mode": "partial",
     "sources": [
       "OFAC Sanctions List Service",
@@ -12,7 +12,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-20T04:51:00.027258+00:00",
+    "issued_at": "2026-12-20T12:01:21.782156+00:00",
     "horizon": "0-30 days",
     "classification": "sanctions-expansion-pressure-not-designation-probability",
     "score": 37.1,
@@ -460,17 +460,6 @@
       }
     ],
     "history": [
-      {
-        "timestamp": "2026-10-09T13:09:51.004001+00:00",
-        "score": 23.5,
-        "level": "BASELINE",
-        "components": {
-          "ofac_action_velocity": 32.0,
-          "sdn_delta_breadth": 0.0,
-          "official_posture_shift": 29.4,
-          "energy_market_dislocation": 24.9
-        }
-      },
       {
         "timestamp": "2026-10-09T22:34:45.501254+00:00",
         "score": 26.4,
@@ -2431,6 +2420,17 @@
       },
       {
         "timestamp": "2026-12-20T04:51:00.027258+00:00",
+        "score": 37.1,
+        "level": "WATCH",
+        "components": {
+          "ofac_action_velocity": 86.1,
+          "sdn_delta_breadth": 0.0,
+          "official_posture_shift": 8.1,
+          "energy_market_dislocation": 24.9
+        }
+      },
+      {
+        "timestamp": "2026-12-20T12:01:21.782156+00:00",
         "score": 37.1,
         "level": "WATCH",
         "components": {
@@ -121404,15 +121404,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "United Nations Security Council votes unanimously to extend sanctions on Sudan",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQzNUYno4emdjVV90eE9rRFlFY3JWbEQ2dUl3NjhyNXBTcUcxYkZfSHpsRUwyRGNnVTN3YzhGbWpid1BMLU1GY3IwWGhLSTEyWkJYZktpVFdWTVVvSXl6dUEyX2c2UGg3WlZkVU5WcDJuOFNxWHRQZFZic1lHYjhReXJXLXN3RjhXV3BaVlJudUI3bE4xeUlpbm9XRkdmYXMwd3dlamp0alF1RlBFV1FibENIUC1pbkpQSmx4NkphUHdRcmxocHVNMFYzMjE?oc=5",
-        "domain": "ghanaweb",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261213T111230Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "KuCoin bars EU users under Russia sanctions, sets Jan. 7 deadline",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOGNWc3lPTTNnY0FSR3dFNDVLXzZOeWJOdHFfOFBiQmsxbjFVUERXdFk2ellrZFgxTGZwbjJpall1N1h2bGYtcy1RQnZiTVZRa0NtYVJDTXl1NXZZZHNNRmZZXzNsa2NkTDhtUmpkeDdybl9mLTdLVm5ORl9Ga0c2U1k4b2pybkRuTkhjcHJqckZtdHVRRk55NzUzQlc3WDI3M1V4cTdNcFhfVXBacl9ISVNHcEtncmktLVU5TFk3ekRTZkVGVmc?oc=5",
         "domain": "mlq.ai",
@@ -121449,21 +121440,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Oyet’s SPLM-IO faction slams UK sanctions, accuses London of sparing Kiir",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeU9nVkpaLTJLSzhDYUN3bldwUXFVd3FmQk9Va04zSlg3X0JrSWdjazY4MzVfMVVfV0tDOExDY1hFNmo3TXJLWjEtcUJTQnZ3QkozTWFQVWd0N0lZSkNad0ZWS2J5TDU0MjUzN3hOREp5YlNCczJiOWdseEI2aVN5SGJ5Z3VZVnc3eXRXX3NoSGEtNE9DdEpvTTcxWUJHMHlU?oc=5",
-        "domain": "sudanspost",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261216T125748Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "EU sanctions Iranian cyber unit it blames for supermarket fridge attacks",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSkd2c1lBWjNvZkZRU080VTZQZEZFWWxYNjZ5cUpvVGxDSkZnbV9GYVdtOWpVbEdFc0pVYnNfbkhQLVZUU2tTVmxIMnNvMkhmZXBJMU9ReGlSRVAyb2pMejFIT0UtWWxlZXlyNlIzUnV3ZGY0NWZWa1JZYjdtY1hDVjNPbWs5Y1M3Y0FpXzVfT1ZROWJyb1dUcQ?oc=5",
         "domain": "mlq.ai",
         "language": "",
         "tone": 0,
         "seendate": "20261215T135405Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Oyet’s SPLM-IO faction slams UK sanctions, accuses London of sparing Kiir",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeU9nVkpaLTJLSzhDYUN3bldwUXFVd3FmQk9Va04zSlg3X0JrSWdjazY4MzVfMVVfV0tDOExDY1hFNmo3TXJLWjEtcUJTQnZ3QkozTWFQVWd0N0lZSkNad0ZWS2J5TDU0MjUzN3hOREp5YlNCczJiOWdseEI2aVN5SGJ5Z3VZVnc3eXRXX3NoSGEtNE9DdEpvTTcxWUJHMHlU?oc=5",
+        "domain": "sudanspost",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261216T125748Z",
         "source": "GoogleNews"
       },
       {
@@ -121527,6 +121518,15 @@
         "language": "",
         "tone": 0,
         "seendate": "20261217T234300Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Why Binance Blocked KuCoin Transfers: EU Rules Explained",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9lWWZfNVVSVThSRURtVjdXNEMzb0xzVERmWlF4Umo1YngwLWpzVUFwRWo2NjFmZDEzWDZN?oc=5",
+        "domain": "howl.link",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261218T172522Z",
         "source": "GoogleNews"
       },
       {
