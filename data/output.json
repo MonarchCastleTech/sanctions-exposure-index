@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2026-12-20T12:03:08.252155+00:00",
+    "generated": "2026-12-20T17:16:44.837459+00:00",
     "mode": "partial",
     "sources": [
       "OFAC Sanctions List Service",
@@ -12,7 +12,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-20T12:01:21.782156+00:00",
+    "issued_at": "2026-12-20T17:14:58.581094+00:00",
     "horizon": "0-30 days",
     "classification": "sanctions-expansion-pressure-not-designation-probability",
     "score": 37.1,
@@ -460,17 +460,6 @@
       }
     ],
     "history": [
-      {
-        "timestamp": "2026-10-09T22:34:45.501254+00:00",
-        "score": 26.4,
-        "level": "BASELINE",
-        "components": {
-          "ofac_action_velocity": 42.8,
-          "sdn_delta_breadth": 3.5,
-          "official_posture_shift": 22.9,
-          "energy_market_dislocation": 24.9
-        }
-      },
       {
         "timestamp": "2026-10-10T05:44:51.476249+00:00",
         "score": 25.7,
@@ -2431,6 +2420,17 @@
       },
       {
         "timestamp": "2026-12-20T12:01:21.782156+00:00",
+        "score": 37.1,
+        "level": "WATCH",
+        "components": {
+          "ofac_action_velocity": 86.1,
+          "sdn_delta_breadth": 0.0,
+          "official_posture_shift": 8.1,
+          "energy_market_dislocation": 24.9
+        }
+      },
+      {
+        "timestamp": "2026-12-20T17:14:58.581094+00:00",
         "score": 37.1,
         "level": "WATCH",
         "components": {
@@ -121269,15 +121269,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "UK sanctions four South Sudan officials for ‘atrocities’",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR01qRDg4cWFIWGVhOU9HVnNYdUd1bHZXWXdINE1LUWhNanhtTkRzMW1pT3YwNl9ZREQteEVjSm5DUF92V01ZVExfcFZ1Rnl5VEpXNndkVEJUYVRJdTI3SDZMU29HSW5rLUxSNk04VHZQS3ZGU2ZGbzVDRE9Bam9ZR1o1VnpFYVBwd0ZUcFc5MzNoZnRqbUZ0ZQ?oc=5",
-        "domain": "arabnews",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261215T135132Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Britain Imposes Sanctions on Russian Spy Unit Linked to Cyberattacks on European Energy Infrastructure",
         "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSURvd1drZ0JHckZJd29Sc1IydDBVamQ4MnZ3QmI2dHNzZDBqM2RhZ2I0bGQ2d1E3NlNXR1lnbmlwY2UtdklYdVljcG1fYVBZcWJaOEF5Ty1PeXFCVjFMNnFwMGliVHhNOEw3dm9OcjRGbWcxNW9Ib0dBLUo2UVdoYW1jQVFHYlp0RVo1MU1HYVBfa3dDRWRDLXZoRGV2U1dCNlA4X29GUVhFd09YTE96UTY3eGhCYVN3aDYwMkNzXzBRQVc4YWtSaHZ5c2s3R1I1QWhBOHAyUQ?oc=5",
         "domain": "united24media",
@@ -121302,6 +121293,15 @@
         "language": "",
         "tone": 0,
         "seendate": "20261217T143236Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "UK sanctions four South Sudan officials for ‘atrocities’",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR01qRDg4cWFIWGVhOU9HVnNYdUd1bHZXWXdINE1LUWhNanhtTkRzMW1pT3YwNl9ZREQteEVjSm5DUF92V01ZVExfcFZ1Rnl5VEpXNndkVEJUYVRJdTI3SDZMU29HSW5rLUxSNk04VHZQS3ZGU2ZGbzVDRE9Bam9ZR1o1VnpFYVBwd0ZUcFc5MzNoZnRqbUZ0ZQ?oc=5",
+        "domain": "arabnews",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261215T135132Z",
         "source": "GoogleNews"
       },
       {
@@ -121404,21 +121404,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "KuCoin bars EU users under Russia sanctions, sets Jan. 7 deadline",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOGNWc3lPTTNnY0FSR3dFNDVLXzZOeWJOdHFfOFBiQmsxbjFVUERXdFk2ellrZFgxTGZwbjJpall1N1h2bGYtcy1RQnZiTVZRa0NtYVJDTXl1NXZZZHNNRmZZXzNsa2NkTDhtUmpkeDdybl9mLTdLVm5ORl9Ga0c2U1k4b2pybkRuTkhjcHJqckZtdHVRRk55NzUzQlc3WDI3M1V4cTdNcFhfVXBacl9ISVNHcEtncmktLVU5TFk3ekRTZkVGVmc?oc=5",
-        "domain": "mlq.ai",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261217T132454Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "European Union's 22nd Sanctions Package Expands Reach: Hyperliquid Blocks Wallets That Transacted With KuCoin",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05bFliMWk1d0dMbWt0SWhLQXFhQ0pIeFF2ZFMtZjV1dUh5cTBWbTh5UmlOU1pJMVlzQ3ZVRmxGMzNuTWtHdnNwQlBuS3d2SkxnN1d0QW45TW44ZmhKRk1KRVZGNWhxYjRpd0dFeWRvcURwNjRyVVE?oc=5",
         "domain": "biggofinance",
         "language": "",
         "tone": 0,
         "seendate": "20261220T040500Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "KuCoin bars EU users under Russia sanctions, sets Jan. 7 deadline",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOGNWc3lPTTNnY0FSR3dFNDVLXzZOeWJOdHFfOFBiQmsxbjFVUERXdFk2ellrZFgxTGZwbjJpall1N1h2bGYtcy1RQnZiTVZRa0NtYVJDTXl1NXZZZHNNRmZZXzNsa2NkTDhtUmpkeDdybl9mLTdLVm5ORl9Ga0c2U1k4b2pybkRuTkhjcHJqckZtdHVRRk55NzUzQlc3WDI3M1V4cTdNcFhfVXBacl9ISVNHcEtncmktLVU5TFk3ekRTZkVGVmc?oc=5",
+        "domain": "mlq.ai",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261217T132454Z",
         "source": "GoogleNews"
       },
       {
@@ -121440,21 +121440,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "EU sanctions Iranian cyber unit it blames for supermarket fridge attacks",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSkd2c1lBWjNvZkZRU080VTZQZEZFWWxYNjZ5cUpvVGxDSkZnbV9GYVdtOWpVbEdFc0pVYnNfbkhQLVZUU2tTVmxIMnNvMkhmZXBJMU9ReGlSRVAyb2pMejFIT0UtWWxlZXlyNlIzUnV3ZGY0NWZWa1JZYjdtY1hDVjNPbWs5Y1M3Y0FpXzVfT1ZROWJyb1dUcQ?oc=5",
-        "domain": "mlq.ai",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261215T135405Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Oyet’s SPLM-IO faction slams UK sanctions, accuses London of sparing Kiir",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeU9nVkpaLTJLSzhDYUN3bldwUXFVd3FmQk9Va04zSlg3X0JrSWdjazY4MzVfMVVfV0tDOExDY1hFNmo3TXJLWjEtcUJTQnZ3QkozTWFQVWd0N0lZSkNad0ZWS2J5TDU0MjUzN3hOREp5YlNCczJiOWdseEI2aVN5SGJ5Z3VZVnc3eXRXX3NoSGEtNE9DdEpvTTcxWUJHMHlU?oc=5",
         "domain": "sudanspost",
         "language": "",
         "tone": 0,
         "seendate": "20261216T125748Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "EU sanctions Iranian cyber unit it blames for supermarket fridge attacks",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSkd2c1lBWjNvZkZRU080VTZQZEZFWWxYNjZ5cUpvVGxDSkZnbV9GYVdtOWpVbEdFc0pVYnNfbkhQLVZUU2tTVmxIMnNvMkhmZXBJMU9ReGlSRVAyb2pMejFIT0UtWWxlZXlyNlIzUnV3ZGY0NWZWa1JZYjdtY1hDVjNPbWs5Y1M3Y0FpXzVfT1ZROWJyb1dUcQ?oc=5",
+        "domain": "mlq.ai",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261215T135405Z",
         "source": "GoogleNews"
       },
       {
@@ -121473,6 +121473,15 @@
         "language": "",
         "tone": 0,
         "seendate": "20261215T060506Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "World: UN Security Council renews sanctions against South Su",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNENqc2hxWXAyUTJoMElxYlItV1pYcm00eW5wMkVqUlI0dl9kRzFnbllWcko5eVRRQWtJbE5maUtjeU5OcXgzYU1UNldkdV9QYkVkUlR3RWdkbkUtcmsxWUhULXdaazRQWHRBc0VvSXFHUkNvUXp1RzRTRzJPOF9JX2pwWWNqWFAxbjZSN2hia2gySG1sc0xrekVlYUFScDJ0bEJBSkdBWQ?oc=5",
+        "domain": "newvision.co.ug",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261218T130005Z",
         "source": "GoogleNews"
       },
       {
@@ -121499,7 +121508,7 @@
         "domain": "eyeradio",
         "language": "",
         "tone": 0,
-        "seendate": "20261218T151939Z",
+        "seendate": "20261219T095329Z",
         "source": "GoogleNews"
       },
       {
@@ -121530,15 +121539,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "EU Extends Russia Sanctions to 2029, Targets Finance and Shipping",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN3hQM2ZERGlkQXc4amZkZkM4R1FyNHQ0UFlxTDJqRzZIYnFkb3pSSTB4YU5Tc0NQNzBGMHdPOTVqWXIwMmtvR2lobV9zUVdZeFV3b21FRGNmNzVSem1ON1dINWhDZXF3RXE3dHZPalhpV3ktZ1lFTWdxbVJWaGtlUnJ3dFc4QQ?oc=5",
-        "domain": "findarticles.com",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261218T004632Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "EU court upholds original sanctions against Fridman. Why is he still one of the owners of Ukraine’s Kyivstar?",
         "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOem1sZklDYXJLWXJPUnF5WHpQRFlyRGRKTnpCMG5LVWtmYTNZclhCRko2bmNlTnZuUTAxQVd3U251S0N6cTFtRmlDWktzM3VZS2hDNkhKZWNGSEp4a0VnZk9zNmJHVFh5a0MxbjZQdlpmUE5lWi1CRFZjTlE0a2lpNjhDYzNIWWhacUtEVDRkVzZKY0EwU0ZQVm5jVzlMaTR5bk1UbGhlMDJ5U0hWQ2lidkxGLWQzS29EMWFEdHU1Vm5SaEl2eUVBUw?oc=5",
         "domain": "universul.net",
@@ -121548,12 +121548,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Russian billionaire Roman Abramovich's appeal over $7 billion Jersey asset freeze formally closed",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWFJtYVNOa3dkTWZrVDB1ajFNVndNVVg3T3AwOTItcjNoM3QxVWtJUWRZbWNhbWJfTV8xQmlrc3Y3d1d6aHE1YXdOYW1GaW9SQkRfdVFxc3dKRWdLM1Y2cXZtdm1QRW9UQTFVbWxROUxTT2FXTkdmSWdZRnZHR0ZPYnFqVUx5SXhMWjZtVXBoM0JsbHpqQkdQWkxDWjdpekhjV09pSHI1UENhUm0yVGJRY0YxV0c3emcwTk5MYkN5bkd3TlBBYXZMc05kNXpGMEM4WGJFeGp3?oc=5",
-        "domain": "billionaires.africa",
+        "title": "EU Extends Russia Sanctions to 2029, Targets Finance and Shipping",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN3hQM2ZERGlkQXc4amZkZkM4R1FyNHQ0UFlxTDJqRzZIYnFkb3pSSTB4YU5Tc0NQNzBGMHdPOTVqWXIwMmtvR2lobV9zUVdZeFV3b21FRGNmNzVSem1ON1dINWhDZXF3RXE3dHZPalhpV3ktZ1lFTWdxbVJWaGtlUnJ3dFc4QQ?oc=5",
+        "domain": "findarticles.com",
         "language": "",
         "tone": 0,
-        "seendate": "20261214T235433Z",
+        "seendate": "20261218T004632Z",
         "source": "GoogleNews"
       },
       {
