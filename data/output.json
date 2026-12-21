@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2026-12-20T21:31:36.567363+00:00",
+    "generated": "2026-12-21T05:27:01.933961+00:00",
     "mode": "partial",
     "sources": [
       "OFAC Sanctions List Service",
@@ -12,10 +12,10 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-20T21:29:49.993286+00:00",
+    "issued_at": "2026-12-21T05:25:15.353569+00:00",
     "horizon": "0-30 days",
     "classification": "sanctions-expansion-pressure-not-designation-probability",
-    "score": 37.1,
+    "score": 36.2,
     "level": "WATCH",
     "confidence": "HIGH",
     "confidence_score": 91.0,
@@ -24,14 +24,14 @@
         "id": "ofac_action_velocity",
         "label": "OFAC action velocity",
         "available": true,
-        "score": 86.1,
+        "score": 83.5,
         "releases_considered": 99,
         "current_7d_designation_releases": 8,
         "current_7d_all_releases": 8,
-        "prior_7d_designation_releases": 6,
+        "prior_7d_designation_releases": 5,
         "baseline_weeks": 12,
-        "baseline_weekly_median": 3.0,
-        "anomaly_z": 1.69,
+        "baseline_weekly_median": 2.5,
+        "anomaly_z": 1.48,
         "themes": [
           "counter_narcotics",
           "counter_terrorism",
@@ -287,8 +287,8 @@
         "score": 8.1,
         "current_7d_releases": 8,
         "current_weighted_term_rate": 1.125,
-        "baseline_weeks": 11,
-        "anomaly_z": -1.03,
+        "baseline_weeks": 10,
+        "anomaly_z": -1.28,
         "matched_release_count": 4,
         "relief_release_count": 7,
         "evidence": [
@@ -454,23 +454,12 @@
       {
         "id": "ofac_action_velocity",
         "title": "OFAC action velocity",
-        "score": 86.1,
+        "score": 83.5,
         "level": "SEVERE",
         "why": "Official designation-linked releases are elevated against prior weekly activity."
       }
     ],
     "history": [
-      {
-        "timestamp": "2026-10-10T12:24:55.961019+00:00",
-        "score": 25.7,
-        "level": "BASELINE",
-        "components": {
-          "ofac_action_velocity": 42.8,
-          "sdn_delta_breadth": 0.0,
-          "official_posture_shift": 22.9,
-          "energy_market_dislocation": 24.9
-        }
-      },
       {
         "timestamp": "2026-10-10T21:37:15.023985+00:00",
         "score": 25.7,
@@ -2439,6 +2428,17 @@
           "official_posture_shift": 8.1,
           "energy_market_dislocation": 24.9
         }
+      },
+      {
+        "timestamp": "2026-12-21T05:25:15.353569+00:00",
+        "score": 36.2,
+        "level": "WATCH",
+        "components": {
+          "ofac_action_velocity": 83.5,
+          "sdn_delta_breadth": 0.0,
+          "official_posture_shift": 8.1,
+          "energy_market_dislocation": 24.9
+        }
       }
     ],
     "data_health": {
@@ -2505,7 +2505,7 @@
   "stats": [
     {
       "label": "Expansion Pressure",
-      "value": "37.1/100",
+      "value": "36.2/100",
       "delta": "WATCH"
     },
     {
@@ -121206,21 +121206,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "EU sanctions Russian businessman who helped fund Trump Jr's Bahamas wedding",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWloxM2VlUm9YWkg0NlJtemVVampsZ3ZibVFKU0psU0NfZ2NPQk1NZnZ2cWN5WGdScmRadGg2YjVSSGZJcHpTN0VvUmxBNWFvOWhRSGdleTdRdmdaQVZubC1hWDN2RFlWV010eXZ5NmFub0JXWUNQWm1sbUY0V2xjdTBWQndIZ3Y4ck1PZTJnMlZVNzRwOU9hY1Vpd3VpVG4zVHltUHFnbUN2dXRSQ3BQWmE5dHIwaXFNbGpORmdPX3Y?oc=5",
-        "domain": "reuters",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261217T131608Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "U.S. Escalates Sanctions With A Freeze On Russian Central Bank Assets",
         "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWXNZOXRhQ2l6eXVrQVNuNDRkU19EY1JlcHJMY1dOd3YzVnNXaTFaX180ckpzaDR2eVNuNG85cEpMX2dFZVE5aUNzNTJ2a09JR1UxdEszT0Q5bk5IT050VC1yaEpORGE0MlZYNmttbjZvLWlmbk56R0QxNGdXNTVvRnlaWFlWSnNIcDFRQUd2LXRJa3FMSVZGTy1rS3ZjTWhLelNxUnkzcFhrc08ycDRYZUhyQlZrMXVWV2pad0ltN2xrN01OVko3dUE1T0RtM2JFNFQ4?oc=5",
         "domain": "legal500",
         "language": "",
         "tone": 0,
         "seendate": "20261216T181452Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "EU sanctions Russian businessman who helped fund Trump Jr's Bahamas wedding",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWloxM2VlUm9YWkg0NlJtemVVampsZ3ZibVFKU0psU0NfZ2NPQk1NZnZ2cWN5WGdScmRadGg2YjVSSGZJcHpTN0VvUmxBNWFvOWhRSGdleTdRdmdaQVZubC1hWDN2RFlWV010eXZ5NmFub0JXWUNQWm1sbUY0V2xjdTBWQndIZ3Y4ck1PZTJnMlZVNzRwOU9hY1Vpd3VpVG4zVHltUHFnbUN2dXRSQ3BQWmE5dHIwaXFNbGpORmdPX3Y?oc=5",
+        "domain": "reuters",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261217T131608Z",
         "source": "GoogleNews"
       },
       {
@@ -121296,12 +121296,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Russia under new EU sanctions. The 22nd package of financial and trade sanctions was adopted. The cryptocurrency network associated with Ilan Shor, targeted",
-        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcUdRU1hQNFhZXzBJRkZnazBmTlNvYzMxb3dRdWM4VVBrQ01xejIzNENSVlFFYTJhYVh4WXZSTU9TV3ZqUlEzcmFVQW9YNThzWEV5ZXByREd3Q0NkYnFwSVhkNDlQZUtqTTRCVWpNVXRrckJjUE03Qm5jQWZMV05Bd3dCU2JOM1RZTUFnczF1Zk9fbF9KZk1ib1FxQ1BCTzJxNTBLYVBPWlVxSkFHdlRDUi1OSmZyYWw4bDktQ3NqMVpDNEdvaUdlcGZlSDRILTU0MENuTU1PV2s1a0ZKbnl5SXZibHF6cnBPaVlNZU1kTTNrWHM2ejc2ZVFxVjZwdWo2RzY2MA?oc=5",
-        "domain": "cotidianul.md",
+        "title": "UK sanctions four South Sudan officials for ‘atrocities’",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR01qRDg4cWFIWGVhOU9HVnNYdUd1bHZXWXdINE1LUWhNanhtTkRzMW1pT3YwNl9ZREQteEVjSm5DUF92V01ZVExfcFZ1Rnl5VEpXNndkVEJUYVRJdTI3SDZMU29HSW5rLUxSNk04VHZQS3ZGU2ZGbzVDRE9Bam9ZR1o1VnpFYVBwd0ZUcFc5MzNoZnRqbUZ0ZQ?oc=5",
+        "domain": "arabnews",
         "language": "",
         "tone": 0,
-        "seendate": "20261217T140121Z",
+        "seendate": "20261215T135132Z",
         "source": "GoogleNews"
       },
       {
@@ -121311,15 +121311,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20261217T143236Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "UK sanctions four South Sudan officials for ‘atrocities’",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR01qRDg4cWFIWGVhOU9HVnNYdUd1bHZXWXdINE1LUWhNanhtTkRzMW1pT3YwNl9ZREQteEVjSm5DUF92V01ZVExfcFZ1Rnl5VEpXNndkVEJUYVRJdTI3SDZMU29HSW5rLUxSNk04VHZQS3ZGU2ZGbzVDRE9Bam9ZR1o1VnpFYVBwd0ZUcFc5MzNoZnRqbUZ0ZQ?oc=5",
-        "domain": "arabnews",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261215T135132Z",
         "source": "GoogleNews"
       },
       {
@@ -121413,6 +121404,15 @@
         "source": "GoogleNews"
       },
       {
+        "title": "UK Sanctions Russian FSB Cyber Unit Over Energy Grid Attacks - Oj",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSS1ETGpsSTYzWUVsdjNFM2xuOEtQWW01eWI4dUI3V0FmMmNIQVQ4V1ZKSjZMeEJTamxHTTBIczdGb20takN6RGVhcXZPamR4NXY4X0EtNjVLNXpIMk9XZWpDZ1RWamdjTnY0ZWg2TUN6NVJjaGdLMi1tVnJvZHA1b19XRmlXc0dDalpWbnNpQzF0cUVfaThZOHNFV1l2aFg5?oc=5",
+        "domain": "odessajournal",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261214T100239Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "KuCoin Global Disagrees With EU Transaction Ban and Will Seek Its Review",
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVlBYOS1KYW8xaVhERkI0Q1VKandnZExOd3JPampLdjZ3dHhBMG5ITHdaY01pR1hFXzZTTHZIdW5fME5yQ3ZXWVg4S0ItRHoxbWlpaGNVeWFDQjd5eDQtU0tGeTVnVmVDV1R0VlJ0WDctS1c5b293TWpKM1lRRzhiaGZ3WlJqTXNrSmdQTTFKTk8xR2M3YVlkNkctVzBuSURlWUVUdUNsQjBEUlBRSWtJckw4VTdxT3liZ2VqZnVHVFJuLTA?oc=5",
         "domain": "prnewswirecanada",
@@ -121499,7 +121499,7 @@
         "domain": "eyeradio",
         "language": "",
         "tone": 0,
-        "seendate": "20261219T095329Z",
+        "seendate": "20261220T135620Z",
         "source": "GoogleNews"
       },
       {
@@ -121509,15 +121509,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20261214T182925Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "A Letter to Our Global KuCoin Community : Through Every Challenge, Our Commitment Remains",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQmU2b21kVU5JZjItRVpFVmg0WjhQTnd5UkRRckRyR2tIT1ExNUlpeU9sU3ZFNDZrREZRcGdVWlpucUFhLTNsVnE5eFZiT0pZNzF1TFZ6Y0Y4MFA3SjRpRmhjSTV0aTl4N0JEaVV5LTlpLXZOaV9xUUdDUVlvZEdTWk1SX1FDWjVkRFdELVcxN0ZFSGhBRFE4TTJVYk53ODI0YjVyY0Nmamdhc1dsYVNISzZscHFhVjZucDdXcjRkNkFWR1k?oc=5",
-        "domain": "kucoin",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261217T234300Z",
         "source": "GoogleNews"
       },
       {
@@ -121545,6 +121536,15 @@
         "language": "",
         "tone": 0,
         "seendate": "20261218T004632Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Russian billionaire Roman Abramovich's appeal over $7 billion Jersey asset freeze formally closed",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWFJtYVNOa3dkTWZrVDB1ajFNVndNVVg3T3AwOTItcjNoM3QxVWtJUWRZbWNhbWJfTV8xQmlrc3Y3d1d6aHE1YXdOYW1GaW9SQkRfdVFxc3dKRWdLM1Y2cXZtdm1QRW9UQTFVbWxROUxTT2FXTkdmSWdZRnZHR0ZPYnFqVUx5SXhMWjZtVXBoM0JsbHpqQkdQWkxDWjdpekhjV09pSHI1UENhUm0yVGJRY0YxV0c3emcwTk5MYkN5bkd3TlBBYXZMc05kNXpGMEM4WGJFeGp3?oc=5",
+        "domain": "billionaires.africa",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261214T235433Z",
         "source": "GoogleNews"
       },
       {
