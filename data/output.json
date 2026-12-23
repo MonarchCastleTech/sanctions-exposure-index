@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2026-12-23T05:54:07.385983+00:00",
+    "generated": "2026-12-23T13:39:36.566143+00:00",
     "mode": "partial",
     "sources": [
       "OFAC Sanctions List Service",
@@ -14,7 +14,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-23T05:52:20.600355+00:00",
+    "issued_at": "2026-12-23T13:37:50.353300+00:00",
     "horizon": "0-30 days",
     "classification": "sanctions-expansion-pressure-not-designation-probability",
     "score": 24.7,
@@ -360,17 +360,6 @@
       }
     ],
     "history": [
-      {
-        "timestamp": "2026-10-12T15:14:23.367529+00:00",
-        "score": 25.6,
-        "level": "BASELINE",
-        "components": {
-          "ofac_action_velocity": 37.6,
-          "sdn_delta_breadth": 0.0,
-          "official_posture_shift": 29.9,
-          "energy_market_dislocation": 24.9
-        }
-      },
       {
         "timestamp": "2026-10-13T00:34:56.095393+00:00",
         "score": 24.9,
@@ -2331,6 +2320,17 @@
       },
       {
         "timestamp": "2026-12-23T05:52:20.600355+00:00",
+        "score": 24.7,
+        "level": "BASELINE",
+        "components": {
+          "ofac_action_velocity": 48.0,
+          "sdn_delta_breadth": 0.0,
+          "official_posture_shift": 11.7,
+          "energy_market_dislocation": 24.9
+        }
+      },
+      {
+        "timestamp": "2026-12-23T13:37:50.353300+00:00",
         "score": 24.7,
         "level": "BASELINE",
         "components": {
@@ -121107,15 +121107,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "EU's 22nd sanctions package: key changes for businesses",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZW9YQlRwNVZVSk5QU1haeElVbXFJVk1fQVN0Q2g4WFlxMVVpOUYweEpELXRRNTJXdWVSaG5ja09LT1FpNTBGeXpzbDg4OWE3b0RaR1FZWTJyb2FGbDZfLTFCNmpwdXdORExHMXhPVUs5ajhLQ09sNVh2bjUxZ0lxbm9DV0NNQVZNRVh2dS1qQ3Y5UGtOVmtLaVNVZVE4Q2VRclBIb1JNX2pWbUtLNVExeGduLURwWFZhZHZjME5ISWVCcV83dzI5VG5fRUVyWG5B?oc=5",
-        "domain": "fieldfisher",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261221T210529Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "U.S. Escalates Sanctions With A Freeze On Russian Central Bank Assets",
         "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWXNZOXRhQ2l6eXVrQVNuNDRkU19EY1JlcHJMY1dOd3YzVnNXaTFaX180ckpzaDR2eVNuNG85cEpMX2dFZVE5aUNzNTJ2a09JR1UxdEszT0Q5bk5IT050VC1yaEpORGE0MlZYNmttbjZvLWlmbk56R0QxNGdXNTVvRnlaWFlWSnNIcDFRQUd2LXRJa3FMSVZGTy1rS3ZjTWhLelNxUnkzcFhrc08ycDRYZUhyQlZrMXVWV2pad0ltN2xrN01OVko3dUE1T0RtM2JFNFQ4?oc=5",
         "domain": "legal500",
@@ -121134,21 +121125,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "EU adopts 22nd package of sanctions against Russia",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM2JDZGJsNklSZmhVcjRheEppam9EVks5NmdnNTJsalUxTEZMOHRfT3dzZC1jRWlzdU1HcGo1NGlkZENHT2haMUhjME5xb1ZuSksya3pHeWRCSmFHRTVtWmFyY21OTkJWWVQ0dWtMZGlGWVFkak9DUUtzd1lXZWdZV3V4ZGN1MklSY25fTHZuMEM1Zw?oc=5",
-        "domain": "theeuropeansting",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261218T090742Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "EU sanctions Russian billionaire who helped fund Trump Jr.'s wedding",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM2VFLWt3bDZFaWR2RHNkRWZFajdFdFFZR1ZJVHctZ2NlSkxkLXhnazFiMDRRR2lZTG9wUEJtTkx1NC1CSkgwTXdvZTdVeERTYlhnQkR6RVFHNnFJTGw0WkhvbURBODIzTmt5Wmo0SVFNbDE3cnRPOWFyelo1TG5Ld1B0aU95UjBRbmozQk81Y0hQR0RvUVF0QS02VUR5MXduZ1A2VUFTd2paM2V6a19R0gG0AUFVX3lxTE1oRzQwN2Y2TkVUNXpfeW44eDNSLW5VM2NRdkZ4S1FJdHZ0NXJFUl9WdS1BUDNEOV83T0RvYTNhQ1Z4OFVKdUh2SnpNLTN5ZlRDa01TWFMxbUN0aGFTNWNIZVBYSENyaGNicUNMR1lvTm5RZFVGZVpCOTFGMDdmVWFsU2NnRENYSU5NMFA2aFN6V2dyNGlON2lHWHlfZ0dTYUthMmdYSzB6OVhmZzcwXzU4cXpfdA?oc=5",
         "domain": "upi",
         "language": "",
         "tone": 0,
         "seendate": "20261217T185059Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "EU adopts 22nd package of sanctions against Russia",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM2JDZGJsNklSZmhVcjRheEppam9EVks5NmdnNTJsalUxTEZMOHRfT3dzZC1jRWlzdU1HcGo1NGlkZENHT2haMUhjME5xb1ZuSksya3pHeWRCSmFHRTVtWmFyY21OTkJWWVQ0dWtMZGlGWVFkak9DUUtzd1lXZWdZV3V4ZGN1MklSY25fTHZuMEM1Zw?oc=5",
+        "domain": "theeuropeansting",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261218T090742Z",
         "source": "GoogleNews"
       },
       {
@@ -121188,6 +121179,15 @@
         "source": "GoogleNews"
       },
       {
+        "title": "KuCoin Global to challenge EU transaction ban over Russia sanctions, urges affected users to withdraw funds",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeHFRcGE1TW0zNTNLM1JTT290MzczVUtwbmc1ckpqenJTTEx2cXdaVHFoNllHRzdZa2hnajU0QU85Q2RlaDc1amtMaGVuRi1VSXZWcE5GcVZYSHpNaFVpT3lZMm1VVnR4RElqRmU0SkVVWFdQa3dCd2k2Mk1GYmpMN1I2RERmZGthSWcteW14Qm5HTUsyWHZOLW5PRmZYZTVkZ2dmcUl1QVRuZElZdVNBc202aFVHc2ktQ1o5QnBKUTBxZXZWd0RLcjZYblQwZVV1TGRQOGpHM0pVbW5j?oc=5",
+        "domain": "theblock",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261217T151700Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "OKX to freeze transfers from KuCoin for EU users following sanctions",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43S2x2YWE3WWRYandLcDFKSkk5UEFTT04zYUFIbGdxZU9MeWlmQXVhS3Y0UjdvMDFxazloTldzQ0t4UVo4ZDlLeHdDZjR6d0tiSXdBV3psY1Z3YTk2TW5WX3NRYXdwZm8tMWNjRngzQQ?oc=5",
         "domain": "cryptonews",
@@ -121197,12 +121197,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "U.K. removes Syriatel from sanctions list, lifts asset freeze",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE41UUFxTWFvYW44R1hzN1VJWDF0NUdJMDVZenVXdER3N0VqWV94Vk5zMFkwQktGTnJGNGxmNC1YbmpXT2d3X3RtQ1AyNHc?oc=5",
-        "domain": "news.google.com",
+        "title": "EU Targets KuCoin and Kyrgyz Crypto in Russia Sanctions",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN3JTcnYyaGVsLVJGeldyZ2h4NFFiTjFZbWs2YkRsRGRxVmE2MThiU0RNOWZYdWxhWWlOZGZoTk5UZjlBSTRfNXVkR05TM2d6MWJPNHhDdzZsem1NWDEwUDVwZHg1ano0eExqWDRpQTZsZ095aER1aW4wUVJNZzhHU0pseHBFUFFZS1dhSUU3NXdhSFNKWUFwYw?oc=5",
+        "domain": "thedefiant",
         "language": "",
         "tone": 0,
-        "seendate": "20261222T203907Z",
+        "seendate": "20261217T131429Z",
         "source": "GoogleNews"
       },
       {
@@ -121215,12 +121215,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "E.U. sanctions Umar Kremlev, boxing chief tied to Trump Jr. wedding",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4ybklMSEc0UHN2bFFMem91UjVGRGxhVGViSjdfSGFjdW1oTWJyby1Ka2Y0ZWx5Z3VDZ2VPSzlJQXlBRlRyY0FhNUZDTTgwNk03V3hXUDI2Yy10c2tPdGx3blY5MEViMEZKZnBKRTJPVjMtVUZBeXpnUy1KUQ?oc=5",
-        "domain": "qz.com",
+        "title": "Sanctions Compliance In The Digital Assets Age",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWGhMMzhiZVpFQkVQR0lpUFk4YnRETGFqb3g3WDRtdEZtMUpmSmRtMk5GOTRpTTJVTFpmbG5GUTZ6S0RPaHZOckl2c3ZVQVpGTFRkeURkblF6Y3NPc2lIeGF1Q0dqRmRleGlMQy1oQkFZZFRaX09seVYwd2R0dmhYeEVQNHY0ei1kRXU5eWNhS0l3NDdEbTlpenRZc1J1QmJSS0p6Uw?oc=5",
+        "domain": "legal500",
         "language": "",
         "tone": 0,
-        "seendate": "20261218T094500Z",
+        "seendate": "20261218T201459Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "U.K. removes Syriatel from sanctions list, lifts asset freeze",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE41UUFxTWFvYW44R1hzN1VJWDF0NUdJMDVZenVXdER3N0VqWV94Vk5zMFkwQktGTnJGNGxmNC1YbmpXT2d3X3RtQ1AyNHc?oc=5",
+        "domain": "news.google.com",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261222T203907Z",
         "source": "GoogleNews"
       },
       {
@@ -121242,12 +121251,39 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Poland’s Nawrocki Vetoes Russia Sanctions Bill Over Free Speech",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjM5enpwTUdMdGNCR1lMTkk1UWphTkFkYUF2TmRQcFhDMVpPTUdUcV85cVoydXF5MzlPVFExVFVLaXY2VWF6UW1qWnRwWnNaZm83N0RXNTJUNGZvdGRjcUpFbjhvVTE2NW1zQThlcG9DNHZ3bjBnbzBZMkdjbjl6R2hmVkVleS1WRlFsdVBYd0d5ZXd0bDFERlkxRFRxbGpMZlJMQ244aUxNQWxzanRHZU8xLWZ5djVzTVJF?oc=5",
+        "domain": "clashreport",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261223T061900Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "E.U. sanctions Umar Kremlev, boxing chief tied to Trump Jr. wedding",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4ybklMSEc0UHN2bFFMem91UjVGRGxhVGViSjdfSGFjdW1oTWJyby1Ka2Y0ZWx5Z3VDZ2VPSzlJQXlBRlRyY0FhNUZDTTgwNk03V3hXUDI2Yy10c2tPdGx3blY5MEViMEZKZnBKRTJPVjMtVUZBeXpnUy1KUQ?oc=5",
+        "domain": "qz.com",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261218T094500Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "KuCoin Global Rejects EU Sanctions Inclusion and Vows Legal Challenge Over Transaction Ban",
         "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWU1HUEVDTjcwTWhHY2Z0NUJXWmdJTmpLM21LT3FpNl8xRDhZTmtTQjd5SmVNUjBTNFlfbjBPMEpXeVBZSk91WVFlS0ZsMDhQQUNMOWI5dDlLQnpvQ0JnNlVHejlwQkNKRXdCeDRiQ1NuTHZ4alUyV282SjlzaVBDeHlDZW8xRlA5SUtVdDRNdGhjaG9vZkM2aExZUmtNQjRpbWhBaHdwRkw?oc=5",
         "domain": "ffnews",
         "language": "",
         "tone": 0,
         "seendate": "20261222T215834Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Binance restricts KuCoin transactions following EU sanctions",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQak1NWW05RDJESVltYThvMkpjOUFVWk1NMnlXNXdqZHR5VEZaR0dIV3dvNF9malZ0blpqdWFFQmtDc3I3YWliNDNXM3ZKbndkUzk0ZFRZLUwtYzlVZHE2dTlNX3hwUUp4R25wRE16YWtIazBmejA0bDdFZFJ0RmhOcVBVTlcwc2Q5NmN2N1RHZlNCTi11RlJkZVNFWUdtNHkySGFvaWVSTDJGTDR3UXQzUWRBRERWMWd2YjdBc2VMOTlKZw?oc=5",
+        "domain": "tradingview",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261218T220548Z",
         "source": "GoogleNews"
       },
       {
@@ -121296,21 +121332,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "European Union's 22nd Sanctions Package Expands Reach: Hyperliquid Blocks Wallets That Transacted With KuCoin",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05bFliMWk1d0dMbWt0SWhLQXFhQ0pIeFF2ZFMtZjV1dUh5cTBWbTh5UmlOU1pJMVlzQ3ZVRmxGMzNuTWtHdnNwQlBuS3d2SkxnN1d0QW45TW44ZmhKRk1KRVZGNWhxYjRpd0dFeWRvcURwNjRyVVE?oc=5",
-        "domain": "biggofinance",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261220T040500Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "KuCoin bars EU users under Russia sanctions, sets Jan. 7 deadline",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOGNWc3lPTTNnY0FSR3dFNDVLXzZOeWJOdHFfOFBiQmsxbjFVUERXdFk2ellrZFgxTGZwbjJpall1N1h2bGYtcy1RQnZiTVZRa0NtYVJDTXl1NXZZZHNNRmZZXzNsa2NkTDhtUmpkeDdybl9mLTdLVm5ORl9Ga0c2U1k4b2pybkRuTkhjcHJqckZtdHVRRk55NzUzQlc3WDI3M1V4cTdNcFhfVXBacl9ISVNHcEtncmktLVU5TFk3ekRTZkVGVmc?oc=5",
         "domain": "mlq.ai",
         "language": "",
         "tone": 0,
         "seendate": "20261217T132454Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "European Union's 22nd Sanctions Package Expands Reach: Hyperliquid Blocks Wallets That Transacted With KuCoin",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05bFliMWk1d0dMbWt0SWhLQXFhQ0pIeFF2ZFMtZjV1dUh5cTBWbTh5UmlOU1pJMVlzQ3ZVRmxGMzNuTWtHdnNwQlBuS3d2SkxnN1d0QW45TW44ZmhKRk1KRVZGNWhxYjRpd0dFeWRvcURwNjRyVVE?oc=5",
+        "domain": "biggofinance",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261220T040500Z",
         "source": "GoogleNews"
       },
       {
@@ -121329,15 +121365,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20261222T190301Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Oyet’s SPLM-IO faction slams UK sanctions, accuses London of sparing Kiir",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeU9nVkpaLTJLSzhDYUN3bldwUXFVd3FmQk9Va04zSlg3X0JrSWdjazY4MzVfMVVfV0tDOExDY1hFNmo3TXJLWjEtcUJTQnZ3QkozTWFQVWd0N0lZSkNad0ZWS2J5TDU0MjUzN3hOREp5YlNCczJiOWdseEI2aVN5SGJ5Z3VZVnc3eXRXX3NoSGEtNE9DdEpvTTcxWUJHMHlU?oc=5",
-        "domain": "sudanspost",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261216T125748Z",
         "source": "GoogleNews"
       },
       {
@@ -121368,6 +121395,15 @@
         "source": "GoogleNews"
       },
       {
+        "title": "EU sanctions Umar Kremlev, who helped fund Trump Jr.’s wedding, Reuters reports",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsZ2RPRXBiUS1tN014anJfQm5LUkc2bnF2SGNJazdvY1FJeVpsbzd0cUxZU1RHUTFQemlMZVczWlMyWEt0NjRtcjR2VHJrQlNSbHc?oc=5",
+        "domain": "digg",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261217T181011Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "UK implements expanded sanctions on Libyan oil smugglers",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaE5PS0JDRWtMcGItWjAxOU80ckJUMVduOTVTWUt4NXR4Y1U4bFlPS05wM0ZpMWpqZlJKTFNDb1lIV2NoVGo2X0JUVGtobDYwWS12QWQ2QmN5elUwT240bGpLRHVHQk5ObE0wTkJKa0p3OEVmdGFiV1FhN0hjUzh0OTJtRklwb1I0MTJv?oc=5",
         "domain": "thelibyaobserver",
@@ -121395,12 +121431,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Rwanda hits back at EU sanctions on mining minister",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNm85RFdpU0Rua2JVbnlNM0NvX2hpMmFPUHM2Y3ZfRlBOZXJnTmRHSjdSVDVVSGxxQm9GODBNSzdXZUJ1M3lSeVRqdkxMd0Vidnk1NGNMV3MtMVE1UmFpc3FJYlpxWjNHbFlJVU5kNGpsY2lESVhRZThXZHM2dlJaZnJob3RfbFNpWlVHWVNLSFdwMVRBS1NBSUw1N25RZw?oc=5",
-        "domain": "bignewsnetwork.com",
+        "title": "EU court upholds original sanctions against Fridman. Why is he still one of the owners of Ukraine’s Kyivstar?",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOem1sZklDYXJLWXJPUnF5WHpQRFlyRGRKTnpCMG5LVWtmYTNZclhCRko2bmNlTnZuUTAxQVd3U251S0N6cTFtRmlDWktzM3VZS2hDNkhKZWNGSEp4a0VnZk9zNmJHVFh5a0MxbjZQdlpmUE5lWi1CRFZjTlE0a2lpNjhDYzNIWWhacUtEVDRkVzZKY0EwU0ZQVm5jVzlMaTR5bk1UbGhlMDJ5U0hWQ2lidkxGLWQzS29EMWFEdHU1Vm5SaEl2eUVBUw?oc=5",
+        "domain": "universul.net",
         "language": "",
         "tone": 0,
-        "seendate": "20261216T093200Z",
+        "seendate": "20261218T193243Z",
         "source": "GoogleNews"
       },
       {
@@ -121449,48 +121485,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "​Nigeria Sanctions 7 Individuals, 4 Companies Over Terror Financing Linked to Ansaru, IPOB, and ISWAP",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUF9CSTFmMm1vRjJNYnpFYURSZUxsOWtQMjlSY2lyZFJpd0FKV3hkeUR3aHJLekZsWHM1U2F4RXYzWHFYXzR6NXU2RlpIQVB4X3J3TWhxRzBDdG51d3d3amdjQmpzb0dLQW55N1RZXzBCLS1XWFh5Yk15Mkwyalh3ZXRBYWVGTHlfWnVaLUxrRXVjMWtjVGExM2NEUHlPbE4xcHNMMnY1N21rRlBnQy1qcU1JSGlqRktNLWw0YkprMkNlUDFvLVHSAcsBQVVfeXFMTzE0SUg0NjFtc0NDWnR1X2l1eU1EZjlCQUJOREU0dEVMYm1jdmRNWjN4ckppYWZpR3kyOUg5TW82Q09vSHd3d0o2ajJzc3JCOFBjTnBsVXBycU10Sno4dnJhemxlejJDb1ZCZzNSNU9peFlnRDhYdzlrMXBmQ3NZZFlGR1dhR0VvaTlkUEZiZGZiSDYxWndzTmlFMkdIZnkyY2RlM292T01KVFE3bjRoYUhNRzZRbDN4a25QQVZDcmxJOW1zT0xtRjZRTXc?oc=5",
-        "domain": "starconnectmedia",
+        "title": "KuCoin Says It Left Russia, Yet the EU Banned It Anyway",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53eElUU3VJZWdTQklOSUc2cFFaLUdrWklFal9KODJFR1Q0dXEtVWZGa1ZJaV9scGU0N05RTGV0NU5jaDNoa1R0MElCNE1ZMlZDQVhFa01sQ2plUXcyYzZBT0dtRTdsbkUwSFh5NDRrdw?oc=5",
+        "domain": "altcoinbuzz",
         "language": "",
         "tone": 0,
-        "seendate": "20261222T202040Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Binance Blocks Transactions With KuCoin Under New EU Sanctions",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV0tFY1VEQnlWQmtEX05hZ0kySTVVZTZjSThsTHFpSmV2Z051al9WT2pvUFJTc0U5UU1fdU9LaFJIbnZRYk5xYl9qcDQ1UjVUbTZSeHI5YXVUNVF0TTRYZnAxbUw0dEw3LWJOZ3B1d1dRVXNfdlhONVBvSHpMdFotZ2JRa2t2UzFIdEpiS1F1RFQwdjFH?oc=5",
-        "domain": "cryptoeconomy",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261218T200549Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "FG Targets Terror Money Trail, Blacklists Seven Individuals, Four Companies",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY3F0TC1fYkp2Q3pOYTRBRHNGUlVBaUg1c3VCTzJNMGxWcXdEZ1ZLVVl5MFpTM3pfXzBDNERwWWVkb0RGcTZMUnFVdnU3UnVmV0UtYWU2dC0xWHpxNV9CODJLNlY4cUdEblpwbXAtU09BNVNxR2RyQ3pMd1JqUkR4TjVtQ1RWVnQtZWtzTUJ1LUVqS0ViOHpYUXpKNF9uYTJIWkQw?oc=5",
-        "domain": "newsmakers",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261222T220207Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "FG Names 11 Suspected Terrorism Financiers, Orders Asset Freeze",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS0xqT2lZbGdMRThfLWdaYmNOUW13QjBuRlB6TVR2TVRKenduUjFHbmtxbjF6ZVVxTWEwZVd5TWlVcndLeWtWRjRBN0pycTVjWnRQZEJUUUVlSG51bi0wMkxHZkJCNHNfWWM5ME9kMzNrdXVVd3VJVzFRX29KY196c0FvV2Zuall3QXVURXdHdw?oc=5",
-        "domain": "dailyreportnigeria",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261223T035442Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "IHC Disposes of Petition Challenging Freeze on JUI-F Senator’s Son’s Bank Account",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQmFRSVh0Ym9SQzA1WF9mWEx3dGtmUEJmWlZTZGRmVlhIcTJtREN1U1ZINTFLYmpJQzJ2cmZqLTJOX050SjNXOVl1em8tUlpBMVhwWHpsXzVfZkVGSFhNUHd0cVhPb0J2VkZKWlRvM3dtQUxGVzduckNkTUlWVUY5N3BfYVZwV2hiR2xaVW5BT0Z0Z1E5NzJaNi12N1Q?oc=5",
-        "domain": "urdupoint",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261221T125132Z",
+        "seendate": "20261221T041540Z",
         "source": "GoogleNews"
       }
     ]
