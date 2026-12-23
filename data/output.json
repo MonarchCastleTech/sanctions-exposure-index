@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2026-12-22T23:00:28.879468+00:00",
+    "generated": "2026-12-23T05:54:07.385983+00:00",
     "mode": "partial",
     "sources": [
       "OFAC Sanctions List Service",
@@ -14,11 +14,11 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-22T22:58:42.590106+00:00",
+    "issued_at": "2026-12-23T05:52:20.600355+00:00",
     "horizon": "0-30 days",
     "classification": "sanctions-expansion-pressure-not-designation-probability",
-    "score": 36.5,
-    "level": "WATCH",
+    "score": 24.7,
+    "level": "BASELINE",
     "confidence": "HIGH",
     "confidence_score": 91.0,
     "components": [
@@ -26,16 +26,15 @@
         "id": "ofac_action_velocity",
         "label": "OFAC action velocity",
         "available": true,
-        "score": 84.7,
+        "score": 48.0,
         "releases_considered": 99,
-        "current_7d_designation_releases": 7,
-        "current_7d_all_releases": 7,
+        "current_7d_designation_releases": 4,
+        "current_7d_all_releases": 4,
         "prior_7d_designation_releases": 5,
         "baseline_weeks": 12,
-        "baseline_weekly_median": 3.5,
-        "anomaly_z": 1.57,
+        "baseline_weekly_median": 4.0,
+        "anomaly_z": 0.0,
         "themes": [
-          "counter_narcotics",
           "counter_terrorism",
           "cuba",
           "iran",
@@ -125,56 +124,6 @@
               "cuba",
               "iran",
               "russia"
-            ],
-            "designation_signal": true
-          },
-          {
-            "title": "Treasury Sanctions Corruption-Fueled Bahamian Drug Trafficking Network Threatening the United States",
-            "url": "https://home.treasury.gov/news/press-releases/sb0716/",
-            "action_title": "Counter Narcotics Designations; Counter Narcotics and North Korea Designations Removals",
-            "action_url": "https://ofac.treasury.gov/recent-actions/20261216",
-            "date": "2026-12-16",
-            "source": "OFAC/Treasury",
-            "posture_terms": [
-              "sanctions"
-            ],
-            "relief_terms": [
-              "removal"
-            ],
-            "themes": [
-              "counter_narcotics"
-            ],
-            "designation_signal": true
-          },
-          {
-            "title": "CHART - South American Cocaine Transit Routes through the Caribbean into the United States - December 2026",
-            "url": "https://ofac.treasury.gov/media/937421/download?inline",
-            "action_title": "Counter Narcotics Designations; Counter Narcotics and North Korea Designations Removals",
-            "action_url": "https://ofac.treasury.gov/recent-actions/20261216",
-            "date": "2026-12-16",
-            "source": "OFAC/Treasury",
-            "posture_terms": [],
-            "relief_terms": [
-              "removal"
-            ],
-            "themes": [
-              "counter_narcotics"
-            ],
-            "designation_signal": true
-          },
-          {
-            "title": "CHART - Bahamian Drug Trafficking and Corruption Network - December 2026",
-            "url": "https://ofac.treasury.gov/media/937426/download?inline",
-            "action_title": "Counter Narcotics Designations; Counter Narcotics and North Korea Designations Removals",
-            "action_url": "https://ofac.treasury.gov/recent-actions/20261216",
-            "date": "2026-12-16",
-            "source": "OFAC/Treasury",
-            "posture_terms": [],
-            "relief_terms": [
-              "removal"
-            ],
-            "themes": [
-              "counter_narcotics"
             ],
             "designation_signal": true
           }
@@ -269,13 +218,13 @@
         "id": "official_posture_shift",
         "label": "Official coercive-language shift",
         "available": true,
-        "score": 7.7,
-        "current_7d_releases": 7,
-        "current_weighted_term_rate": 1.071,
-        "baseline_weeks": 11,
-        "anomaly_z": -0.63,
-        "matched_release_count": 3,
-        "relief_release_count": 7,
+        "score": 11.7,
+        "current_7d_releases": 4,
+        "current_weighted_term_rate": 1.625,
+        "baseline_weeks": 12,
+        "anomaly_z": -0.29,
+        "matched_release_count": 2,
+        "relief_release_count": 4,
         "evidence": [
           {
             "title": "Further Sanctions on the Cuban Regime's Financial Facilitators and Economic Enablers",
@@ -320,24 +269,6 @@
               "cuba",
               "iran",
               "russia"
-            ],
-            "designation_signal": true
-          },
-          {
-            "title": "Treasury Sanctions Corruption-Fueled Bahamian Drug Trafficking Network Threatening the United States",
-            "url": "https://home.treasury.gov/news/press-releases/sb0716/",
-            "action_title": "Counter Narcotics Designations; Counter Narcotics and North Korea Designations Removals",
-            "action_url": "https://ofac.treasury.gov/recent-actions/20261216",
-            "date": "2026-12-16",
-            "source": "OFAC/Treasury",
-            "posture_terms": [
-              "sanctions"
-            ],
-            "relief_terms": [
-              "removal"
-            ],
-            "themes": [
-              "counter_narcotics"
             ],
             "designation_signal": true
           }
@@ -423,23 +354,12 @@
       {
         "id": "ofac_action_velocity",
         "title": "OFAC action velocity",
-        "score": 84.7,
-        "level": "SEVERE",
+        "score": 48.0,
+        "level": "WATCH",
         "why": "Official designation-linked releases are elevated against prior weekly activity."
       }
     ],
     "history": [
-      {
-        "timestamp": "2026-10-12T05:49:34.674172+00:00",
-        "score": 25.6,
-        "level": "BASELINE",
-        "components": {
-          "ofac_action_velocity": 37.6,
-          "sdn_delta_breadth": 0.0,
-          "official_posture_shift": 29.9,
-          "energy_market_dislocation": 24.9
-        }
-      },
       {
         "timestamp": "2026-10-12T15:14:23.367529+00:00",
         "score": 25.6,
@@ -2408,6 +2328,17 @@
           "official_posture_shift": 7.7,
           "energy_market_dislocation": 24.9
         }
+      },
+      {
+        "timestamp": "2026-12-23T05:52:20.600355+00:00",
+        "score": 24.7,
+        "level": "BASELINE",
+        "components": {
+          "ofac_action_velocity": 48.0,
+          "sdn_delta_breadth": 0.0,
+          "official_posture_shift": 11.7,
+          "energy_market_dislocation": 24.9
+        }
       }
     ],
     "data_health": {
@@ -2474,8 +2405,8 @@
   "stats": [
     {
       "label": "Expansion Pressure",
-      "value": "36.5/100",
-      "delta": "WATCH"
+      "value": "24.7/100",
+      "delta": "BASELINE"
     },
     {
       "label": "Official SDN Entries",
@@ -121140,15 +121071,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Russia Sanctions Tracker - UK (2026)",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNUVNb2dqYjJHZXRhWk1aTTBRZmpKelI0b1lFQmhvRlVKbVlBT0xSYVN5OUw3bWZURG1kSXRnckhZRThrR1QwNC1YME5YalpYenhLUWFhd3p4OUkyVjVFcWRlMUVmTVhqT2FhN1M2Q040QmlPNXoyRGdYUjBlS3RXcjdlSFlMM1hyeXFOSmFB?oc=5",
-        "domain": "ashurstperkinscoie",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261217T080000Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Key Takeaways from the EU’s 22nd Sanctions Package against Russia",
         "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOWlvOFRyeDV1R2oxb3o3NUkyRlltTHpUSkp1eE1xOU9zLUdHVGlXWUJ0YkVKSm5TaVQ0Sm5uNnZTZk1fVXJLcWdUQ0RnYkdkWU1keVBvaG9pRU1ucUhQSlBUbUZqUnhvaHJEUENGckpZZnZkdXppSi1hN0FhTVljTVplRTNsZVlzcmZFd19SMHRBOGM1cnRKMHZwcFBTUXNfOHBqUEV5d3Q3TS16dXVoTnVwN3o2QXBmVW51dDR0N0p4aUo1dFY1MGdweGRCUHFNNjUtNFJvMHY0Zw?oc=5",
         "domain": "freshfields",
@@ -121158,12 +121080,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "News US sanctions can catch freight forwarders – even after screening",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLV9lUWM2ZEdTLTBTbEwtYW40LWY2dTVQbDc3U05kaXdyY0g0SEZJZzVsRjZCaGVnUDhLSDlINTk4VjczMzNTcDFtNnZNRXZZVko3a2h5N25udXdMRUdZNW12d1lGQ1hrOFp5ZEM1M0t1elBUdEJPM0ltR29lcVhzcXV2V3Z6SjdkRkRXU2lwWXA?oc=5",
-        "domain": "theloadstar",
+        "title": "Russia Sanctions Tracker - UK (2026)",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNUVNb2dqYjJHZXRhWk1aTTBRZmpKelI0b1lFQmhvRlVKbVlBT0xSYVN5OUw3bWZURG1kSXRnckhZRThrR1QwNC1YME5YalpYenhLUWFhd3p4OUkyVjVFcWRlMUVmTVhqT2FhN1M2Q040QmlPNXoyRGdYUjBlS3RXcjdlSFlMM1hyeXFOSmFB?oc=5",
+        "domain": "ashurstperkinscoie",
         "language": "",
         "tone": 0,
-        "seendate": "20261217T112113Z",
+        "seendate": "20261217T080000Z",
         "source": "GoogleNews"
       },
       {
@@ -121203,12 +121125,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "EU sanctions Russian billionaire who helped fund Trump Jr.'s wedding",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM2VFLWt3bDZFaWR2RHNkRWZFajdFdFFZR1ZJVHctZ2NlSkxkLXhnazFiMDRRR2lZTG9wUEJtTkx1NC1CSkgwTXdvZTdVeERTYlhnQkR6RVFHNnFJTGw0WkhvbURBODIzTmt5Wmo0SVFNbDE3cnRPOWFyelo1TG5Ld1B0aU95UjBRbmozQk81Y0hQR0RvUVF0QS02VUR5MXduZ1A2VUFTd2paM2V6a19R0gG0AUFVX3lxTE1oRzQwN2Y2TkVUNXpfeW44eDNSLW5VM2NRdkZ4S1FJdHZ0NXJFUl9WdS1BUDNEOV83T0RvYTNhQ1Z4OFVKdUh2SnpNLTN5ZlRDa01TWFMxbUN0aGFTNWNIZVBYSENyaGNicUNMR1lvTm5RZFVGZVpCOTFGMDdmVWFsU2NnRENYSU5NMFA2aFN6V2dyNGlON2lHWHlfZ0dTYUthMmdYSzB6OVhmZzcwXzU4cXpfdA?oc=5",
-        "domain": "upi",
+        "title": "EU sanctions Russian businessman who helped fund Trump Jr's Bahamas wedding",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWloxM2VlUm9YWkg0NlJtemVVampsZ3ZibVFKU0psU0NfZ2NPQk1NZnZ2cWN5WGdScmRadGg2YjVSSGZJcHpTN0VvUmxBNWFvOWhRSGdleTdRdmdaQVZubC1hWDN2RFlWV010eXZ5NmFub0JXWUNQWm1sbUY0V2xjdTBWQndIZ3Y4ck1PZTJnMlZVNzRwOU9hY1Vpd3VpVG4zVHltUHFnbUN2dXRSQ3BQWmE5dHIwaXFNbGpORmdPX3Y?oc=5",
+        "domain": "reuters",
         "language": "",
         "tone": 0,
-        "seendate": "20261217T185059Z",
+        "seendate": "20261217T131608Z",
         "source": "GoogleNews"
       },
       {
@@ -121221,21 +121143,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "EU sanctions Russian businessman who helped fund Trump Jr's Bahamas wedding",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWloxM2VlUm9YWkg0NlJtemVVampsZ3ZibVFKU0psU0NfZ2NPQk1NZnZ2cWN5WGdScmRadGg2YjVSSGZJcHpTN0VvUmxBNWFvOWhRSGdleTdRdmdaQVZubC1hWDN2RFlWV010eXZ5NmFub0JXWUNQWm1sbUY0V2xjdTBWQndIZ3Y4ck1PZTJnMlZVNzRwOU9hY1Vpd3VpVG4zVHltUHFnbUN2dXRSQ3BQWmE5dHIwaXFNbGpORmdPX3Y?oc=5",
-        "domain": "reuters",
+        "title": "EU sanctions Russian billionaire who helped fund Trump Jr.'s wedding",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM2VFLWt3bDZFaWR2RHNkRWZFajdFdFFZR1ZJVHctZ2NlSkxkLXhnazFiMDRRR2lZTG9wUEJtTkx1NC1CSkgwTXdvZTdVeERTYlhnQkR6RVFHNnFJTGw0WkhvbURBODIzTmt5Wmo0SVFNbDE3cnRPOWFyelo1TG5Ld1B0aU95UjBRbmozQk81Y0hQR0RvUVF0QS02VUR5MXduZ1A2VUFTd2paM2V6a19R0gG0AUFVX3lxTE1oRzQwN2Y2TkVUNXpfeW44eDNSLW5VM2NRdkZ4S1FJdHZ0NXJFUl9WdS1BUDNEOV83T0RvYTNhQ1Z4OFVKdUh2SnpNLTN5ZlRDa01TWFMxbUN0aGFTNWNIZVBYSENyaGNicUNMR1lvTm5RZFVGZVpCOTFGMDdmVWFsU2NnRENYSU5NMFA2aFN6V2dyNGlON2lHWHlfZ0dTYUthMmdYSzB6OVhmZzcwXzU4cXpfdA?oc=5",
+        "domain": "upi",
         "language": "",
         "tone": 0,
-        "seendate": "20261217T131608Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "EU Adopts 22nd Russia Sanctions Package, Extends Economic Sanctions to 36 Months and Targets Crypto, Shadow Fleet and Banks",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkWlhrM1RGcksyajJmdTNfaDdxTmp3RnRVaVp6QnlDZjdzR3NZMmJBTVgyNlZxMk1WWUxuN29XUWstYWp1UlRNbDgtUnJLaFVzUXotdXcxTFFMSWt5NG5IR1NmSE91RklOV0E2bmRJNFliLXc?oc=5",
-        "domain": "avi-go",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261217T205048Z",
+        "seendate": "20261217T185059Z",
         "source": "GoogleNews"
       },
       {
@@ -121254,6 +121167,15 @@
         "language": "",
         "tone": 0,
         "seendate": "20261217T113807Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "EU Adopts 22nd Russia Sanctions Package, Extends Economic Sanctions to 36 Months and Targets Crypto, Shadow Fleet and Banks",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkWlhrM1RGcksyajJmdTNfaDdxTmp3RnRVaVp6QnlDZjdzR3NZMmJBTVgyNlZxMk1WWUxuN29XUWstYWp1UlRNbDgtUnJLaFVzUXotdXcxTFFMSWt5NG5IR1NmSE91RklOV0E2bmRJNFliLXc?oc=5",
+        "domain": "avi-go",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261217T205048Z",
         "source": "GoogleNews"
       },
       {
@@ -121311,15 +121233,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "EU Sanctions Russian Businessman Umar Kremlev, Freezes Assets and Imposes Travel Ban: who 10 outlets blamed",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQejRYVDRFQm5aeG5YR3lSTjRPd25PQ3R4aXhhWDJHNXpYVWxfSHQ5dm4xMDR1ZEFFYzE4anlkSW14X1F5M3BGbldEczFpT2pFc2ZuUXAwRkxhbzc1a1RUSm55YVQ2eE1yaGd4ZF9EMmozSHBwcmZVZFAxNW9fXzNockdhdlFnQXp1NlRlT0E5OG9sdmlmNFpfRE9nMXdNX3Z1QUZPeHdYcEdKcnNFUHlvLUZRREFvY2s5ZGZ6ZTlVLVVLRHNyWUhobV92UmsxRV83NkFkU0lSTFJ1b0Y0MkFkZ3Q0RF9wR3p6?oc=5",
-        "domain": "newscord",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261217T203304Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "KuCoin Global to fight EU transaction ban in new Russia sanctions package",
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMDhOQVRiYVdpX2NoZ1Fob2Q0MXc4N3hOMzVGVi1CTkdBdUE4ejNpUEJSOWhMaUI0azVoaXF3alBHaF9TSEJXdG1HOGkyNGZySW5SbGc3bGpYWEJGbnhyYUFhWDcyWkVBZ0JyV05LLVluRFJUenoxV2Q0eEZWdEhkdGxmanVsaThscEVsX1RKQy16b1BkY0hlSGFaVzNYMmhqTEFZZDBjSkdoLWNkNkNnM1RhRFpNMDR6MTJNZHFCSHppLWxBaXVDS25B?oc=5",
         "domain": "tradingview",
@@ -121338,15 +121251,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "KuCoin Scraps Staff Year-End Bonuses, Cuts Executive Pay 30% After EU Russia Sanctions",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRTVFmNXF1bWxxMWw2UDVWZWE0ZkN4RjRnejA5dFRYQWR6Sm9CT0d1dXVxQi1GZERtUFh6cnBWOXlLa3c4QU84WjVXZkdOQk9RcWdGQw?oc=5",
-        "domain": "bloomingbit",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261221T114639Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Polish president vetoes sanctions bill over state powers to restrict businesses and their assets",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX3NyZzdOYlRMY09YOTRNdjRsMVAwUlV3dmtYcjNXTTFZUl9fUWRVWS1qVGVrMVdiNzZoZUM5UzFnTnJlT2JNMWF1bWF2bHBDTm9IWGl3VUw5cVJ6UkJqQm9YcC1kS3o4RXZYTlNYZTVJeHdBNmNzbXNPZXhMcklaTjhyaUNpajg?oc=5",
         "domain": "ceomagazyn",
@@ -121356,12 +121260,39 @@
         "source": "GoogleNews"
       },
       {
+        "title": "KuCoin Scraps Staff Year-End Bonuses, Cuts Executive Pay 30% After EU Russia Sanctions",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRTVFmNXF1bWxxMWw2UDVWZWE0ZkN4RjRnejA5dFRYQWR6Sm9CT0d1dXVxQi1GZERtUFh6cnBWOXlLa3c4QU84WjVXZkdOQk9RcWdGQw?oc=5",
+        "domain": "bloomingbit",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261221T114639Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Frozen Banana Market 2026: Top Suppliers & Trends",
         "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ydnhfdUk0ZXYyTi1OVU41Qzc5cURLdnFibWxEVGIwMDl1c196QnpiVHJ6UW1jbEw5dmkzSk1Oekd6eDNBRGtFRlplNU9XUk9BSEcxV0E5cGc4dmVlYXFjMUtB?oc=5",
         "domain": "tridge",
         "language": "",
         "tone": 0,
         "seendate": "20261219T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Binance and Bybit block KuCoin transactions after EU’s 22nd Russia sanctions package",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LcGJGMktKSkVFMUhjRVpLNS1RSzhYY09PZVJEZkhUYXBxRHF0VFo0N2pDOFB4WVQ2bGFOUFNBSWZMQmotbkl1SW1WYWppc2YwQmtyQVRKbw?oc=5",
+        "domain": "cryptonews.net",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261220T042827Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "KuCoin challenges EU ban, sets January 7 withdrawal deadline",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3X1JiWmNUOGVJT2NvS0xTaXJ3bkpsb0pqdC1aNmgxYzJ3LWMxdkJ3LTdjanJqTWhuc0FPTHZhbjdPb1NjZnNpQTRTbFRXYlE0T1EyYzVzYjVfV1FSWHZDZFZJb2ZiWEFEVUpaSkZRT2h1QQ?oc=5",
+        "domain": "cryptonews",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261217T160449Z",
         "source": "GoogleNews"
       },
       {
@@ -121410,6 +121341,15 @@
         "source": "GoogleNews"
       },
       {
+        "title": "High Court asset freeze highlights FCA crackdown on ‘loan note’ market",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeUszaW5VUUxjT2Q0b1RPNUJISzBjWnl3TFRidjJIdFFUNnpiSVVudmRiUkZId3h3b1BWMF9IbHBOYkF3R1kxYmlEQ1ZUZk5JR3dVbXhvVVU4OERSdEZXbktDNVZveXVnR1RibWtRa1JLdGVaaTVwa2lfUFRFNm9zTkRtMW1yaXN3ZUx0YUtFTjlQR0RETXYxRHg3Y0ZPUQ?oc=5",
+        "domain": "pinsentmasons",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261222T104335Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "World: UN Security Council renews sanctions against South Su",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNENqc2hxWXAyUTJoMElxYlItV1pYcm00eW5wMkVqUlI0dl9kRzFnbllWcko5eVRRQWtJbE5maUtjeU5OcXgzYU1UNldkdV9QYkVkUlR3RWdkbkUtcmsxWUhULXdaazRQWHRBc0VvSXFHUkNvUXp1RzRTRzJPOF9JX2pwWWNqWFAxbjZSN2hia2gySG1sc0xrekVlYUFScDJ0bEJBSkdBWQ?oc=5",
         "domain": "newvision.co.ug",
@@ -121428,30 +121368,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "'EU Punishing Rwanda With Sanctions': Kagame Rejects DRC Mineral Theft Claims | Firstpost Africa",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaHVyQzJzblR2V2lpczd2dmJrUnZybVJaU1ZXdGV5WU15SFBrdTBidUF2LTBMM3JTQ1ZIalpjLXRSMWU4MUNaRUNSay00Sy13QUR3MlpucktKMmlya1lYMmR0eDV6dC1PMXJtWGdTVURNUzkwUnNZcFhhdGFwMENrREFsSnJmbW9uVm9fM294YlNSaXlGcTd1dDlVdlFoYUlqRHRKVk5nR2dKOFhPXzVBSVR5TnlfY3czYmRHV003aE5vamtqZGhkR0QyV3E4b1lSdVdReGhhbjlucFdjUWdab29YR3ZrVVHSAewBQVVfeXFMTk11RG1wdDlaVG8wYjZsdzZPMUY4SE5IaE5Mc2FJemYzc2ptbEt3VEl1aVQ2MXVXSFVMOUUtUjdXam5QWFN4ZmxPSC12T3V6ZnJHcktNenYwZV9MUFNJeUlWSTI0NjRBd1dSU0gzaERycExxa25aYVc3RHdEWGUzQkxnb0dsMDhfUFkzbWo0LXlib0dkTWlNWE5pRkNiTE10aWVCNG1oNzVPRlVTUXJVWXRvSUhYbzFBR2dKU1c3QWg5N21HRUxfbUJJV1lveFNYY1J5QnRDSDlWNEg0Q3pZUk15UVNEbkdkMHMyYnQ?oc=5",
-        "domain": "firstpost",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261217T145854Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "UK implements expanded sanctions on Libyan oil smugglers",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaE5PS0JDRWtMcGItWjAxOU80ckJUMVduOTVTWUt4NXR4Y1U4bFlPS05wM0ZpMWpqZlJKTFNDb1lIV2NoVGo2X0JUVGtobDYwWS12QWQ2QmN5elUwT240bGpLRHVHQk5ObE0wTkJKa0p3OEVmdGFiV1FhN0hjUzh0OTJtRklwb1I0MTJv?oc=5",
         "domain": "thelibyaobserver",
         "language": "",
         "tone": 0,
         "seendate": "20261217T193912Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Nike plans hiring freeze and travel cuts amid weak sales, Bloomberg reports",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9taHdnb2R5UXl0QkJVSTFyQ0pxQzJ2SnUzN2RMVHZyWFBNeU1qMk5FOGRCRlRMeFFOdTNSMHVaLWR4MVNMaExlSk94amVFVDEzTmc?oc=5",
-        "domain": "digg",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261218T190034Z",
         "source": "GoogleNews"
       },
       {
@@ -121527,12 +121449,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "FG Targets Terror Money Trail, Blacklists Seven Individuals, Four Companies",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY3F0TC1fYkp2Q3pOYTRBRHNGUlVBaUg1c3VCTzJNMGxWcXdEZ1ZLVVl5MFpTM3pfXzBDNERwWWVkb0RGcTZMUnFVdnU3UnVmV0UtYWU2dC0xWHpxNV9CODJLNlY4cUdEblpwbXAtU09BNVNxR2RyQ3pMd1JqUkR4TjVtQ1RWVnQtZWtzTUJ1LUVqS0ViOHpYUXpKNF9uYTJIWkQw?oc=5",
-        "domain": "newsmakers",
+        "title": "​Nigeria Sanctions 7 Individuals, 4 Companies Over Terror Financing Linked to Ansaru, IPOB, and ISWAP",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUF9CSTFmMm1vRjJNYnpFYURSZUxsOWtQMjlSY2lyZFJpd0FKV3hkeUR3aHJLekZsWHM1U2F4RXYzWHFYXzR6NXU2RlpIQVB4X3J3TWhxRzBDdG51d3d3amdjQmpzb0dLQW55N1RZXzBCLS1XWFh5Yk15Mkwyalh3ZXRBYWVGTHlfWnVaLUxrRXVjMWtjVGExM2NEUHlPbE4xcHNMMnY1N21rRlBnQy1qcU1JSGlqRktNLWw0YkprMkNlUDFvLVHSAcsBQVVfeXFMTzE0SUg0NjFtc0NDWnR1X2l1eU1EZjlCQUJOREU0dEVMYm1jdmRNWjN4ckppYWZpR3kyOUg5TW82Q09vSHd3d0o2ajJzc3JCOFBjTnBsVXBycU10Sno4dnJhemxlejJDb1ZCZzNSNU9peFlnRDhYdzlrMXBmQ3NZZFlGR1dhR0VvaTlkUEZiZGZiSDYxWndzTmlFMkdIZnkyY2RlM292T01KVFE3bjRoYUhNRzZRbDN4a25QQVZDcmxJOW1zT0xtRjZRTXc?oc=5",
+        "domain": "starconnectmedia",
         "language": "",
         "tone": 0,
-        "seendate": "20261222T220207Z",
+        "seendate": "20261222T202040Z",
         "source": "GoogleNews"
       },
       {
@@ -121542,6 +121464,24 @@
         "language": "",
         "tone": 0,
         "seendate": "20261218T200549Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "FG Targets Terror Money Trail, Blacklists Seven Individuals, Four Companies",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY3F0TC1fYkp2Q3pOYTRBRHNGUlVBaUg1c3VCTzJNMGxWcXdEZ1ZLVVl5MFpTM3pfXzBDNERwWWVkb0RGcTZMUnFVdnU3UnVmV0UtYWU2dC0xWHpxNV9CODJLNlY4cUdEblpwbXAtU09BNVNxR2RyQ3pMd1JqUkR4TjVtQ1RWVnQtZWtzTUJ1LUVqS0ViOHpYUXpKNF9uYTJIWkQw?oc=5",
+        "domain": "newsmakers",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261222T220207Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "FG Names 11 Suspected Terrorism Financiers, Orders Asset Freeze",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS0xqT2lZbGdMRThfLWdaYmNOUW13QjBuRlB6TVR2TVRKenduUjFHbmtxbjF6ZVVxTWEwZVd5TWlVcndLeWtWRjRBN0pycTVjWnRQZEJUUUVlSG51bi0wMkxHZkJCNHNfWWM5ME9kMzNrdXVVd3VJVzFRX29KY196c0FvV2Zuall3QXVURXdHdw?oc=5",
+        "domain": "dailyreportnigeria",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261223T035442Z",
         "source": "GoogleNews"
       },
       {
