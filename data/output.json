@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2026-12-24T22:49:36.887058+00:00",
+    "generated": "2026-12-25T05:52:37.314088+00:00",
     "mode": "partial",
     "sources": [
       "OFAC Sanctions List Service",
@@ -14,10 +14,10 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-24T22:47:50.569878+00:00",
+    "issued_at": "2026-12-25T05:50:51.032142+00:00",
     "horizon": "0-30 days",
     "classification": "sanctions-expansion-pressure-not-designation-probability",
-    "score": 24.7,
+    "score": 5.0,
     "level": "BASELINE",
     "confidence": "HIGH",
     "confidence_score": 91.0,
@@ -26,108 +26,16 @@
         "id": "ofac_action_velocity",
         "label": "OFAC action velocity",
         "available": true,
-        "score": 48.0,
+        "score": 0.0,
         "releases_considered": 99,
-        "current_7d_designation_releases": 4,
-        "current_7d_all_releases": 4,
-        "prior_7d_designation_releases": 4,
+        "current_7d_designation_releases": 0,
+        "current_7d_all_releases": 0,
+        "prior_7d_designation_releases": 8,
         "baseline_weeks": 12,
-        "baseline_weekly_median": 4.0,
-        "anomaly_z": 0.0,
-        "themes": [
-          "counter_terrorism",
-          "cuba",
-          "iran",
-          "russia"
-        ],
-        "evidence": [
-          {
-            "title": "Sanctioning Irans Trade in Petroleum Products and Petrochemical Products",
-            "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
-            "action_title": "Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Amended Russia-related General Licenses and Frequently Asked Questions",
-            "action_url": "https://ofac.treasury.gov/recent-actions/20261218",
-            "date": "2026-12-18",
-            "source": "OFAC/Treasury",
-            "posture_terms": [],
-            "relief_terms": [
-              "general license",
-              "removal"
-            ],
-            "themes": [
-              "counter_terrorism",
-              "cuba",
-              "iran",
-              "russia"
-            ],
-            "designation_signal": true
-          },
-          {
-            "title": "Terrorist Designation of Maniac Murder Cult",
-            "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/terrorist-designation-of-maniac-murder-cult/",
-            "action_title": "Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Amended Russia-related General Licenses and Frequently Asked Questions",
-            "action_url": "https://ofac.treasury.gov/recent-actions/20261218",
-            "date": "2026-12-18",
-            "source": "OFAC/Treasury",
-            "posture_terms": [],
-            "relief_terms": [
-              "general license",
-              "removal"
-            ],
-            "themes": [
-              "counter_terrorism",
-              "cuba",
-              "iran",
-              "russia"
-            ],
-            "designation_signal": true
-          },
-          {
-            "title": "Further Sanctions on the Cuban Regime's Financial Facilitators and Economic Enablers",
-            "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers-fact-sheet/",
-            "action_title": "Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Amended Russia-related General Licenses and Frequently Asked Questions",
-            "action_url": "https://ofac.treasury.gov/recent-actions/20261218",
-            "date": "2026-12-18",
-            "source": "OFAC/Treasury",
-            "posture_terms": [
-              "sanctions"
-            ],
-            "relief_terms": [
-              "general license",
-              "removal"
-            ],
-            "themes": [
-              "counter_terrorism",
-              "cuba",
-              "iran",
-              "russia"
-            ],
-            "designation_signal": true
-          },
-          {
-            "title": "Operation Economic Outcast Continues with Sanctions Targeting Iran's Trade of Petroleum Products and Petrochemical Products",
-            "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/operation-economic-outcast-continues-with-sanctions-targeting-irans-trade-of-petroleum-products-and-petrochemical-products-fact-sheet/",
-            "action_title": "Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Amended Russia-related General Licenses and Frequently Asked Questions",
-            "action_url": "https://ofac.treasury.gov/recent-actions/20261218",
-            "date": "2026-12-18",
-            "source": "OFAC/Treasury",
-            "posture_terms": [
-              "economic outcast",
-              "sanctions",
-              "targeting"
-            ],
-            "relief_terms": [
-              "general license",
-              "removal"
-            ],
-            "themes": [
-              "counter_terrorism",
-              "cuba",
-              "iran",
-              "russia"
-            ],
-            "designation_signal": true
-          }
-        ],
+        "baseline_weekly_median": 4.5,
+        "anomaly_z": -1.21,
+        "themes": [],
+        "evidence": [],
         "retained": true
       },
       {
@@ -218,61 +126,14 @@
         "id": "official_posture_shift",
         "label": "Official coercive-language shift",
         "available": true,
-        "score": 11.7,
-        "current_7d_releases": 4,
-        "current_weighted_term_rate": 1.625,
+        "score": 0.0,
+        "current_7d_releases": 0,
+        "current_weighted_term_rate": 0.0,
         "baseline_weeks": 12,
-        "anomaly_z": -0.43,
-        "matched_release_count": 2,
-        "relief_release_count": 4,
-        "evidence": [
-          {
-            "title": "Further Sanctions on the Cuban Regime's Financial Facilitators and Economic Enablers",
-            "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers-fact-sheet/",
-            "action_title": "Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Amended Russia-related General Licenses and Frequently Asked Questions",
-            "action_url": "https://ofac.treasury.gov/recent-actions/20261218",
-            "date": "2026-12-18",
-            "source": "OFAC/Treasury",
-            "posture_terms": [
-              "sanctions"
-            ],
-            "relief_terms": [
-              "general license",
-              "removal"
-            ],
-            "themes": [
-              "counter_terrorism",
-              "cuba",
-              "iran",
-              "russia"
-            ],
-            "designation_signal": true
-          },
-          {
-            "title": "Operation Economic Outcast Continues with Sanctions Targeting Iran's Trade of Petroleum Products and Petrochemical Products",
-            "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/operation-economic-outcast-continues-with-sanctions-targeting-irans-trade-of-petroleum-products-and-petrochemical-products-fact-sheet/",
-            "action_title": "Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Amended Russia-related General Licenses and Frequently Asked Questions",
-            "action_url": "https://ofac.treasury.gov/recent-actions/20261218",
-            "date": "2026-12-18",
-            "source": "OFAC/Treasury",
-            "posture_terms": [
-              "economic outcast",
-              "sanctions",
-              "targeting"
-            ],
-            "relief_terms": [
-              "general license",
-              "removal"
-            ],
-            "themes": [
-              "counter_terrorism",
-              "cuba",
-              "iran",
-              "russia"
-            ],
-            "designation_signal": true
-          }
-        ],
+        "anomaly_z": -1.82,
+        "matched_release_count": 0,
+        "relief_release_count": 0,
+        "evidence": [],
         "terms": {
           "unprecedented": 3.5,
           "maximum pressure": 3.5,
@@ -344,33 +205,12 @@
     ],
     "concurrence": {
       "active": false,
-      "official_components": [
-        "ofac_action_velocity"
-      ],
+      "official_components": [],
       "market_component_elevated": false,
       "score_bonus": 0.0
     },
-    "alerts": [
-      {
-        "id": "ofac_action_velocity",
-        "title": "OFAC action velocity",
-        "score": 48.0,
-        "level": "WATCH",
-        "why": "Official designation-linked releases are elevated against prior weekly activity."
-      }
-    ],
+    "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-14T11:44:49.715819+00:00",
-        "score": 33.3,
-        "level": "BASELINE",
-        "components": {
-          "ofac_action_velocity": 72.9,
-          "sdn_delta_breadth": 0.0,
-          "official_posture_shift": 11.4,
-          "energy_market_dislocation": 24.9
-        }
-      },
       {
         "timestamp": "2026-10-14T17:05:52.471717+00:00",
         "score": 33.5,
@@ -2339,6 +2179,17 @@
           "official_posture_shift": 11.7,
           "energy_market_dislocation": 24.9
         }
+      },
+      {
+        "timestamp": "2026-12-25T05:50:51.032142+00:00",
+        "score": 5.0,
+        "level": "BASELINE",
+        "components": {
+          "ofac_action_velocity": 0.0,
+          "sdn_delta_breadth": 0.0,
+          "official_posture_shift": 0.0,
+          "energy_market_dislocation": 24.9
+        }
       }
     ],
     "data_health": {
@@ -2405,7 +2256,7 @@
   "stats": [
     {
       "label": "Expansion Pressure",
-      "value": "24.7/100",
+      "value": "5.0/100",
       "delta": "BASELINE"
     },
     {
@@ -121125,6 +120976,24 @@
         "source": "GoogleNews"
       },
       {
+        "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVzZCaUh0Vy1yOW03THpFdUdzNW81MGVIUHRkeWdRSzJjQWhpcDNHRjBwTzMzR0NmcEkycXNDaEtzVTF1UUFPU3dFUXl0UkZBNGpVZkZmZ1RHbk9aSUNGTGVaRmtmaDdydUFUVjJLbnZCWmkyMzRiQVNrNEZXYjUtNlJFTWU5ckVUVUxrbENMeDlQc3FpOXVWd1dwUDJwZVNDU3BPTkZYZ1FGZzc2a3V5Tk54YkFod2dRX1lCOTFMYzk3TlpFUjJnZjN3?oc=5",
+        "domain": "click2houston",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261221T213504Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "U.S. and China Extend Trade Truce to July 2027 as Trump Says He Will Sign New Chip Curbs",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1SM0tjUkZSN19Tclh4c2taNEo3d3pmeW5ld1gxbDlqeGYzNWRnNTNjcFZsajUtaVBkbC1BNjY5d1d2VklyOFRJdVNDMWE0ZjlFZjl1ckE0dGFnNE1jcFFQNWlsd1NuM2h5Q24yb2x4LUdnSWZCOU44ampRUHlXdw?oc=5",
+        "domain": "latintimes",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261225T032215Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Sanctions Compliance In The Digital Assets Age",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWGhMMzhiZVpFQkVQR0lpUFk4YnRETGFqb3g3WDRtdEZtMUpmSmRtMk5GOTRpTTJVTFpmbG5GUTZ6S0RPaHZOckl2c3ZVQVpGTFRkeURkblF6Y3NPc2lIeGF1Q0dqRmRleGlMQy1oQkFZZFRaX09seVYwd2R0dmhYeEVQNHY0ei1kRXU5eWNhS0l3NDdEbTlpenRZc1J1QmJSS0p6Uw?oc=5",
         "domain": "legal500",
@@ -121152,6 +121021,15 @@
         "source": "GoogleNews"
       },
       {
+        "title": "UK Lifts Sanctions on Syrian Telecom Operator Syriatel - Enab Baladi",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGtEbjFnSTRiWXJybmRadllWUXpwNFc1UzY1QkZLbEtVQlEyVnpfMmNHVzczMFplczFvakVPM0lxTG43dVpBUzdEWVRTR3hJNE1QY2poU1BzWmQxcTNWQXlNQ0ljRDFmT21qQWx6ZVIyLVBMX3ZKZVlWb1ZURUFScmoySWxjQXpJMVpIRGM3Z3RIVnpNOC1RSVd6WVVuaEwxNEdaRW1n0gGrAUFVX3lxTE1RSmpGQUx1bWl1aHBVT3JlV2c2Nm1OeTgxRXp1OGtxaWFHY253dlVybzZyT29hUTJ3STFmTi1hczNFemQ0NTZNQ0MxYkhVd3R5czQ2V1M1Y0hDbmNwX2NpYmxYV3V4T1dDNTJaOVRTczNkMUlvT1lGRG5mQV9SMi11M3pEa0thMlktYmlWbnRjNnhKUVZlZ1lSYzB1VVk0VlJGYlJDN0gwNHptNA?oc=5",
+        "domain": "enabbaladi",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261223T183801Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "U.K. removes Syriatel from sanctions list, lifts asset freeze",
         "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE41UUFxTWFvYW44R1hzN1VJWDF0NUdJMDVZenVXdER3N0VqWV94Vk5zMFkwQktGTnJGNGxmNC1YbmpXT2d3X3RtQ1AyNHc?oc=5",
         "domain": "news.google.com",
@@ -121167,15 +121045,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20261223T095111Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "UK Lifts Sanctions on Syrian Telecom Operator Syriatel - Enab Baladi",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGtEbjFnSTRiWXJybmRadllWUXpwNFc1UzY1QkZLbEtVQlEyVnpfMmNHVzczMFplczFvakVPM0lxTG43dVpBUzdEWVRTR3hJNE1QY2poU1BzWmQxcTNWQXlNQ0ljRDFmT21qQWx6ZVIyLVBMX3ZKZVlWb1ZURUFScmoySWxjQXpJMVpIRGM3Z3RIVnpNOC1RSVd6WVVuaEwxNEdaRW1n0gGrAUFVX3lxTE1RSmpGQUx1bWl1aHBVT3JlV2c2Nm1OeTgxRXp1OGtxaWFHY253dlVybzZyT29hUTJ3STFmTi1hczNFemQ0NTZNQ0MxYkhVd3R5czQ2V1M1Y0hDbmNwX2NpYmxYV3V4T1dDNTJaOVRTczNkMUlvT1lGRG5mQV9SMi11M3pEa0thMlktYmlWbnRjNnhKUVZlZ1lSYzB1VVk0VlJGYlJDN0gwNHptNA?oc=5",
-        "domain": "enabbaladi",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261223T183801Z",
         "source": "GoogleNews"
       },
       {
@@ -121197,15 +121066,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "U.S. Semiconductor Export Controls and NVIDIA Credit Downgrade Sink New York Stocks",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbTZGaDVFSEtYR1ZGRVREQWVxZjA0SjhkeUVIR0dvVkZIa3ZQUVhndUQyTkRwQ290bm1ZY1ZWZzhUTUp1OWZzQVRMTi0xdlRXTDJ4SUNwN01XbDM4cEd4d3JBbjJXV1BWbHNCRVBJb3dPOEhqeGxiUjdOSERRVGhKWHBYZ0duRHVFSXpHZU13?oc=5",
-        "domain": "news.google.com",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261222T234954Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "EU Introduces 22nd Sanctions Package Against Russia",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLTBhT01WZTZPS0ZMSDZlVVp6NndfOHJuVlZ4N0VkeFdfOWFLaXpVWUtsNGstTzQ3V1BCMGFndVRNWk5lMnI4eDIxb1BwbFY1QmJIdHJNY3J5UllGMnRRV2NUQVlIM1QtcFhXT0RleFZyaXd3QmxUc01rcUFKRV9qQ2JIUzQtT1VHcDMxOWdQRTR3a0t0S2dJV0w1YVR0Sl8tN2VYQlJXVjNnRnJZMkdQWmQ1bTk?oc=5",
         "domain": "legal500",
@@ -121215,21 +121075,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Rare-Earth Stocks Retreat After US-China Trade Truce Extension",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOGJQRmV4VjJRMEJrZnB6ektia09mR0lnOGVWZ2tPNk1mR3I5QzYxdGppbmdCbV9GV1VnTVYtYVkxNmhvSmI3Q2Z4NnFWYTNXUDRzN3lmZDQ3anJqdnRfQUo4bjZ2RjhTbzRyUWNBYTNLTWpXMUF1eGxfaFRjWVBVc0s1TUpHLU0tMjB2ZDlTZFQtNWRRT09ucDZVQ0k2Y1JtdHBUUXVjclE1SVp0dmlJaXZaQQ?oc=5",
-        "domain": "bloomberg.com",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261224T184709Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Rare-earth stocks fall after US-China trade truce extension",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWDdaSEJzUUpYVTIwVGpiMHhFbjZ5OXZua0FLUEdQX1ZhUk0wVDhHelhTU09wN0tUMTRyb091dTE5RVlwb0xkajZVU3g0OVZ1cXNEZ3ZTMGx6RXNiUjAySkpIekI2UmJSRkdxT0QxNUZDTW9jeVoxemhyY0FxdUh0WEQybERVcXRpMW94dnFzUDM?oc=5",
         "domain": "mining.com",
         "language": "",
         "tone": 0,
         "seendate": "20261224T164437Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "U.S. Semiconductor Export Controls and NVIDIA Credit Downgrade Sink New York Stocks",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbTZGaDVFSEtYR1ZGRVREQWVxZjA0SjhkeUVIR0dvVkZIa3ZQUVhndUQyTkRwQ290bm1ZY1ZWZzhUTUp1OWZzQVRMTi0xdlRXTDJ4SUNwN01XbDM4cEd4d3JBbjJXV1BWbHNCRVBJb3dPOEhqeGxiUjdOSERRVGhKWHBYZ0duRHVFSXpHZU13?oc=5",
+        "domain": "news.google.com",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261222T234954Z",
         "source": "GoogleNews"
       },
       {
@@ -121278,15 +121138,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "State of disaster declared in Kansas following massive cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOR3RuLVRGYlMteVg4aXBPYnpuUXNyMFNvX25mUnZleFdFcWNfb0hLakZiOUdWTWk0U2JrNFNEZGYzdHphV0FxdVA1aURWVXhFWnE2d0dZYUdHRndaVHdyWmlXUExjMHJvMXUtbEI3aUY4SnlOdzhiVzZkME40N01oeUxkdzFKMktxaEsxOU5YQnZSYXZtSFV5aUwwTU56N0dmMEwxMWZ4b0tVTF9MbkV6Rl9fZllfNm5mdFo5Tm1WUEhELVhKdHZyTzFtOHpjUlBNQjhrREx2bXJVbjY1QlpiMlNBRmp5NldPQmtwS0NoS2h5VUcyRC1YRV94SG9YRVZ6d2lYUHNBM1RQNENZa1M0Smc4bnI4Wjh1ZnhtZFF4U0V0QTNEaG9fRmFIWlRsU2s?oc=5",
-        "domain": "watm",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261223T043753Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Poland’s president vetoes sanctions bill | CEO Magazine Poland",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX3NyZzdOYlRMY09YOTRNdjRsMVAwUlV3dmtYcjNXTTFZUl9fUWRVWS1qVGVrMVdiNzZoZUM5UzFnTnJlT2JNMWF1bWF2bHBDTm9IWGl3VUw5cVJ6UkJqQm9YcC1kS3o4RXZYTlNYZTVJeHdBNmNzbXNPZXhMcklaTjhyaUNpajg?oc=5",
         "domain": "ceomagazyn",
@@ -121332,6 +121183,24 @@
         "source": "GoogleNews"
       },
       {
+        "title": "European Union's 22nd Sanctions Package Expands Reach: Hyperliquid Blocks Wallets That Transacted With KuCoin",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05bFliMWk1d0dMbWt0SWhLQXFhQ0pIeFF2ZFMtZjV1dUh5cTBWbTh5UmlOU1pJMVlzQ3ZVRmxGMzNuTWtHdnNwQlBuS3d2SkxnN1d0QW45TW44ZmhKRk1KRVZGNWhxYjRpd0dFeWRvcURwNjRyVVE?oc=5",
+        "domain": "biggofinance",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261220T040500Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Hyperliquid joins Binance and Bybit in restricting KuCoin-related activity after EU sanctions",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96VE5URWY1ZlhrcTlJYVJMXzNlU1FobzdWTUhIMXloclJJRFI3M0dGVXVZREhVeDNKSkFSc1ZsU2toODJYeXRDMjUyamR2Zkp1MGdFaFdTQ0xxcEVhbUdJUzRpX005VU9pY2JsMTlEcDl0cWg0dVZjZkNR?oc=5",
+        "domain": "cryptonews",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261220T073600Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Crypto Sanctions Jump 70% in 2026 as A7A5 Flows Drop 64%",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd0Z6MmFjaHFQN3JJMTdVWGpfaUpQMVBGOUsyNHJaWF9Oakk4MjBISGpMVE0ydjJjVS1saGVJaGZpMm53bEhucTRyaFA5SGlVcW5TRERjZVlrLXMyUmplVm1SSE94YW12U2RUY1BVY01ScEk2bW8yaDRMZTYwdEc0anpFcUl2cjl0UTAwa1ZaQ05hTWNHNWZsUjYtcUZkWW5UT29ncF8yYUJsT1FIblU1Tg?oc=5",
         "domain": "financefeeds",
@@ -121341,30 +121210,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Nigeria freezes assets of 7 individuals, 4 companies over alleged terror financing",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLVJJU0p5bElsXzZDU1RNLTUtWkdHaG00Z1BwakRZRjlpZE5UTmFjY3M0elpTQlFfX2ZRX0Jib0pOWHE5T1VaeWNtNTNMTmVDbHFodXhQUVdtMWx6cHFDdmZLN2pLcVdMMVVMYWdfSWlVcE9OeE8zMlR2VWJvejdyY2h2VHdmdWx6RnpZWGh6MnlIMnUwTERUc2pOS09nTkJnN2E3NGk4c0J4TlE3UDhVMTRzT1JwTzQwbnlr0gHLAUFVX3lxTFBVN0JjNktOT05uekJyS0tvQTlGYzhCaHdsekdMcndMd2k3SzNLR0F0SE5lNjNKNTdEampZNFk4QzVGZjR6WlVaNEhPQ1pEUXk4dEZsQXB4ZXp6UE5UMExSUDVfYVI1MFkxa2c2U0hWYWo5TEI5WGcwNUExSmcxSlZZcTFmV3BycWpadDFKYkhIaEdGS09nM0t5b1RDWE1LODd6T29oVjhQazdmaXpkZGg3Y3NKeTFjZTY2NU56dlRUOG45Q1FSQjNLNXV3?oc=5",
-        "domain": "usmuslims",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261223T030501Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Binance Cuts Off KuCoin Transfers as EU's 22nd Russia Sanctions Take Effect",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ocnVqYVdLR3Z2V3M3VnFsX3BlRlkzMkRBWWxnX1V2SEpmRHdkYy1ZUE1yMkFQcng3bDBWZHRxdTFSc0hULTJOaFcyZ1VfMnNNODJfNWRVWGpzd0s1b1pFMXYycnFCYkpzMXVHNnpZcWNuanBLWUE?oc=5",
         "domain": "biggofinance",
         "language": "",
         "tone": 0,
         "seendate": "20261219T030500Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "European Union's 22nd Sanctions Package Expands Reach: Hyperliquid Blocks Wallets That Transacted With KuCoin",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05bFliMWk1d0dMbWt0SWhLQXFhQ0pIeFF2ZFMtZjV1dUh5cTBWbTh5UmlOU1pJMVlzQ3ZVRmxGMzNuTWtHdnNwQlBuS3d2SkxnN1d0QW45TW44ZmhKRk1KRVZGNWhxYjRpd0dFeWRvcURwNjRyVVE?oc=5",
-        "domain": "biggofinance",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261223T222354Z",
         "source": "GoogleNews"
       },
       {
@@ -121395,21 +121246,21 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Binance and Bybit block KuCoin transactions after EU’s 22nd Russia sanctions package",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqNjg0TzY4SzdvZG5uWEtkSHhidXBVRUEyVk41WXlfako4czVvbG9icmpkOGhMWjJuWFZaakFlcFBpOXBHWmZtcnpQWEZjNVNDMFludm8xTXZKTVI0OWdESTN5dHRQdF9kNmtvNnNFclBsa2VmSXc?oc=5",
+        "domain": "cryptobriefing",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261220T005344Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "KuCoin Scraps Year-End Bonuses for All Staff, Cuts Executive Pay 30% After EU Sanctions",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13UDh3TU1wd0RHNlY2aUJIcmdVQTNsaGJ3ZU03S1VoMW5pV3BsUTJPWFliSlliT0ZNOUthVEhYVEtWNXJ0TlhUVEFJQ2RaaWpMSzdoazRiLVBoMWF4aFhvaUdxSnFrTjBQb0lNZ3NEZjV5b1BpVFE?oc=5",
         "domain": "biggofinance",
         "language": "",
         "tone": 0,
         "seendate": "20261221T120500Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "High Court asset freeze highlights FCA crackdown on ‘loan note’ market",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeUszaW5VUUxjT2Q0b1RPNUJISzBjWnl3TFRidjJIdFFUNnpiSVVudmRiUkZId3h3b1BWMF9IbHBOYkF3R1kxYmlEQ1ZUZk5JR3dVbXhvVVU4OERSdEZXbktDNVZveXVnR1RibWtRa1JLdGVaaTVwa2lfUFRFNm9zTkRtMW1yaXN3ZUx0YUtFTjlQR0RETXYxRHg3Y0ZPUQ?oc=5",
-        "domain": "pinsentmasons",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261222T104335Z",
         "source": "GoogleNews"
       },
       {
@@ -121422,12 +121273,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "US and China extend trade truce to July 10, 2027",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM0t5WUF5b0xkb1h2a1Jsa0tyTXRpLXZZNk1SUW0zSXlydG9tYmtNNGxEQ1lYX1R3UnhJZnN2V19QekQ4N09FUFhFU0J5Tjk2OEVSYldoMi1XTzdHUDloS05aUGotdU84VnNPQUpqUzlMZkNvemNyQTRYRDI0Mkk4b0xGUWJhMzFG?oc=5",
-        "domain": "dailyvoiceofasia",
+        "title": "Rare-Earth stocks retreat after US-China trade truce extension",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMVV4U2JzVC1uV0xlZ2JhOWx5N0YzZTljbHAxczBjNUhsM1p6RFZ2Q3NkRS1YbmRGWU1mdkxENC1ndWJEU05qcDVMd3JTZWJHa2YydnZ4c3Bjb0xZRF9JWkU2azRVNUNWUHRXSFdFLVI0X1lpUmNtV21BVmRZdlllXzFzc3E1X3prZnBXTFpnQnkyUzNNNmJic3pLaUpFSGpIQ1lReTA5bVBSQ2NzekF6SzBUY19LbXlGLXZsX25oVV9mV0VyLTJlQXY5WDNUTllqcXh6c0Fn?oc=5",
+        "domain": "businessline",
         "language": "",
         "tone": 0,
-        "seendate": "20261224T173535Z",
+        "seendate": "20261224T033543Z",
         "source": "GoogleNews"
       },
       {
@@ -121449,12 +121300,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Important: Transactions with Certain Crypto-Asset Service Providers/Platforms (2026-12-18)",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcUVxQTlLc0NnYUJwUVFOQ3lOM3Q2VjlZcjdjMUNiQXhiM1p6ZmpLVllWeVMtazd1eWROQUxwTDU2emMtaFNoZ3BKNE9KZWVyX1J4M0kzLWprVnhXbGY3WWtVWE5kWjhtQ2dJc1ZoaXlpOXlYMXJ2ZHJfVUZtMzM2ak13V0hOLTlEZmQydHRqNnk?oc=5",
-        "domain": "binance",
+        "title": "Nike’s quarterly sales miss expectations, Bloomberg reports",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqT01WTVFNN3p1LWlXZE1MT2gtcktsZmJaTGpMdXFOdTMwUC1mb2VtZEF0Y0xMYlFPY0dERnkyeUd4QUlIaGQwMWJmdVlyNWY3T0E?oc=5",
+        "domain": "digg",
         "language": "",
         "tone": 0,
-        "seendate": "20261218T160452Z",
+        "seendate": "20261218T183450Z",
         "source": "GoogleNews"
       },
       {
@@ -121464,6 +121315,15 @@
         "language": "",
         "tone": 0,
         "seendate": "20261223T033644Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Important: Transactions with Certain Crypto-Asset Service Providers/Platforms (2026-12-18)",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcUVxQTlLc0NnYUJwUVFOQ3lOM3Q2VjlZcjdjMUNiQXhiM1p6ZmpLVllWeVMtazd1eWROQUxwTDU2emMtaFNoZ3BKNE9KZWVyX1J4M0kzLWprVnhXbGY3WWtVWE5kWjhtQ2dJc1ZoaXlpOXlYMXJ2ZHJfVUZtMzM2ak13V0hOLTlEZmQydHRqNnk?oc=5",
+        "domain": "binance",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261218T160452Z",
         "source": "GoogleNews"
       },
       {
@@ -121482,15 +121342,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20261221T155001Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "KuCoin EU sanctions: Binance, Bybit transfer rules",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVjZlMDZfcVNwZ2VHQ2w1c2ZNU0Z0a0RyeUs3QWliVjdxMm1GcHp1Wm1aN3JQMVJWUG1URl9aSWprUDMxQXFOMm90b0o4TGN5UmR0NEVxbWhLeEZOMzA1OVpJZ2x6dkg1cjVfS2N1X18zTThNOUNGYm4taXVEQ2tzTDI5VlU4WTdhTmUzbU1zbGpDOVI3c21FXzJpVFp1UklFaExYS1IzWS0?oc=5",
-        "domain": "neoteo",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261220T061132Z",
         "source": "GoogleNews"
       }
     ]
