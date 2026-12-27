@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2026-12-27T05:36:18.073754+00:00",
+    "generated": "2026-12-27T13:04:51.274402+00:00",
     "mode": "partial",
     "sources": [
       "OFAC Sanctions List Service",
@@ -14,7 +14,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-27T05:34:31.533383+00:00",
+    "issued_at": "2026-12-27T13:03:04.423839+00:00",
     "horizon": "0-30 days",
     "classification": "sanctions-expansion-pressure-not-designation-probability",
     "score": 5.0,
@@ -211,17 +211,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-16T04:24:33.885576+00:00",
-        "score": 19.7,
-        "level": "BASELINE",
-        "components": {
-          "ofac_action_velocity": 40.0,
-          "sdn_delta_breadth": 0.0,
-          "official_posture_shift": 2.7,
-          "energy_market_dislocation": 24.9
-        }
-      },
       {
         "timestamp": "2026-10-16T11:15:44.078909+00:00",
         "score": 21.7,
@@ -2182,6 +2171,17 @@
       },
       {
         "timestamp": "2026-12-27T05:34:31.533383+00:00",
+        "score": 5.0,
+        "level": "BASELINE",
+        "components": {
+          "ofac_action_velocity": 0.0,
+          "sdn_delta_breadth": 0.0,
+          "official_posture_shift": 0.0,
+          "energy_market_dislocation": 24.9
+        }
+      },
+      {
+        "timestamp": "2026-12-27T13:03:04.423839+00:00",
         "score": 5.0,
         "level": "BASELINE",
         "components": {
@@ -120931,21 +120931,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "US and China Agree to Extend Trade Truce by Another Six Months",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcV91OW9PLWMyN3NkRWtnR1k0eUpBN3h6YkV4U1B1MDdCMXBtNW0tczYtYTR5eVJUd0xKLUJlUWlZaDR1RENoZ2YtWDNuRTNQQkpaaGVCdHpVXzlhTjl5dmNlZXdYbzhweEIzVFpia0JmNl9DSlphMkVMNFBWb204MmViR3pMdkE0aWlwRTA4Q3lnTkd5TDRyV1dJaG9Pck1ld1lYQlA1clpoSDVv?oc=5",
-        "domain": "bloomberg.com",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261224T044500Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "‘War with China is a real possibility’: WA Rep. backs AI chip export controls as House passes bill",
         "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaC1jLUVCRTl3WldnRzZfdEJjQkZNOEU1OHBYWjE1RTJfbUxBMzNNNzlGdTJlWElzVzNfM0h1QVdOMnJHN1hRZXlFY04ydHN0UjZGbkFFUWZVZHRIZ3NLd0hGNDhLRTZMOTVNZ211ZTAzb3NpaE1SdjBzWFBrM2Q1ZkQ0SHZqcWFoRkhlRlFZcC1CQVVSOGdHVHYtRnR6Q3M5QWQyRVVaSTd4a2QxYTBwQi00MGt0TEhmRkNMZEh1TVZYdEpvMHRGU2hYSkIxRzA1RnVGMkJKMHpteTNicjdvbjFPVHfSAfgBQVVfeXFMUFNpY2dlS2h5RHZ2TDRZWFFnMUEwY2RYVS1rUV8xVEN5bUtab1l4RWZxODM2NWRPS1FpSjJPdmtmZE1qdEZqdlZaeXB1ZTJ5elJlUjZCT1lyWlZIOXB3UDFBQ25rdFFEeXlLa3R2bEI5cTZvZDk4cjUyQkhOWVFkNE9kZFExNExtRlZHS2NESXF0cmVMSUc5bURVMEtYV3Y2anhwcWFrdDE5UXRwVjZyaHNoTWV0ZlJQLXVnTEZCQzMwclJEczlvcUppVk5JZV9oLVp5M1hseEkzVnotSkRla1BGcUZXR1ZTTjdLUkp4dDR4d2swTUFXeHk?oc=5",
         "domain": "kiro7newsseattle",
         "language": "",
         "tone": 0,
         "seendate": "20261222T123656Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "US and China Agree to Extend Trade Truce by Another Six Months",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcV91OW9PLWMyN3NkRWtnR1k0eUpBN3h6YkV4U1B1MDdCMXBtNW0tczYtYTR5eVJUd0xKLUJlUWlZaDR1RENoZ2YtWDNuRTNQQkpaaGVCdHpVXzlhTjl5dmNlZXdYbzhweEIzVFpia0JmNl9DSlphMkVMNFBWb204MmViR3pMdkE0aWlwRTA4Q3lnTkd5TDRyV1dJaG9Pck1ld1lYQlA1clpoSDVv?oc=5",
+        "domain": "bloomberg.com",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261224T044500Z",
         "source": "GoogleNews"
       },
       {
@@ -120994,15 +120994,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "UK Lifts Sanctions on Syrian Telecom Operator Syriatel - Enab Baladi",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGtEbjFnSTRiWXJybmRadllWUXpwNFc1UzY1QkZLbEtVQlEyVnpfMmNHVzczMFplczFvakVPM0lxTG43dVpBUzdEWVRTR3hJNE1QY2poU1BzWmQxcTNWQXlNQ0ljRDFmT21qQWx6ZVIyLVBMX3ZKZVlWb1ZURUFScmoySWxjQXpJMVpIRGM3Z3RIVnpNOC1RSVd6WVVuaEwxNEdaRW1n0gGrAUFVX3lxTE1RSmpGQUx1bWl1aHBVT3JlV2c2Nm1OeTgxRXp1OGtxaWFHY253dlVybzZyT29hUTJ3STFmTi1hczNFemQ0NTZNQ0MxYkhVd3R5czQ2V1M1Y0hDbmNwX2NpYmxYV3V4T1dDNTJaOVRTczNkMUlvT1lGRG5mQV9SMi11M3pEa0thMlktYmlWbnRjNnhKUVZlZ1lSYzB1VVk0VlJGYlJDN0gwNHptNA?oc=5",
-        "domain": "enabbaladi",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261223T183801Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "US and China extend trade truce for further six months",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYXBOYlVEcUZOSDZXbWVFRndQV085cUFOTWJwNENoM0RqYzk3NllZcFpOLWlMWVVJeVJsbHhIWDFWN2o4ejRfS3FabkIwN1dBMUFHck5oQjlOYVFLRWJ5ZGZsUzZob19EZnMyR1dvaWtmcVBaVmtLcWthLXR0SzlySGFkSllmNmxZc0NFdmRGQmRqc09FdmJ5aHYwcldYekxUUGhwS2psVE9TdndNaHF6NWE5OXdXZw?oc=5",
         "domain": "thenational",
@@ -121027,6 +121018,15 @@
         "language": "",
         "tone": 0,
         "seendate": "20261221T120217Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "U.S. Semiconductor Export Controls and NVIDIA Credit Downgrade Sink New York Stocks",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbTZGaDVFSEtYR1ZGRVREQWVxZjA0SjhkeUVIR0dvVkZIa3ZQUVhndUQyTkRwQ290bm1ZY1ZWZzhUTUp1OWZzQVRMTi0xdlRXTDJ4SUNwN01XbDM4cEd4d3JBbjJXV1BWbHNCRVBJb3dPOEhqeGxiUjdOSERRVGhKWHBYZ0duRHVFSXpHZU13?oc=5",
+        "domain": "news.google.com",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261222T234954Z",
         "source": "GoogleNews"
       },
       {
@@ -121066,15 +121066,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "U.S. Semiconductor Export Controls and NVIDIA Credit Downgrade Sink New York Stocks",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbTZGaDVFSEtYR1ZGRVREQWVxZjA0SjhkeUVIR0dvVkZIa3ZQUVhndUQyTkRwQ290bm1ZY1ZWZzhUTUp1OWZzQVRMTi0xdlRXTDJ4SUNwN01XbDM4cEd4d3JBbjJXV1BWbHNCRVBJb3dPOEhqeGxiUjdOSERRVGhKWHBYZ0duRHVFSXpHZU13?oc=5",
-        "domain": "news.google.com",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261222T234954Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Poland’s Nawrocki Vetoes Russia Sanctions Bill Over Free Speech",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjM5enpwTUdMdGNCR1lMTkk1UWphTkFkYUF2TmRQcFhDMVpPTUdUcV85cVoydXF5MzlPVFExVFVLaXY2VWF6UW1qWnRwWnNaZm83N0RXNTJUNGZvdGRjcUpFbjhvVTE2NW1zQThlcG9DNHZ3bjBnbzBZMkdjbjl6R2hmVkVleS1WRlFsdVBYd0d5ZXd0bDFERlkxRFRxbGpMZlJMQ244aUxNQWxzanRHZU8xLWZ5djVzTVJF?oc=5",
         "domain": "clashreport",
@@ -121102,12 +121093,30 @@
         "source": "GoogleNews"
       },
       {
+        "title": "US and China agree six-month extension of Busan trade pact",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT3llZ0FBamFnbjhrNGJJcE93bVk2ak8zbnlmNHNkMFEwZG1FQ19fbWIzbnRZUkc5UjRlMXBJckVneWdlTGpibGFyRzBPQXlWQlJsUlJEeXIwY1ZYeFR5X21qaHoyS2w4QlVtYl9NbG5rUGJtR2hzMnF6aVVwUXpuY0l1bkllejVrRDdsaDJyZjlPTnFhM1lqTERmLVJEbFpERjY3ckhCTDg4TjRjcFlfMXcyVTk?oc=5",
+        "domain": "afr",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261223T233100Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "KuCoin Global Rejects EU Sanctions Inclusion and Vows Legal Challenge Over Transaction Ban",
         "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWU1HUEVDTjcwTWhHY2Z0NUJXWmdJTmpLM21LT3FpNl8xRDhZTmtTQjd5SmVNUjBTNFlfbjBPMEpXeVBZSk91WVFlS0ZsMDhQQUNMOWI5dDlLQnpvQ0JnNlVHejlwQkNKRXdCeDRiQ1NuTHZ4alUyV282SjlzaVBDeHlDZW8xRlA5SUtVdDRNdGhjaG9vZkM2aExZUmtNQjRpbWhBaHdwRkw?oc=5",
         "domain": "ffnews",
         "language": "",
         "tone": 0,
         "seendate": "20261222T215834Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Congo approves stock market regulator ahead of planned 2027 launch",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYjYzenNvWV83X3p3V21Bcmh4d3VUaDYxZTBuRWhSMVhDU3JmbG9KbEV4OW5QRllzaEtSc3FhV1hFN0FHUlJEa09lUUdTMHktbmhuSEtnU2lhNDRKWFBKQ1RiTnRjWDJVTUp4T1JEZjkwV1dYMU1DN1ZGSTVnSkoxc1ZGd1lYY2U2alcxX2llX2FiT3UwN3pHSDFn?oc=5",
+        "domain": "mining.com",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261221T192947Z",
         "source": "GoogleNews"
       },
       {
@@ -121174,30 +121183,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Hyperliquid joins Binance and Bybit in restricting KuCoin-related activity after EU sanctions",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96VE5URWY1ZlhrcTlJYVJMXzNlU1FobzdWTUhIMXloclJJRFI3M0dGVXVZREhVeDNKSkFSc1ZsU2toODJYeXRDMjUyamR2Zkp1MGdFaFdTQ0xxcEVhbUdJUzRpX005VU9pY2JsMTlEcDl0cWg0dVZjZkNR?oc=5",
-        "domain": "cryptonews",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261220T073600Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Crypto Sanctions Jump 70% in 2026 as A7A5 Flows Drop 64%",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd0Z6MmFjaHFQN3JJMTdVWGpfaUpQMVBGOUsyNHJaWF9Oakk4MjBISGpMVE0ydjJjVS1saGVJaGZpMm53bEhucTRyaFA5SGlVcW5TRERjZVlrLXMyUmplVm1SSE94YW12U2RUY1BVY01ScEk2bW8yaDRMZTYwdEc0anpFcUl2cjl0UTAwa1ZaQ05hTWNHNWZsUjYtcUZkWW5UT29ncF8yYUJsT1FIblU1Tg?oc=5",
-        "domain": "financefeeds",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261224T150613Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Media Reports Say KuCoin Has Cut Spending Amid EU Sanctions",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSm9BZlo3V1RjSW1pdFgyU1NlUEcyQl9vajVvOHRIZ29HNDdtdnRUbUxIWHRkeHk5UExXZHlYZVJBM1dRVFFTWXNKaVdNNXZSbW14OTJRVFpTX2k1TGZGMVQzNVpCNDhiOFV0WVFGbWdqUGlWa2lwYWtoeUtTZVVST091dURpc2Q3aDRnVHR3?oc=5",
         "domain": "incrypted",
         "language": "",
         "tone": 0,
         "seendate": "20261221T133342Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "BREAKING: Nigerian Govt Orders Asset Freeze On Five Ansaru Convicts Linked To Oyo Kidnapping, Wawa Prison Attack",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQWFyUXJuMnR2WEdpOHA1NUVyci10VW5EMnN0QmhXYVpRNDJsYVJmbE1objFWdnpmaEtDeEpBb2Ewbk9LUERaYmlFcjVydnlBbWdxY3JUWmNVLVJuSVJzMmZibktYUVFrNEdIRWo0d0t1NGw1ZzZockZkOHZ5VnJfTkFsY0RFM0UzMXFCYThZbmNuemhQNjBZZVVNLVVVLUZtT1QwRFdwZnhqZ0tSN19NVTZJLXBPUmViajEwRk95cUpPdw?oc=5",
+        "domain": "saharareporters",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261222T190301Z",
         "source": "GoogleNews"
       },
       {
@@ -121219,21 +121219,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "King Charles Records First Christmas Broadcast at Highgrove House: 5 outlets compared",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdDlkZVR5WmM0VXpPMmpXdHVEdjJoUFJGYUlEOFN1RXIzbGFlTy1JeFQ1MmxNX0ItRjNGV2xaYWh0QUZLNFkyQlo4OEkwYWcyRjlEY19zbjdRSU5tUGlOSmpUb0JNTlpoNFpvY1NlMVhTQ1ZTUzFCTkoxNmpjZFdJSnFYN3RYaXdlTWxwZzZZZ2tjZjhhc2lnTTZsaTl3aWl2WFc0U3lxZ1J1Y19ua1VfdXNZeDlkTUhfdlhHZzJmbk1uMXZuQmJmazY0eEIzdVFUdm5hd3hB?oc=5",
-        "domain": "newscord",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261223T222017Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "US and China extend trade truce to July 10, 2027",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM0t5WUF5b0xkb1h2a1Jsa0tyTXRpLXZZNk1SUW0zSXlydG9tYmtNNGxEQ1lYX1R3UnhJZnN2V19QekQ4N09FUFhFU0J5Tjk2OEVSYldoMi1XTzdHUDloS05aUGotdU84VnNPQUpqUzlMZkNvemNyQTRYRDI0Mkk4b0xGUWJhMzFG?oc=5",
         "domain": "dailyvoiceofasia",
         "language": "",
         "tone": 0,
         "seendate": "20261225T010433Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Syrian Court Sentences Akram Salloum Al-Abdullah To Death For Torture Leading To Deaths: 10 outlets compared",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVzdRT1B0S3dnX2JmUEtOYlNCcnlySEdWNDhRUF9yTWtVR0pVZXF1NU41UzRobTVFREozNGw1VkptRFdJU1M0X0gxUDZRWlI0anFfcU5kVlBEdmJLZmNUOTFZWlAyQ1VHOTlCTEJKY2cwMk9EM05GZmI1T1pNanFONGNDR1c2UGNfdF82cWF5c0dJZmdGNzY4c19WUmVoaGQxZUdQeVd2bWp4X2FJaTFxWnQ3R0Q4VVBHYjBDYUVQT1B3NlVUbTR0eGd2OVk5SEU?oc=5",
+        "domain": "newscord",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261223T164013Z",
         "source": "GoogleNews"
       },
       {
@@ -121251,7 +121251,16 @@
         "domain": "eyeradio",
         "language": "",
         "tone": 0,
-        "seendate": "20261225T151701Z",
+        "seendate": "20261226T115909Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "A year of fire, fury, fall and freeze",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNLWdHeFV3QkZQcU9VWlFIdFpTNzlydDVaQldfMXJpekdEWkhMLTV4WUZPNmhmdGQxLWVfN2Q2YXBmdlFDRjhGdVZOYm9WNTJ4MnRLZkxESERvNEpIOThxWXhzYzJzaHFqWjQ1TFRIazc5aXd1ckFMWjM0QmRYSVBYcUtLd242RE9Yb0gzTFBxMENLTFpUbnVCeVpBb2UtVEZrS210ZXlXalZES0o2aDB3c2loUy1HcjBwSVNKcWg0MGotZms5V1F1RjJwS3poMmZnVnpaN3lyYl9nUVBYYXFnbmlTbw?oc=5",
+        "domain": "visionias",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261226T183000Z",
         "source": "GoogleNews"
       },
       {
@@ -121315,15 +121324,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20261223T135221Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "KuCoin EU sanctions: Binance, Bybit transfer rules",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVjZlMDZfcVNwZ2VHQ2w1c2ZNU0Z0a0RyeUs3QWliVjdxMm1GcHp1Wm1aN3JQMVJWUG1URl9aSWprUDMxQXFOMm90b0o4TGN5UmR0NEVxbWhLeEZOMzA1OVpJZ2x6dkg1cjVfS2N1X18zTThNOUNGYm4taXVEQ2tzTDI5VlU4WTdhTmUzbU1zbGpDOVI3c21FXzJpVFp1UklFaExYS1IzWS0?oc=5",
-        "domain": "neoteo",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261220T061132Z",
         "source": "GoogleNews"
       },
       {
