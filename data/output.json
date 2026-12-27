@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2026-12-26T21:44:37.306989+00:00",
+    "generated": "2026-12-27T05:36:18.073754+00:00",
     "mode": "partial",
     "sources": [
       "OFAC Sanctions List Service",
@@ -14,7 +14,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-26T21:42:50.701070+00:00",
+    "issued_at": "2026-12-27T05:34:31.533383+00:00",
     "horizon": "0-30 days",
     "classification": "sanctions-expansion-pressure-not-designation-probability",
     "score": 5.0,
@@ -211,17 +211,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-15T21:18:44.317195+00:00",
-        "score": 23.7,
-        "level": "BASELINE",
-        "components": {
-          "ofac_action_velocity": 50.8,
-          "sdn_delta_breadth": 0.0,
-          "official_posture_shift": 3.6,
-          "energy_market_dislocation": 24.9
-        }
-      },
       {
         "timestamp": "2026-10-16T04:24:33.885576+00:00",
         "score": 19.7,
@@ -2182,6 +2171,17 @@
       },
       {
         "timestamp": "2026-12-26T21:42:50.701070+00:00",
+        "score": 5.0,
+        "level": "BASELINE",
+        "components": {
+          "ofac_action_velocity": 0.0,
+          "sdn_delta_breadth": 0.0,
+          "official_posture_shift": 0.0,
+          "energy_market_dislocation": 24.9
+        }
+      },
+      {
+        "timestamp": "2026-12-27T05:34:31.533383+00:00",
         "score": 5.0,
         "level": "BASELINE",
         "components": {
@@ -120967,6 +120967,15 @@
         "source": "GoogleNews"
       },
       {
+        "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR0Jmc1JhNkV5d282STJtc1loSHlnNXg4U3NmOVpzaG1HWlIzR1pPSU5TWnRXTk5tZE81MW9SWFpFSUQyOTcxOGFYT3ZJTWFfNV8xOV9raEw1ZFN6ZEZzUDN5VnFHWFJDZUJsZGxlOWZqeE10cE5MQkU3V3BiLTVPalFMNGVBVTBoYXBEdFYtOGE0emhBLTRPZURZOUVoWHlwY2lwSkV6dHp6WFJ5dUlEcGRRbW4?oc=5",
+        "domain": "mining.com",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261224T133248Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "U.K. removes Syriatel from sanctions list, lifts asset freeze",
         "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE41UUFxTWFvYW44R1hzN1VJWDF0NUdJMDVZenVXdER3N0VqWV94Vk5zMFkwQktGTnJGNGxmNC1YbmpXT2d3X3RtQ1AyNHc?oc=5",
         "domain": "news.google.com",
@@ -120994,15 +121003,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNFF4Wm9DdkRYRUkzd1Z6UlJyTkdRUkZZMm5fZHptd0hSQ0FtTGpGVmZoR1dZT19jWFVaY2NyODRHN2hmTFkwOFZOV1cyMFB2VVhkYXFRZG8wLW8xVjN6TzJnV2xCRUktaHNlQlZFLVhJLWg1V0F6VGNWbmJtYTlDYUl3TksxNGRzUXl0dmVtM0VEaTd6WTNtUEpaa0I5VmxZTUVSVzNqUnVDTjR0c19MUnVLa2lxNlJzZ21NX3pHallsRXZXU0dLV3RUVWJINjFSRlE?oc=5",
-        "domain": "93.3thedrive",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261223T095111Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "US and China extend trade truce for further six months",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYXBOYlVEcUZOSDZXbWVFRndQV085cUFOTWJwNENoM0RqYzk3NllZcFpOLWlMWVVJeVJsbHhIWDFWN2o4ejRfS3FabkIwN1dBMUFHck5oQjlOYVFLRWJ5ZGZsUzZob19EZnMyR1dvaWtmcVBaVmtLcWthLXR0SzlySGFkSllmNmxZc0NFdmRGQmRqc09FdmJ5aHYwcldYekxUUGhwS2psVE9TdndNaHF6NWE5OXdXZw?oc=5",
         "domain": "thenational",
@@ -121021,15 +121021,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Rare-earth stocks fall after US-China trade truce extension",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWDdaSEJzUUpYVTIwVGpiMHhFbjZ5OXZua0FLUEdQX1ZhUk0wVDhHelhTU09wN0tUMTRyb091dTE5RVlwb0xkajZVU3g0OVZ1cXNEZ3ZTMGx6RXNiUjAySkpIekI2UmJSRkdxT0QxNUZDTW9jeVoxemhyY0FxdUh0WEQybERVcXRpMW94dnFzUDM?oc=5",
-        "domain": "mining.com",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261224T164437Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "OKX to freeze KuCoin transfers for EU customers after sanctions",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV1dpY3dWZkJkX2Q3UFphUWRxaG14X1B4ckVrR2hEZkR1dDRFeExYZkV6Z3BKa1BNUWN1N0d4d19rNjZlZFRLamhiSlJ3b0J1Z1JTLXBxMHRJWjJTN3lJM2tYUlNmVjB1UXVpSDdvZ2RUdTJvNHBKU0g4V1VQUVJnUkhPcGJGQk1xY0dtUjQ0UjRmd0xz?oc=5",
         "domain": "primexbt",
@@ -121045,6 +121036,15 @@
         "language": "",
         "tone": 0,
         "seendate": "20261223T084241Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Rare-earth stocks fall after US-China trade truce extension",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWDdaSEJzUUpYVTIwVGpiMHhFbjZ5OXZua0FLUEdQX1ZhUk0wVDhHelhTU09wN0tUMTRyb091dTE5RVlwb0xkajZVU3g0OVZ1cXNEZ3ZTMGx6RXNiUjAySkpIekI2UmJSRkdxT0QxNUZDTW9jeVoxemhyY0FxdUh0WEQybERVcXRpMW94dnFzUDM?oc=5",
+        "domain": "mining.com",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261224T164437Z",
         "source": "GoogleNews"
       },
       {
@@ -121102,15 +121102,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "US and China agree six-month extension of Busan trade pact",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT3llZ0FBamFnbjhrNGJJcE93bVk2ak8zbnlmNHNkMFEwZG1FQ19fbWIzbnRZUkc5UjRlMXBJckVneWdlTGpibGFyRzBPQXlWQlJsUlJEeXIwY1ZYeFR5X21qaHoyS2w4QlVtYl9NbG5rUGJtR2hzMnF6aVVwUXpuY0l1bkllejVrRDdsaDJyZjlPTnFhM1lqTERmLVJEbFpERjY3ckhCTDg4TjRjcFlfMXcyVTk?oc=5",
-        "domain": "afr",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261223T233100Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "KuCoin Global Rejects EU Sanctions Inclusion and Vows Legal Challenge Over Transaction Ban",
         "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWU1HUEVDTjcwTWhHY2Z0NUJXWmdJTmpLM21LT3FpNl8xRDhZTmtTQjd5SmVNUjBTNFlfbjBPMEpXeVBZSk91WVFlS0ZsMDhQQUNMOWI5dDlLQnpvQ0JnNlVHejlwQkNKRXdCeDRiQ1NuTHZ4alUyV282SjlzaVBDeHlDZW8xRlA5SUtVdDRNdGhjaG9vZkM2aExZUmtNQjRpbWhBaHdwRkw?oc=5",
         "domain": "ffnews",
@@ -121156,6 +121147,15 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Australia forecasts 25% drop in iron ore export value to $50 billion by 2031",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ3ItUEJnVVFYOGRaTE1ZdUVvbFhtWGpDX2laZmJiODIya0tJUkxBZmJqQ2I3WWtudzVoU3JEbHJoZE10Q3JmUlVWM1N3SG5ITG8tR3BnN3ZtVmpwWExHWk1wQXp6aWE3U2JYQlVRanFnVXZGZ3Y3dG80SURNYVVjbXJhZGkzdmU5UVJyaHM3TDhWVVN1cTlNNzJrVTQtMURwcW1uNQ?oc=5",
+        "domain": "mining.com",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261221T143958Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Nigeria freezes assets of 7 individuals, 4 companies over alleged terror financing",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLXNBeWRSSXk2STJQelgtVVpaTkFwMk5GZ1p2V2p0MjZ2andVRlNnRVRqUncyV0RDRnRjTTVickpmLVBoWmJtTXVaaThuSWUzYmlCRzVrbUU1ZW91Nlh3MXhjQ1JsY1hmUjJLT0lVQ253YXV4a1BEYk13LUx1d2RNcVJaVHN3QmFMaUtTWUhXRFA5UVdWZktrR1NoTVU2aUVNUW5kWEE1dFczY21IaE5hMlJWcko2OWJ4TU9FSFZR?oc=5",
         "domain": "anadoluajans",
@@ -121174,12 +121174,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "European Union's 22nd Sanctions Package Expands Reach: Hyperliquid Blocks Wallets That Transacted With KuCoin",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05bFliMWk1d0dMbWt0SWhLQXFhQ0pIeFF2ZFMtZjV1dUh5cTBWbTh5UmlOU1pJMVlzQ3ZVRmxGMzNuTWtHdnNwQlBuS3d2SkxnN1d0QW45TW44ZmhKRk1KRVZGNWhxYjRpd0dFeWRvcURwNjRyVVE?oc=5",
-        "domain": "biggofinance",
+        "title": "Hyperliquid joins Binance and Bybit in restricting KuCoin-related activity after EU sanctions",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96VE5URWY1ZlhrcTlJYVJMXzNlU1FobzdWTUhIMXloclJJRFI3M0dGVXVZREhVeDNKSkFSc1ZsU2toODJYeXRDMjUyamR2Zkp1MGdFaFdTQ0xxcEVhbUdJUzRpX005VU9pY2JsMTlEcDl0cWg0dVZjZkNR?oc=5",
+        "domain": "cryptonews",
         "language": "",
         "tone": 0,
-        "seendate": "20261220T040500Z",
+        "seendate": "20261220T073600Z",
         "source": "GoogleNews"
       },
       {
@@ -121192,30 +121192,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "UK's Persia International Bank seeks court administration order, BoE says",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbmRMYzlfWGEwSjF5cHY3SkN3a2ttVHlLbER0U1FtYTRsY3FBbU8teUZIYmRFSmVBMEtoVkpkWi1FVm9UVWw3d1o3XzFvQkdtS1BRcjNmRUVBOWFKaV9wbkV6SUhZVV80c1VhS2E4amh0aGFMM09OYWtIN2FadnB4a052eTR2ZXRSc0xJc25nZTQ1TkdEM2xVem1EM2loUQ?oc=5",
-        "domain": "globalbankingfinancereview",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261222T123119Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Media Reports Say KuCoin Has Cut Spending Amid EU Sanctions",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSm9BZlo3V1RjSW1pdFgyU1NlUEcyQl9vajVvOHRIZ29HNDdtdnRUbUxIWHRkeHk5UExXZHlYZVJBM1dRVFFTWXNKaVdNNXZSbW14OTJRVFpTX2k1TGZGMVQzNVpCNDhiOFV0WVFGbWdqUGlWa2lwYWtoeUtTZVVST091dURpc2Q3aDRnVHR3?oc=5",
         "domain": "incrypted",
         "language": "",
         "tone": 0,
         "seendate": "20261221T133342Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Binance and Bybit block KuCoin transactions after EU’s 22nd Russia sanctions package",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqNjg0TzY4SzdvZG5uWEtkSHhidXBVRUEyVk41WXlfako4czVvbG9icmpkOGhMWjJuWFZaakFlcFBpOXBHWmZtcnpQWEZjNVNDMFludm8xTXZKTVI0OWdESTN5dHRQdF9kNmtvNnNFclBsa2VmSXc?oc=5",
-        "domain": "cryptobriefing",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261220T005344Z",
         "source": "GoogleNews"
       },
       {
@@ -121228,21 +121210,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Hyperliquid blocks KuCoin-connected addresses after EU sanctions package",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00aEhVR05MREgzQUR2a1ZRVWptODhlS3N1ZTBYVUY1d1NUbkRUUWl1dWpVLUdSeHZ0UHU4MUtjLTFqU1p0Y28zVm5kelBnUVI0Tm1hdG9iNHBkeGxjd3dWYUJKaFFtX2FqeVJ5MDY1UjZzZnpvSldReWtwdw?oc=5",
-        "domain": "cryptobriefing",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261220T031128Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Rare-Earth stocks retreat after US-China trade truce extension",
         "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMVV4U2JzVC1uV0xlZ2JhOWx5N0YzZTljbHAxczBjNUhsM1p6RFZ2Q3NkRS1YbmRGWU1mdkxENC1ndWJEU05qcDVMd3JTZWJHa2YydnZ4c3Bjb0xZRF9JWkU2azRVNUNWUHRXSFdFLVI0X1lpUmNtV21BVmRZdlllXzFzc3E1X3prZnBXTFpnQnkyUzNNNmJic3pLaUpFSGpIQ1lReTA5bVBSQ2NzekF6SzBUY19LbXlGLXZsX25oVV9mV0VyLTJlQXY5WDNUTllqcXh6c0Fn0gHcAUFVX3lxTE1mMkphTjRNZVc2YURvOEJybEVvT1MtY19XQ21pNnVHcGl1V2VHOVhlSmQzYWdCYmtzTHZfOUVRdFBBc3VjR1lkeklPX2o2OXYxSzJGNGFNTGE5WUh5aENGLWxTc2F2VWxzd2ZadUV2bGNfVk4wSDRYQlJkMWM3cjh1OUYtSVNtZ0lFa2MxOGMtbWhmejd6Uzd0d3EtaXZXSU5hb0hzak05Q0hJTEpBakltbjdoMU4tX0FRVE9mdy1XMFQ0ZjdvcDU0cWMxOEZkNjc5YV9DOE1YbkpIa1I?oc=5",
         "domain": "businessline",
         "language": "",
         "tone": 0,
         "seendate": "20261224T033543Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "King Charles Records First Christmas Broadcast at Highgrove House: 5 outlets compared",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdDlkZVR5WmM0VXpPMmpXdHVEdjJoUFJGYUlEOFN1RXIzbGFlTy1JeFQ1MmxNX0ItRjNGV2xaYWh0QUZLNFkyQlo4OEkwYWcyRjlEY19zbjdRSU5tUGlOSmpUb0JNTlpoNFpvY1NlMVhTQ1ZTUzFCTkoxNmpjZFdJSnFYN3RYaXdlTWxwZzZZZ2tjZjhhc2lnTTZsaTl3aWl2WFc0U3lxZ1J1Y19ua1VfdXNZeDlkTUhfdlhHZzJmbk1uMXZuQmJmazY0eEIzdVFUdm5hd3hB?oc=5",
+        "domain": "newscord",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261223T222017Z",
         "source": "GoogleNews"
       },
       {
@@ -121342,6 +121324,24 @@
         "language": "",
         "tone": 0,
         "seendate": "20261220T061132Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "EU sanctions KuCoin: OKX freezes transfers amid legal challenge",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEZWFULVZwdnFRSzA3Y25tR2Zad0pLSmw2YnhGcFYxc2VFWmJxbGFkYmlkV0VqNmtad19EcVoxQjhQb0ZaVEE4b0k3U0doeHFxTnAyamdnNExhOXBfbmRTSmR2azMxcGpXY3c?oc=5",
+        "domain": "thecryptonomist",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261221T120930Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "OKX Freezes KuCoin Deposits for EU Users Over Sanctions",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2eTlXZ3pEOGpxOWttbjhmSG9FdWZ2SS1RWkY3ZXRyTUpaSXo4MWZ0S003MURQTVZXSHVKeTRtdkJkRzBEZmllS2ZiVEowbzhlZ2FlVjNEeGpUWjhSQkV6RGlMWmN1UEFPNWhwclBR?oc=5",
+        "domain": "coinlaw",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261221T124648Z",
         "source": "GoogleNews"
       }
     ]
