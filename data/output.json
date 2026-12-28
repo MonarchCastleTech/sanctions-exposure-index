@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2026-12-28T06:11:47.086916+00:00",
+    "generated": "2026-12-28T22:22:43.550496+00:00",
     "mode": "partial",
     "sources": [
       "OFAC Sanctions List Service",
@@ -9,12 +9,13 @@
       "FRED Brent/WTI"
     ],
     "source_notes": [
-      "OFAC releases unavailable; retained last accepted snapshot."
+      "OFAC releases unavailable; retained last accepted snapshot.",
+      "Context news unavailable; retained last accepted snapshot."
     ],
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-28T06:10:00.688452+00:00",
+    "issued_at": "2026-12-28T22:20:57.086026+00:00",
     "horizon": "0-30 days",
     "classification": "sanctions-expansion-pressure-not-designation-probability",
     "score": 5.0,
@@ -211,17 +212,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-16T21:02:00.412135+00:00",
-        "score": 30.7,
-        "level": "BASELINE",
-        "components": {
-          "ofac_action_velocity": 64.4,
-          "sdn_delta_breadth": 0.0,
-          "official_posture_shift": 12.6,
-          "energy_market_dislocation": 24.9
-        }
-      },
       {
         "timestamp": "2026-10-17T04:18:09.977571+00:00",
         "score": 30.7,
@@ -2182,6 +2172,17 @@
       },
       {
         "timestamp": "2026-12-28T06:10:00.688452+00:00",
+        "score": 5.0,
+        "level": "BASELINE",
+        "components": {
+          "ofac_action_velocity": 0.0,
+          "sdn_delta_breadth": 0.0,
+          "official_posture_shift": 0.0,
+          "energy_market_dislocation": 24.9
+        }
+      },
+      {
+        "timestamp": "2026-12-28T22:20:57.086026+00:00",
         "score": 5.0,
         "level": "BASELINE",
         "components": {
