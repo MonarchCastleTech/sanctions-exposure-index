@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2026-12-27T22:10:54.097579+00:00",
+    "generated": "2026-12-28T06:11:47.086916+00:00",
     "mode": "partial",
     "sources": [
       "OFAC Sanctions List Service",
@@ -14,7 +14,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-27T22:09:07.799091+00:00",
+    "issued_at": "2026-12-28T06:10:00.688452+00:00",
     "horizon": "0-30 days",
     "classification": "sanctions-expansion-pressure-not-designation-probability",
     "score": 5.0,
@@ -32,8 +32,8 @@
         "current_7d_all_releases": 0,
         "prior_7d_designation_releases": 8,
         "baseline_weeks": 12,
-        "baseline_weekly_median": 4.5,
-        "anomaly_z": -1.21,
+        "baseline_weekly_median": 4.0,
+        "anomaly_z": -1.35,
         "themes": [],
         "evidence": [],
         "retained": true
@@ -129,8 +129,8 @@
         "score": 0.0,
         "current_7d_releases": 0,
         "current_weighted_term_rate": 0.0,
-        "baseline_weeks": 12,
-        "anomaly_z": -1.82,
+        "baseline_weeks": 11,
+        "anomaly_z": -2.02,
         "matched_release_count": 0,
         "relief_release_count": 0,
         "evidence": [],
@@ -211,17 +211,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-16T16:33:51.584924+00:00",
-        "score": 30.7,
-        "level": "BASELINE",
-        "components": {
-          "ofac_action_velocity": 64.4,
-          "sdn_delta_breadth": 0.0,
-          "official_posture_shift": 12.6,
-          "energy_market_dislocation": 24.9
-        }
-      },
       {
         "timestamp": "2026-10-16T21:02:00.412135+00:00",
         "score": 30.7,
@@ -2182,6 +2171,17 @@
       },
       {
         "timestamp": "2026-12-27T22:09:07.799091+00:00",
+        "score": 5.0,
+        "level": "BASELINE",
+        "components": {
+          "ofac_action_velocity": 0.0,
+          "sdn_delta_breadth": 0.0,
+          "official_posture_shift": 0.0,
+          "energy_market_dislocation": 24.9
+        }
+      },
+      {
+        "timestamp": "2026-12-28T06:10:00.688452+00:00",
         "score": 5.0,
         "level": "BASELINE",
         "components": {
@@ -120904,6 +120904,15 @@
         "source": "GoogleNews"
       },
       {
+        "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd3pydVU1bkN3RUhxZDBBUGRWcHAxc1I2endldUlhZDBxczhwdXRGbkdpMmQwdDhFVDZPa2Q3OWpST2xfcEI0T2llWjk1aDR5aHkwZTdaMUFPY0JiYUYtQWNrRnRyaF91VDRhVEhueXd2OHJqcUxYS0h5MDZidHhQemJtMmpGSFluVzlvN1VMX28xVGd1M2cwM2Nn?oc=5",
+        "domain": "apnews",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261221T225800Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Congress Passes Sweeping Export Controls Package, With Key Details To Follow In BIS Rulemaking",
         "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPRVpMdnAydDlBT2FuSWtEZ2VDemtNMlQxM2lTdlkzcGEzNjNGUm9kaF9KTmtTcEtNWGJQZnpwaVRvNWhlWnhkeDdPd0xVcXJVTXR1T2gtZVZhSDhXS3pNQWM4SV9qVUZXSjVkQi1IbGpYX2pHdnMzSUlYRTBPOWNHd2IzWFZ2RE03TjZCd25nalBPQnRFajVBRVBKLXVobVJ1dGtocU03eG9xYk5OODdjOGRUdllGcWYyLTFRTzlESnFMV0JzOVYwY1hzSDY4SGZuRUF2dTd1ckk0aHBwcXpnWUhLN1hEOEE0cXMxQld4cUJ0eXhlUnc?oc=5",
         "domain": "legal500",
@@ -120913,21 +120922,21 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Britain Removes Syriatel From Sanctions List, Lifting Asset Freeze: 6 outlets compared",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUlhZZUYtdkpGb2RtTEY1UWZRZml0RGRIYlJCbzRvQ254cE1tN3hnYWNEWXYxenRXb1hZUDFSM2QyX2gtSS1RcktmM2pzekVHTWE3ZGVnTzlmTEVaXzNGazQwNXMzOXByeGxnOU1xR2tJNXAxWll5MU1vRmpESjZzVWVGQndXQWtIeUxCUEIwaWVzRWRac1J6WlE0V2RfT09SaVJwOGxVQlpmSXFGQlVBU3NySDdkU3o4UzZj?oc=5",
+        "domain": "newscord",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261223T142231Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "EU's 22nd sanctions package: key changes for businesses",
         "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZW9YQlRwNVZVSk5QU1haeElVbXFJVk1fQVN0Q2g4WFlxMVVpOUYweEpELXRRNTJXdWVSaG5ja09LT1FpNTBGeXpzbDg4OWE3b0RaR1FZWTJyb2FGbDZfLTFCNmpwdXdORExHMXhPVUs5ajhLQ09sNVh2bjUxZ0lxbm9DV0NNQVZNRVh2dS1qQ3Y5UGtOVmtLaVNVZVE4Q2VRclBIb1JNX2pWbUtLNVExeGduLURwWFZhZHZjME5ISWVCcV83dzI5VG5fRUVyWG5B?oc=5",
         "domain": "fieldfisher",
         "language": "",
         "tone": 0,
         "seendate": "20261221T210529Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "‘War with China is a real possibility’: WA Rep. backs AI chip export controls as House passes bill",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaC1jLUVCRTl3WldnRzZfdEJjQkZNOEU1OHBYWjE1RTJfbUxBMzNNNzlGdTJlWElzVzNfM0h1QVdOMnJHN1hRZXlFY04ydHN0UjZGbkFFUWZVZHRIZ3NLd0hGNDhLRTZMOTVNZ211ZTAzb3NpaE1SdjBzWFBrM2Q1ZkQ0SHZqcWFoRkhlRlFZcC1CQVVSOGdHVHYtRnR6Q3M5QWQyRVVaSTd4a2QxYTBwQi00MGt0TEhmRkNMZEh1TVZYdEpvMHRGU2hYSkIxRzA1RnVGMkJKMHpteTNicjdvbjFPVHfSAfgBQVVfeXFMUFNpY2dlS2h5RHZ2TDRZWFFnMUEwY2RYVS1rUV8xVEN5bUtab1l4RWZxODM2NWRPS1FpSjJPdmtmZE1qdEZqdlZaeXB1ZTJ5elJlUjZCT1lyWlZIOXB3UDFBQ25rdFFEeXlLa3R2bEI5cTZvZDk4cjUyQkhOWVFkNE9kZFExNExtRlZHS2NESXF0cmVMSUc5bURVMEtYV3Y2anhwcWFrdDE5UXRwVjZyaHNoTWV0ZlJQLXVnTEZCQzMwclJEczlvcUppVk5JZV9oLVp5M1hseEkzVnotSkRla1BGcUZXR1ZTTjdLUkp4dDR4d2swTUFXeHk?oc=5",
-        "domain": "kiro7newsseattle",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261222T123656Z",
         "source": "GoogleNews"
       },
       {
@@ -120941,11 +120950,11 @@
       },
       {
         "title": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaHM2WHpTa0NtSXFiVzg0VzRMN0QySTNKM0FHLWtrak9LbzdGYVFEU3hiRmpHWXdZSVFUUnRYTGd1M0g4VGkyQndYUHJLNFVoT2wweVZ0eFlmSXNRZmdJajlXd0tFdkdjZE9rdmY5NW16WTByUVZhSUZUNDNKcERuLURXUEd3aWRqTmRtNmR6YUtRQXhsT1pSSHhhdmpWdmRjdTE3LW5ZVEVtRkhIdldvT2ZjWnNVN0ZQVk5IT21QU1RSQWVPdWJBaVMyZ3o3RTQ?oc=5",
-        "domain": "news4jax",
+        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPY0docTc1akdMZTdfZkNHeHhvdHVNa0d1cVpISGhsMnZQYWdBRkw0UFRMaEZHSHQ3bGVGMnhzQWRNeE9aSnlUeUxZelA4aVNNalR6M21PczdBUzYwR0p1LTJYX2NpVS1aR3JDaFJxV05Pd2NKaXBVQzNzbGt1LWtTWll3OHhIOG43azhoMVBSa0MtOE9xT3hiekFHN3pfckRXM29nanJzYzlPY3dieEJCOWxyajNYRXh6Wjg3UTJiSThib1JUeHBBRVF6a09UN0ZwUzdHNVlTRVA1cTVkbldHLV9iNlhXUFppNlM2NXhrS0R0VTc4bXhBTUtheHh3VDRiZDdZWTVJdXM?oc=5",
+        "domain": "idahostatejournal",
         "language": "",
         "tone": 0,
-        "seendate": "20261222T091659Z",
+        "seendate": "20261222T095246Z",
         "source": "GoogleNews"
       },
       {
@@ -120967,12 +120976,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Trump May Veto Republican AI Chip Export Bill Amid Jensen Huang Scandal",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb0ltYzljQXZQbG8tNVRtQjJaRlZZMmFDZkk5aWp2MkxTQ3A3bTZfRzhILXVkYzN3c1pPLW5JRTQ5T1ZJVDFxM0FGby1BYzhYdzBxLVB2S3NheDBPYXJuY1hqS3NWOGFCWjc5X0lPVUdlWnUzSmN0NUtaNFFiUnBjb3JUQVptR0VZZ1JBNWZLbkpIVElFMUhaamN2YktsZi1RQm5TVzBCUklnYUU?oc=5",
-        "domain": "newsweek",
+        "title": "Trump says he will sign export controls bill into law",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMm82eC14cnVCNlo3c3pZQjZtTFdKRTd3T3FhWUNkcXAzV3pqUWM5dDFvRXBFOEU2amtNeXZnZm9mN0xwZXlBdG4xdDFpTkJyaXo0cjBCTzVBWmhGWS05TWhseEFPY0NzdWw3WmRhS3BOSEhtWmlOTGo1cEx1VlNGLUJuUDR4NGNoalNkYzBGOHlCMUpQNmc?oc=5",
+        "domain": "yahoo",
         "language": "",
         "tone": 0,
-        "seendate": "20261223T171400Z",
+        "seendate": "20261225T020900Z",
         "source": "GoogleNews"
       },
       {
@@ -120994,6 +121003,15 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Congress Passed a Bill Meant to Tighten Export Controls of Tech. Company Stocks Are Feeling It.",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdm1YdG0teXZKbkJHYmczLWozQ3V5eU1sdzZMdWR4TWVaNEpWenpjWkdmb2lzdUlIZ3dLXzVHWkt1TmhRNWczZTJ6Q01DSHFZaWd1MDlVdTBCUXlkTXB5Y3B1TTZZcGstbGIybWItby1Lb1d4YVh6QjR3b2o3UVdjOExYSGk?oc=5",
+        "domain": "internationalbusinesstimes",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261223T110501Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "US and China extend trade truce for further six months",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYXBOYlVEcUZOSDZXbWVFRndQV085cUFOTWJwNENoM0RqYzk3NllZcFpOLWlMWVVJeVJsbHhIWDFWN2o4ejRfS3FabkIwN1dBMUFHck5oQjlOYVFLRWJ5ZGZsUzZob19EZnMyR1dvaWtmcVBaVmtLcWthLXR0SzlySGFkSllmNmxZc0NFdmRGQmRqc09FdmJ5aHYwcldYekxUUGhwS2psVE9TdndNaHF6NWE5OXdXZw?oc=5",
         "domain": "thenational",
@@ -121012,39 +121030,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "OKX to freeze KuCoin transfers for EU customers after sanctions",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV1dpY3dWZkJkX2Q3UFphUWRxaG14X1B4ckVrR2hEZkR1dDRFeExYZkV6Z3BKa1BNUWN1N0d4d19rNjZlZFRLamhiSlJ3b0J1Z1JTLXBxMHRJWjJTN3lJM2tYUlNmVjB1UXVpSDdvZ2RUdTJvNHBKU0g4V1VQUVJnUkhPcGJGQk1xY0dtUjQ0UjRmd0xz?oc=5",
-        "domain": "primexbt",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261221T120217Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "U.S. Semiconductor Export Controls and NVIDIA Credit Downgrade Sink New York Stocks",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbTZGaDVFSEtYR1ZGRVREQWVxZjA0SjhkeUVIR0dvVkZIa3ZQUVhndUQyTkRwQ290bm1ZY1ZWZzhUTUp1OWZzQVRMTi0xdlRXTDJ4SUNwN01XbDM4cEd4d3JBbjJXV1BWbHNCRVBJb3dPOEhqeGxiUjdOSERRVGhKWHBYZ0duRHVFSXpHZU13?oc=5",
         "domain": "news.google.com",
         "language": "",
         "tone": 0,
         "seendate": "20261222T234954Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Poland’s Nawrocki Vetoes Russia Sanctions Bill Over Free Speech",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjM5enpwTUdMdGNCR1lMTkk1UWphTkFkYUF2TmRQcFhDMVpPTUdUcV85cVoydXF5MzlPVFExVFVLaXY2VWF6UW1qWnRwWnNaZm83N0RXNTJUNGZvdGRjcUpFbjhvVTE2NW1zQThlcG9DNHZ3bjBnbzBZMkdjbjl6R2hmVkVleS1WRlFsdVBYd0d5ZXd0bDFERlkxRFRxbGpMZlJMQ244aUxNQWxzanRHZU8xLWZ5djVzTVJF?oc=5",
-        "domain": "clashreport",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261223T061900Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Export Controls Modernization Act Would Ban Nvidia Blackwell",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15cVZ0YUR4Y1JTdlNOX0ZTR1ZmV0pxOU1rZFdyN2tEcUQ4X3k2bG1KX2Y4aFNWbUNnQ0VqekIyaDhTQ29tNEExblFVT2YxVHM0UF94Nnd0U25vb2tlTU1URFlYNWZ3UQ?oc=5",
-        "domain": "memeburn",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261223T053417Z",
         "source": "GoogleNews"
       },
       {
@@ -121066,6 +121057,42 @@
         "source": "GoogleNews"
       },
       {
+        "title": "EU sanctions on KuCoin prompt OKX to freeze EU customer transfers",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB3NHdabUl2ek5VSC1mdVRKQmJrMlh3UG8wdVVBN3hGN0tVSUJKcVBmWnFYc0lacVliSjhXUDg3c0JDRjlyUXU2c0lRX3l3aDNPSWowZGU5bw?oc=5",
+        "domain": "cryptonews.net",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261221T215610Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Congress Passes AI Chip Export Controls: What It Means for China and the EU",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdzd3V09SczZOLUpCU1Z2UjJIQS11cVFIQXVpcUJlZGtBY0xWWDlTWlNlS3lPdFplaEkyMWhIY0pIcmJyTGtldE5WMkJ4VXk4bDJXN3JCbEZVRThqWlROTjc4a1dfUWdNTUl5eXk3RVA1TFRKZWNYeGJwZnpaM1Ntcmh0YXZmWWI3UnBYR1BJbm8tYkhCanU3cVR6c1BUZmdVZm9FZWNqVXN3aTg1UzdLLTln?oc=5",
+        "domain": "aroundprague",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261222T050806Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Poland’s Nawrocki Vetoes Russia Sanctions Bill Over Free Speech",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjM5enpwTUdMdGNCR1lMTkk1UWphTkFkYUF2TmRQcFhDMVpPTUdUcV85cVoydXF5MzlPVFExVFVLaXY2VWF6UW1qWnRwWnNaZm83N0RXNTJUNGZvdGRjcUpFbjhvVTE2NW1zQThlcG9DNHZ3bjBnbzBZMkdjbjl6R2hmVkVleS1WRlFsdVBYd0d5ZXd0bDFERlkxRFRxbGpMZlJMQ244aUxNQWxzanRHZU8xLWZ5djVzTVJF?oc=5",
+        "domain": "clashreport",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261223T061900Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Export Controls Modernization Act Would Ban Nvidia Blackwell",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15cVZ0YUR4Y1JTdlNOX0ZTR1ZmV0pxOU1rZFdyN2tEcUQ4X3k2bG1KX2Y4aFNWbUNnQ0VqekIyaDhTQ29tNEExblFVT2YxVHM0UF94Nnd0U25vb2tlTU1URFlYNWZ3UQ?oc=5",
+        "domain": "memeburn",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261223T053417Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "US and China agree six-month extension of Busan trade pact",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT3llZ0FBamFnbjhrNGJJcE93bVk2ak8zbnlmNHNkMFEwZG1FQ19fbWIzbnRZUkc5UjRlMXBJckVneWdlTGpibGFyRzBPQXlWQlJsUlJEeXIwY1ZYeFR5X21qaHoyS2w4QlVtYl9NbG5rUGJtR2hzMnF6aVVwUXpuY0l1bkllejVrRDdsaDJyZjlPTnFhM1lqTERmLVJEbFpERjY3ckhCTDg4TjRjcFlfMXcyVTk?oc=5",
         "domain": "afr",
@@ -121075,12 +121102,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "KuCoin Global Rejects EU Sanctions Inclusion and Vows Legal Challenge Over Transaction Ban",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWU1HUEVDTjcwTWhHY2Z0NUJXWmdJTmpLM21LT3FpNl8xRDhZTmtTQjd5SmVNUjBTNFlfbjBPMEpXeVBZSk91WVFlS0ZsMDhQQUNMOWI5dDlLQnpvQ0JnNlVHejlwQkNKRXdCeDRiQ1NuTHZ4alUyV282SjlzaVBDeHlDZW8xRlA5SUtVdDRNdGhjaG9vZkM2aExZUmtNQjRpbWhBaHdwRkw?oc=5",
-        "domain": "ffnews",
+        "title": "Congo approves stock market regulator ahead of planned 2027 launch",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYjYzenNvWV83X3p3V21Bcmh4d3VUaDYxZTBuRWhSMVhDU3JmbG9KbEV4OW5QRllzaEtSc3FhV1hFN0FHUlJEa09lUUdTMHktbmhuSEtnU2lhNDRKWFBKQ1RiTnRjWDJVTUp4T1JEZjkwV1dYMU1DN1ZGSTVnSkoxc1ZGd1lYY2U2alcxX2llX2FiT3UwN3pHSDFn?oc=5",
+        "domain": "mining.com",
         "language": "",
         "tone": 0,
-        "seendate": "20261222T215834Z",
+        "seendate": "20261221T192947Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Trump announces 100% tariff on US anthracite coal imports on national security grounds",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM2VQX2FyeDVld1JTZHhZS0ZuWTVVcURPLW9Ddl9CX1oxTFNJa19ja3VMZnlOOFY1OXI3aWVCNThQb0I3OGlwSGp0TjE5ZEpOQ0dHVXRFQThkSDV0cDZDNC1GYzVXZVlpcnJwRHVWMXlzcmdUcmJGWXZjaUloNnhSYmNBckFXRmlnSmtTSW1qOG5wLW1JZGd1ZWIyYW9FSVk0WTM1azNfSWxQRGtNeWl6eExHaw?oc=5",
+        "domain": "mining.com",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261221T221343Z",
         "source": "GoogleNews"
       },
       {
@@ -121093,21 +121129,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "EU sanctions regime against migrant smugglers starts with no one on the list",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVmlCNUhROFU0aHFSdVNyZ2Ryb01ELW9FRVdZNHp3Mnp1TVczXzJQZEcxQUJBdTdTbC1VTGtyb1M5dm1oX0I5eE5ieXJDZ0NXNm5hOUtvZkZKRXV3Z0FLMmFXdjhwZzRGMHB0a3R3ZU9DbHZlS055TWRDS2lLSkdrQTU1U1dleFU2UEZIY3pFOFBQTVBJRXBxMWRBMUcwaHJmQzFyR1NFZ29KSTBMYU1Oeg?oc=5",
-        "domain": "brusselssignal",
+        "title": "Trump Won’t Sign AI Chip Export Bill, but He Stops Short of Vetoing It",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMGJ6a3hwai1NdnNtY1ByZERCNURtSWx2ekdOb3hBTDU2cWU2cm5SVGY1MmUxbzFwdmRxM2xmNXpnZU9PX2lVbjNXdVRkdDVha05uQldpZHczZTNpU0hUX1hiSnJ6cGlUNHBGdXJUV3N3d0h4Vk9BNmxNNm1hMEJDNXhXLWJZeWNnaFluT0tIVXd4d3lyY09mQTNVdmRsdFpISFlqQUt3?oc=5",
+        "domain": "aroundprague",
         "language": "",
         "tone": 0,
-        "seendate": "20261221T060027Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "KuCoin Scraps Staff Year-End Bonuses, Cuts Executive Pay 30% After EU Russia Sanctions",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRTVFmNXF1bWxxMWw2UDVWZWE0ZkN4RjRnejA5dFRYQWR6Sm9CT0d1dXVxQi1GZERtUFh6cnBWOXlLa3c4QU84WjVXZkdOQk9RcWdGQw?oc=5",
-        "domain": "bloomingbit",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261221T114639Z",
+        "seendate": "20261227T221222Z",
         "source": "GoogleNews"
       },
       {
@@ -121147,12 +121174,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Media Reports Say KuCoin Has Cut Spending Amid EU Sanctions",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSm9BZlo3V1RjSW1pdFgyU1NlUEcyQl9vajVvOHRIZ29HNDdtdnRUbUxIWHRkeHk5UExXZHlYZVJBM1dRVFFTWXNKaVdNNXZSbW14OTJRVFpTX2k1TGZGMVQzNVpCNDhiOFV0WVFGbWdqUGlWa2lwYWtoeUtTZVVST091dURpc2Q3aDRnVHR3?oc=5",
-        "domain": "incrypted",
+        "title": "Trump Extends Trade Truce With China, Threatens South Korea With Troop Withdrawal",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOGJfZkllaldkSVpvZFg3QlZmeTVoTUpibE1jZjJoZU5KRmFrdnF6d0NRbEFuYl9qRTVpRzA0VkRZVE1najhQT0RuZXZiN1hCTHcxV1VtcVd1dFlCYTRWTHJOWXJXcmFtVTBCTk1WeWlDWURaSlM2LXpzMmY1UmxDV3pSS18?oc=5",
+        "domain": "news.google.com",
         "language": "",
         "tone": 0,
-        "seendate": "20261221T133342Z",
+        "seendate": "20261224T061730Z",
         "source": "GoogleNews"
       },
       {
@@ -121165,21 +121192,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Hyperliquid Restricts Frontend Access for Wallets Linked to KuCoin Following EU Sanctions",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc3paWVRQYjVsSmFXUFhlSlhUajhwOGo1UGJQNFI5Y0dZY3pod040VWNFdk9YSmFWTFgySE1XQnNRdEVZd2ZKZkYzSlJGVjlubmE5VUJRcHktRGZXUmlINHBCTVluZmlrQmhFemFKc0tkM2RXNVo2U3NwMDVTSERURGtNQmpLUnM5TnZ2SDROWFNVX3NERkU2YWgxYWpYSG1Pd2kyQ1pNc0FTeEhSemRHczBmbllsQQ?oc=5",
-        "domain": "financefeeds",
+        "title": "Media Reports Say KuCoin Has Cut Spending Amid EU Sanctions",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSm9BZlo3V1RjSW1pdFgyU1NlUEcyQl9vajVvOHRIZ29HNDdtdnRUbUxIWHRkeHk5UExXZHlYZVJBM1dRVFFTWXNKaVdNNXZSbW14OTJRVFpTX2k1TGZGMVQzNVpCNDhiOFV0WVFGbWdqUGlWa2lwYWtoeUtTZVVST091dURpc2Q3aDRnVHR3?oc=5",
+        "domain": "incrypted",
         "language": "",
         "tone": 0,
-        "seendate": "20261221T082521Z",
+        "seendate": "20261221T133342Z",
         "source": "GoogleNews"
       },
       {
-        "title": "KuCoin Scraps Year-End Bonuses for All Staff, Cuts Executive Pay 30% After EU Sanctions",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13UDh3TU1wd0RHNlY2aUJIcmdVQTNsaGJ3ZU03S1VoMW5pV3BsUTJPWFliSlliT0ZNOUthVEhYVEtWNXJ0TlhUVEFJQ2RaaWpMSzdoazRiLVBoMWF4aFhvaUdxSnFrTjBQb0lNZ3NEZjV5b1BpVFE?oc=5",
-        "domain": "biggofinance",
+        "title": "After EU Ban, Kucoin Slashes Bonuses and Pay. Should Customers Be Worried?",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ1pXRWZWQklwc0ZLZkpGZGxrTy1qTktmOXNwWDdJQkxTd1RFUWZ5b0x0NHpPVlFKUjNOdzQzT0NMMVZhR0M4TU9RazZmbndrTGttRkN2MVBMZWs4OGROMDc5YXpPQ3RmbzBsSEt6STQzNFVkTm5GcUFvS2ZTVFBkN3E0VWxOdEM3SzFHU0JZYTUyRGNIUUxQVm1BRnU2WVV1ZWRz?oc=5",
+        "domain": "bitcoinnews",
         "language": "",
         "tone": 0,
-        "seendate": "20261221T120500Z",
+        "seendate": "20261221T163000Z",
         "source": "GoogleNews"
       },
       {
@@ -121216,15 +121243,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20261224T191322Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Gov’t welcomes blocking of sanctions against Malong",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ielVVTzhIcUtrZmkwMUNRaDN4NWp3aVNDTTRCR1Z0VWl4VkRobnJuQV9mbFpZMVJrajN0Q1BRcDlzcXZDUHo4cjdDU3lpQkQtSFRTQWlOTXhHZy1WMVY0U0l0RGFwX1I3MXB0YmZB0gFzQVVfeXFMUDg5X0oxOGc5MExPd2pQWklNeWJWdlZMdlZreFZ1TWZjMUFUdkVJdmxZMGpvOTYxZ29BVkJ0TDlvTU52djJtWVlsR21rcU51Tlo5cjRROWJib3NkT1Etdmp5M1Y2NzU2QWtNWDJnZV8tTVZyTQ?oc=5",
-        "domain": "eyeradio",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261226T115909Z",
         "source": "GoogleNews"
       },
       {
@@ -121273,15 +121291,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "OKX joins Binance and Bybit in restricting KuCoin transactions",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ19ocTNHSTR5YjZSR2l3bmJjYU5rdVlaTmpoUFdrWGs5X2dLSmVNRHBtT3drOXVuVjBsamZxS1hUcGZaUFAzbkh1SE9PRVhNVm9MUmdFemh6dFdEUTR2YjAwSlQxSVk1VFF2RmE3dG94SjVhSnlqTnVZUUZFYWloNWJMWjlab05K?oc=5",
-        "domain": "tradersunion",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261221T144849Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "ASX Santa Rally Gathers Steam Amid Year End Buying",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc0RFLTR4NDN5N29tVUw0VjZ1aGQtTXk3VHMxQ1JZSTh5Z1JNNnpxcWlLMldVRTdnMjR3Wk1mejhzeGc0RExGV2JXNGZNY1ZtVEwxeEw1NkNBemZQMFZMeklFSVRMNnYyQk1NMXJQUmk4SlVhaDBFVlRacm5oU2VoT19RM2g1U0JKV2dhUlVBT1hXTlJCWGc?oc=5",
         "domain": "sharecafe",
@@ -121300,6 +121309,15 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Terror funding: Nigerian Govt freezes IPOB, others' assets",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUEJVMDA0RjFmemtxNzZmdTlDSE5GMnFmaTE0WlRyUjI5N1RSbnRyOVNkZi1KSlJzd0NCTzZGcDBUY2xlYUtMWHYzb1ZURms5QzdjYUVlM05OU09IaU5zX3hUbGlVRFFYZU8yM2dyQWFSTnA3NHJjVkdlSW9rT1pyVm9UcTBHa01DcUlScXl6N2t6dXVx?oc=5",
+        "domain": "dailypostnigeria",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261224T114754Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "The Ministry of Construction commented on rumors of a construction freeze in Bishkek.",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjF1WnR0b20zZFV6eFVjek5hSi1pd3hGN1ozX0FsLUlZQWxoVDRrWkM1b0JOcDI1R0pldTI4dVkwX3ZpN1ZiLWxmcmk4a2lEWS1MRUZUS0VfN2NpUzIxOGg2cDViWnhxT3VNS0RRc2RscWVwX2F2cDhiYmdJcVlXNlVkOWhUWjZOaUxVNFUwSTgxR1VQVVh0WUtvZmVnSFQxb2pMYUk2dGZya1JNVW0tNENvOXM?oc=5",
         "domain": "open.kg",
@@ -121309,30 +121327,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "EU sanctions KuCoin: OKX freezes transfers amid legal challenge",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEZWFULVZwdnFRSzA3Y25tR2Zad0pLSmw2YnhGcFYxc2VFWmJxbGFkYmlkV0VqNmtad19EcVoxQjhQb0ZaVEE4b0k3U0doeHFxTnAyamdnNExhOXBfbmRTSmR2azMxcGpXY3c?oc=5",
-        "domain": "thecryptonomist",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261221T120930Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "OKX Freezes KuCoin Deposits for EU Users Over Sanctions",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2eTlXZ3pEOGpxOWttbjhmSG9FdWZ2SS1RWkY3ZXRyTUpaSXo4MWZ0S003MURQTVZXSHVKeTRtdkJkRzBEZmllS2ZiVEowbzhlZ2FlVjNEeGpUWjhSQkV6RGlMWmN1UEFPNWhwclBR?oc=5",
         "domain": "coinlaw",
         "language": "",
         "tone": 0,
         "seendate": "20261221T124648Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "OKX Freezes KuCoin Transfers for EU Customers After EU Sanctions Package",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaGRYVGxkN2Y2Vmd5WnVnTUszNnN5Qzl3dTVLMGNZQ2Fac0tMcGVvUUI3cFA2eDJWV0pwM3luX2JGSU40YS0tcFdlck4tUzFYaldwSnJMbkFZVjlNNGNlMzFOaVpudmV4cTdyUlM1UkwzNnZqOGM1VndmZDdFa3NqUkRzZzg3NlRJaHAyYXoxbmxIMGlkam16YmpaU3czRmFidms0cjJGMWV1V1lIS0VQcQ?oc=5",
-        "domain": "thecryptotimes",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261221T104229Z",
         "source": "GoogleNews"
       },
       {
