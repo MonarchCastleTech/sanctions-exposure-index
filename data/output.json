@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2026-12-29T19:55:25.611963+00:00",
+    "generated": "2026-12-30T06:09:29.119732+00:00",
     "mode": "partial",
     "sources": [
       "OFAC Sanctions List Service",
@@ -14,7 +14,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-29T19:53:39.041761+00:00",
+    "issued_at": "2026-12-30T06:07:42.642983+00:00",
     "horizon": "0-30 days",
     "classification": "sanctions-expansion-pressure-not-designation-probability",
     "score": 5.0,
@@ -30,10 +30,10 @@
         "releases_considered": 99,
         "current_7d_designation_releases": 0,
         "current_7d_all_releases": 0,
-        "prior_7d_designation_releases": 7,
+        "prior_7d_designation_releases": 4,
         "baseline_weeks": 12,
-        "baseline_weekly_median": 4.5,
-        "anomaly_z": -1.52,
+        "baseline_weekly_median": 4.0,
+        "anomaly_z": -2.7,
         "themes": [],
         "evidence": [],
         "retained": true
@@ -129,8 +129,8 @@
         "score": 0.0,
         "current_7d_releases": 0,
         "current_weighted_term_rate": 0.0,
-        "baseline_weeks": 11,
-        "anomaly_z": -1.45,
+        "baseline_weeks": 12,
+        "anomaly_z": -4.14,
         "matched_release_count": 0,
         "relief_release_count": 0,
         "evidence": [],
@@ -211,17 +211,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-17T15:28:19.587292+00:00",
-        "score": 30.7,
-        "level": "BASELINE",
-        "components": {
-          "ofac_action_velocity": 64.4,
-          "sdn_delta_breadth": 0.0,
-          "official_posture_shift": 12.6,
-          "energy_market_dislocation": 24.9
-        }
-      },
       {
         "timestamp": "2026-10-17T20:31:07.527776+00:00",
         "score": 30.7,
@@ -2182,6 +2171,17 @@
       },
       {
         "timestamp": "2026-12-29T19:53:39.041761+00:00",
+        "score": 5.0,
+        "level": "BASELINE",
+        "components": {
+          "ofac_action_velocity": 0.0,
+          "sdn_delta_breadth": 0.0,
+          "official_posture_shift": 0.0,
+          "energy_market_dislocation": 24.9
+        }
+      },
+      {
+        "timestamp": "2026-12-30T06:07:42.642983+00:00",
         "score": 5.0,
         "level": "BASELINE",
         "components": {
@@ -120906,7 +120906,7 @@
       {
         "title": "US and China Agree to Extend Trade Truce by Another Six Months",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcV91OW9PLWMyN3NkRWtnR1k0eUpBN3h6YkV4U1B1MDdCMXBtNW0tczYtYTR5eVJUd0xKLUJlUWlZaDR1RENoZ2YtWDNuRTNQQkpaaGVCdHpVXzlhTjl5dmNlZXdYbzhweEIzVFpia0JmNl9DSlphMkVMNFBWb204MmViR3pMdkE0aWlwRTA4Q3lnTkd5TDRyV1dJaG9Pck1ld1lYQlA1clpoSDVv?oc=5",
-        "domain": "bloomberg.com",
+        "domain": "bloomberg",
         "language": "",
         "tone": 0,
         "seendate": "20261224T044500Z",
@@ -120931,21 +120931,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5",
-        "domain": "apnews",
+        "title": "Trump says he won’t sign chips export control bill but it will become law without him",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPXzl2THJNN055ckplSmxGbnVVOGRJN0tQU0V5cDU4dDZIS0tMYjAtQmI3dmdIX3JCREp3TTJxZXBJYVo1VjIxTjV3bHgzRWcydlJuUElvU0dxenVaVTVyNWtXc2w3S0ZScE45Rkw0RHd1QlRnaUg4REY4VkFuanRXVVVHaVE0WHRFdndtNUNlYVdrZFBNazlybkk1bS1sRDY0dnZfRl9pSktXM2F6Nl9mS080c3pXVjBiRndUMGNnWmJpZUx5Ui05WlFVR3lKM3k5eUJUR0xn?oc=5",
+        "domain": "click2houston",
         "language": "",
         "tone": 0,
-        "seendate": "20261222T225600Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "U.K. removes Syriatel from sanctions list, lifts asset freeze",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE41UUFxTWFvYW44R1hzN1VJWDF0NUdJMDVZenVXdER3N0VqWV94Vk5zMFkwQktGTnJGNGxmNC1YbmpXT2d3X3RtQ1AyNHc?oc=5",
-        "domain": "news.google.com",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261222T203907Z",
+        "seendate": "20261227T215410Z",
         "source": "GoogleNews"
       },
       {
@@ -120964,15 +120955,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20261224T060137Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNFF4Wm9DdkRYRUkzd1Z6UlJyTkdRUkZZMm5fZHptd0hSQ0FtTGpGVmZoR1dZT19jWFVaY2NyODRHN2hmTFkwOFZOV1cyMFB2VVhkYXFRZG8wLW8xVjN6TzJnV2xCRUktaHNlQlZFLVhJLWg1V0F6VGNWbmJtYTlDYUl3TksxNGRzUXl0dmVtM0VEaTd6WTNtUEpaa0I5VmxZTUVSVzNqUnVDTjR0c19MUnVLa2lxNlJzZ21NX3pHallsRXZXU0dLV3RUVWJINjFSRlE?oc=5",
-        "domain": "93.3thedrive",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261223T095111Z",
         "source": "GoogleNews"
       },
       {
@@ -121003,12 +120985,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "U.S. Semiconductor Export Controls and NVIDIA Credit Downgrade Sink New York Stocks",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbTZGaDVFSEtYR1ZGRVREQWVxZjA0SjhkeUVIR0dvVkZIa3ZQUVhndUQyTkRwQ290bm1ZY1ZWZzhUTUp1OWZzQVRMTi0xdlRXTDJ4SUNwN01XbDM4cEd4d3JBbjJXV1BWbHNCRVBJb3dPOEhqeGxiUjdOSERRVGhKWHBYZ0duRHVFSXpHZU13?oc=5",
-        "domain": "news.google.com",
+        "title": "US, China extend trade truce but Trump says he'll let controls on computer chip exports become law",
+        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOamRRQVRmNUNWeVJiT2I2bzhCb1ZPdU9fYl8wbmU3N0ZKMC1Ydld1OFJMbXZ5ZERLT2F3dFppT3JVeFBCWTJ4cnpnc2ZZX2RUaGcyOU1NcVBlT2ZzMkVhOTBfRVhJVkZyQ3hham5GeEFicVVwMkNIM2UwTTRqX3RLdlA4TW96V1hOMHJhaXl3Z3haYnd5czl2MXJqdTFvWjJfMGpydVZ1V252WG5GMlhZZEZqelRBUFJydzdmcnRvZHlTUlA1NEVWbXV4SFZUdlJCUzN2T3hFcGE5RHJwMTU4aF80T1JtYmlMdndXa0xiN1dnVmdNS1dkSlAxSWU0UzQ?oc=5",
+        "domain": "kvoa",
         "language": "",
         "tone": 0,
-        "seendate": "20261222T234954Z",
+        "seendate": "20261224T191700Z",
         "source": "GoogleNews"
       },
       {
@@ -121021,12 +121003,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Export Controls Modernization Act Would Ban Nvidia Blackwell",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15cVZ0YUR4Y1JTdlNOX0ZTR1ZmV0pxOU1rZFdyN2tEcUQ4X3k2bG1KX2Y4aFNWbUNnQ0VqekIyaDhTQ29tNEExblFVT2YxVHM0UF94Nnd0U25vb2tlTU1URFlYNWZ3UQ?oc=5",
-        "domain": "memeburn",
+        "title": "China vows to retaliate against US chip export controls",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5LME01eUUxYnVzQzREbTNnQ3lacng2VnA4SjZKWnIxMEsyWjJrUWtaT0lOY2pCbkRZTFU2cWdxaFpyS1NnQ21tUw?oc=5",
+        "domain": "dawn",
         "language": "",
         "tone": 0,
-        "seendate": "20261223T053417Z",
+        "seendate": "20261225T152040Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "US and China agree six-month extension of Busan trade pact",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT3llZ0FBamFnbjhrNGJJcE93bVk2ak8zbnlmNHNkMFEwZG1FQ19fbWIzbnRZUkc5UjRlMXBJckVneWdlTGpibGFyRzBPQXlWQlJsUlJEeXIwY1ZYeFR5X21qaHoyS2w4QlVtYl9NbG5rUGJtR2hzMnF6aVVwUXpuY0l1bkllejVrRDdsaDJyZjlPTnFhM1lqTERmLVJEbFpERjY3ckhCTDg4TjRjcFlfMXcyVTk?oc=5",
+        "domain": "afr",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261223T233100Z",
         "source": "GoogleNews"
       },
       {
@@ -121036,6 +121027,15 @@
         "language": "",
         "tone": 0,
         "seendate": "20261224T140300Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Fridman keeps $16bn claim against Luxembourg alive despite EU court defeat",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdmk0b01qb1p1aDBUemQtSElKMm5VMlZMcVJLOHJGTDJPVGdHLXRLZ0ZNWENxeHF4T1dVeXQ0Y000MFNuLWw5QWUyQm9DeUROU20xQ0ZKbjFQOXJPZzI1ekJ5UHoxOG9KUWVRSjZtVXF6SmdlTWpZeEFtUklZRU10YWhwbE1pWENWLW51U2ZMczdtUjl5ZXpqMFFfWUdPZw?oc=5",
+        "domain": "yahoofinance",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261226T130636Z",
         "source": "GoogleNews"
       },
       {
@@ -121066,48 +121066,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "China vows to retaliate against US chip export controls",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5LME01eUUxYnVzQzREbTNnQ3lacng2VnA4SjZKWnIxMEsyWjJrUWtaT0lOY2pCbkRZTFU2cWdxaFpyS1NnQ21tUw?oc=5",
-        "domain": "dawn",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261225T152040Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Fridman keeps $16bn claim against Luxembourg alive despite EU court defeat",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdmk0b01qb1p1aDBUemQtSElKMm5VMlZMcVJLOHJGTDJPVGdHLXRLZ0ZNWENxeHF4T1dVeXQ0Y000MFNuLWw5QWUyQm9DeUROU20xQ0ZKbjFQOXJPZzI1ekJ5UHoxOG9KUWVRSjZtVXF6SmdlTWpZeEFtUklZRU10YWhwbE1pWENWLW51U2ZMczdtUjl5ZXpqMFFfWUdPZw?oc=5",
-        "domain": "yahoofinance",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261226T130636Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "US and China agree six-month extension of Busan trade pact",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT3llZ0FBamFnbjhrNGJJcE93bVk2ak8zbnlmNHNkMFEwZG1FQ19fbWIzbnRZUkc5UjRlMXBJckVneWdlTGpibGFyRzBPQXlWQlJsUlJEeXIwY1ZYeFR5X21qaHoyS2w4QlVtYl9NbG5rUGJtR2hzMnF6aVVwUXpuY0l1bkllejVrRDdsaDJyZjlPTnFhM1lqTERmLVJEbFpERjY3ckhCTDg4TjRjcFlfMXcyVTk?oc=5",
-        "domain": "afr",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261223T233100Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "EU vows to defend its interests as U.S. Congress passes chip export controls law",
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOd25DUWxVRHBJdjRkVGlkZVpCUU1GbWduM1pmamh3TS16b3BCQlVYV3IyT2hOS2JBMHEwcklNVDBRS0dKaEZSUlQtRU9lVjIwMk9qVms1Mk9mLUJUMF9XcTk0aHp2bUlFelIwTkVNUW9sX1FvTXhjRExnYld2RjBFNlFCcExXUUlLa1VYeVVQb3BPYUdPUzJrZnZYSGFKZXE1blpnS3cwcnNrMUpXWWlYQ19KNWg4SDJDR1hjb1l3UmpWX0Z2T19BYWRMWQ?oc=5",
         "domain": "news.google.com",
         "language": "",
         "tone": 0,
         "seendate": "20261223T075200Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Nigeria freezes assets of 7 individuals, 4 companies over alleged terror financing",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLXNBeWRSSXk2STJQelgtVVpaTkFwMk5GZ1p2V2p0MjZ2andVRlNnRVRqUncyV0RDRnRjTTVickpmLVBoWmJtTXVaaThuSWUzYmlCRzVrbUU1ZW91Nlh3MXhjQ1JsY1hmUjJLT0lVQ253YXV4a1BEYk13LUx1d2RNcVJaVHN3QmFMaUtTWUhXRFA5UVdWZktrR1NoTVU2aUVNUW5kWEE1dFczY21IaE5hMlJWcko2OWJ4TU9FSFZR?oc=5",
-        "domain": "anadoluajans",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261223T032631Z",
         "source": "GoogleNews"
       },
       {
@@ -121129,12 +121093,39 @@
         "source": "GoogleNews"
       },
       {
+        "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9PXzNjUjNQdDdQZDg2REZqSGFwYUp3WDRJQlhjTWVFOFZlYTdPVUkyeDNQNjZLdzFvOGVySEJySlZCcW1kakxlTFlQNGtUVlh2TW9ZN3JhSmYxMHVMTkQ3Smc5OUliV0dYSXQ5Z1YyNTB4Ymg0bjFZOQ?oc=5",
+        "domain": "yahoonewscanada",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261225T215911Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Crypto Sanctions Jump 70% in 2026 as A7A5 Flows Drop 64%",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd0Z6MmFjaHFQN3JJMTdVWGpfaUpQMVBGOUsyNHJaWF9Oakk4MjBISGpMVE0ydjJjVS1saGVJaGZpMm53bEhucTRyaFA5SGlVcW5TRERjZVlrLXMyUmplVm1SSE94YW12U2RUY1BVY01ScEk2bW8yaDRMZTYwdEc0anpFcUl2cjl0UTAwa1ZaQ05hTWNHNWZsUjYtcUZkWW5UT29ncF8yYUJsT1FIblU1Tg?oc=5",
+        "domain": "financefeeds",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261224T150613Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Mission Signal | Coinbase patches exploited deposit bug | Dec 28",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5PckJpaWE0Sy1RUHZRbkpmUU1NMEoxX3dzVzJKWXJlMDZRSjVXZTNoMVJqdXJIS1FMMVR4OGQ5RkRXRjRtRmtYZldPdVVRTGxELTN6b1A1R2c4NWtsc09QUU13cGhCTE1hcXQzSnJ3dHFkUVYxc3ZIRFlfYw?oc=5",
         "domain": "buttondown",
         "language": "",
         "tone": 0,
         "seendate": "20261228T221005Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Crypto Sanctions Hit Record 73 in 2026 as Sanctioned Inflows Drop 32% to $59.9B",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1SWZYWVFBeWZmWUhWNGhscURPdXFQeENfOWRySm5OQTRmeGVlU0VTLS0xTHJHcTF2M1BwVHVpTDd5MTNYem1oa2IzLXZrb1J1WHhRRVlteWJGS2xDUjlkeWl5LTZudlZHMUJYLUFrN3JYR29MWXc?oc=5",
+        "domain": "biggofinance",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261224T153500Z",
         "source": "GoogleNews"
       },
       {
@@ -121147,15 +121138,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Trump Extends Trade Truce With China, Threatens South Korea With Troop Withdrawal",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOGJfZkllaldkSVpvZFg3QlZmeTVoTUpibE1jZjJoZU5KRmFrdnF6d0NRbEFuYl9qRTVpRzA0VkRZVE1najhQT0RuZXZiN1hCTHcxV1VtcVd1dFlCYTRWTHJOWXJXcmFtVTBCTk1WeWlDWURaSlM2LXpzMmY1UmxDV3pSS18?oc=5",
-        "domain": "news.google.com",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261224T061730Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "China Sheds US Treasuries, Builds Gold Buffer as Taiwan Strait Tensions Mount",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LUERUNkZ5eTJfSWRwcGNpWXdFMFVNak9tMlpyaHI3U1NsUWl1QnRPZEl4ZDdMNk9Bd204bG9BcjhGM2N6TEt2VTBOOXFnMDk1T3UzUl96LV9EMkZSZWJ4NGdRUWE3dDhobWFoeVNaM1pLbXhHV2c?oc=5",
         "domain": "biggofinance",
@@ -121165,12 +121147,30 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Trump Extends Trade Truce With China, Threatens South Korea With Troop Withdrawal",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOGJfZkllaldkSVpvZFg3QlZmeTVoTUpibE1jZjJoZU5KRmFrdnF6d0NRbEFuYl9qRTVpRzA0VkRZVE1najhQT0RuZXZiN1hCTHcxV1VtcVd1dFlCYTRWTHJOWXJXcmFtVTBCTk1WeWlDWURaSlM2LXpzMmY1UmxDV3pSS18?oc=5",
+        "domain": "news.google.com",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261224T061730Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Beijing threatens retaliation if Trump signs US chip bill",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15YVFpTkhZbUZoZWpVOXNSR2k1MVQ3QkJNS2tGV2JVQlp2RF83RHJTUFVSWjBIX09sTHRkLTJJT2NjVktJcWh2OGRKdzhDR1RUT2tMWmNJQjdJNE1XZmFfdTF3dkhuVnB5d0FBTy1BOVg2Y3c?oc=5",
         "domain": "kursivmedia",
         "language": "",
         "tone": 0,
         "seendate": "20261225T070501Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "China weighs broader rare earth export curbs in showdown over U.S. chip bill, sources say: Reuters exclusive",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWGNyeFE1M2t1RVlMbjYwemtfci1PS3BPZXFkb2JVSk1UOTVfRzF3VkhraW1uN2NDYnNzUG5lZ3BjU2VLcHFOUUtyeFdpNnZqdjE2MjdGb25BSGFGS01uVjNzbE9XSEYtajlJZHhUaThKakJGb2JBMy1IaDJqWDBCdWp5VjlobmJWYVBhRzVoOXJuaGh0eWhCM1ZmWHRGd1RSeXZ3ZzNQQjJHNUNYS2RiMC1ZMkRpSUVuNExBd1R2MnM0RlNsQWREWVNYN0dzTTZRWmoxMjdSU3Z2cnh5X1E?oc=5",
+        "domain": "ctvnews",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261223T104951Z",
         "source": "GoogleNews"
       },
       {
@@ -121201,21 +121201,21 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Chile orders open-ended halt of Anglo’s Los Bronces mine",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOR2VnQVBGMTVBSENJVVlWTV8tVkVnM3ZJN2tZVk9ZME1PSEwwY2NNRjhBMDBFWDc2T1R4SlpPa3FwT1I3bWdldEdmM1dVWWNWLXN5eHJiYk9UMTJheXp4QnJtbUtqWGtxZVVJQUJEUXpybktmQlh0SUF4Xy1XV1A3ZzhMZWg1Zw?oc=5",
+        "domain": "mining.com",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261224T004548Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "US and China extend trade truce to July 10, 2027",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM0t5WUF5b0xkb1h2a1Jsa0tyTXRpLXZZNk1SUW0zSXlydG9tYmtNNGxEQ1lYX1R3UnhJZnN2V19QekQ4N09FUFhFU0J5Tjk2OEVSYldoMi1XTzdHUDloS05aUGotdU84VnNPQUpqUzlMZkNvemNyQTRYRDI0Mkk4b0xGUWJhMzFG?oc=5",
         "domain": "dailyvoiceofasia",
         "language": "",
         "tone": 0,
-        "seendate": "20261225T010433Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Syrian Court Sentences Akram Salloum Al-Abdullah To Death For Torture Leading To Deaths: 10 outlets compared",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVzdRT1B0S3dnX2JmUEtOYlNCcnlySEdWNDhRUF9yTWtVR0pVZXF1NU41UzRobTVFREozNGw1VkptRFdJU1M0X0gxUDZRWlI0anFfcU5kVlBEdmJLZmNUOTFZWlAyQ1VHOTlCTEJKY2cwMk9EM05GZmI1T1pNanFONGNDR1c2UGNfdF82cWF5c0dJZmdGNzY4c19WUmVoaGQxZUdQeVd2bWp4X2FJaTFxWnQ3R0Q4VVBHYjBDYUVQT1B3NlVUbTR0eGd2OVk5SEU?oc=5",
-        "domain": "newscord",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261223T164013Z",
+        "seendate": "20261224T113034Z",
         "source": "GoogleNews"
       },
       {
@@ -121225,6 +121225,15 @@
         "language": "",
         "tone": 0,
         "seendate": "20261224T191322Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Bybit Freezes $604,095 Tied to Coinbase Hack",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BZGhQUlZxM25zdS1HSXFMM3JfdERxbkdmMnVWWFpUQzJqRVpvcEtZVEtJUzFnNlpZYUZIcHlqbXQxQnZ5bFpQek1ZbWdnX1pjUVp0Zg?oc=5",
+        "domain": "bloomingbit",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261226T062313Z",
         "source": "GoogleNews"
       },
       {
@@ -121246,6 +121255,15 @@
         "source": "GoogleNews"
       },
       {
+        "title": "World: EU sanctions Iran Guards over closure of Hormuz",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaWFTWTFZei1jVl9ORDN1LXpBUWlKWkFlUEVkZC1ad2Z0d2Vkd3ktOTZjNEoyU1g4Rm4zaFc2dDJwalhocVNMRC1tTXRNNF9XRmlhV0hrbnVMV1BJZC0yZ3ZhT2tpSTI3dGhYUW9ONW1JaVliY0hrUlRPbjhFUkJ6azZuUlhzYVIxSDVOOU14NGxWeWVmYXdrT1d1REFSV3Y3bDZpQkJwTng?oc=5",
+        "domain": "newvision.co.ug",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261228T130005Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Somali region rejects UN claim linking officer to Al-Shabaab",
         "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLThFd1FqRnhIakFTWm16WDRGbW11U21nclJJaUNPT3AxeFZYaWgyUU5nOVNiaXQ5YXAwUXFZVV9DZnduMWpsV2w4dEFTMnZfUWFXcUdsSXAtQ0Q5Wl9vWkJGVXFLb01OVDhkRDVKTkhjdjQ3cDc1Wlhmdm1raFZOMEstdl9Sbm5vRENBcnIyYTF4bFNJSWFMUkgwdlpQR0lmcGRQck0zUHQ?oc=5",
         "domain": "somaliatoday",
@@ -121255,21 +121273,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Russia bans entry to 16 executives of Japanese companies — The Japan Times",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ1Rydmt4RmJBTlp5alhNb3RuLWdxbVhMVHJmT0huaFlYeW9oOUlVclFVN0R5YnRlUElncXNqMVAtZHVOSk4tbzNIZDhSNEFTTkNaazRQZ3B1NGF0TUp5c0RXSGd2MHR1TkhPUzJmcU01OE9IUE1aVVFFTmJhdHZ3WGV0b3JNV1h5N09vZ3ZsS1hqZkhSdDUyeXJMZC05MjQ0djNHVEE2VjVHZw?oc=5",
-        "domain": "ua.news",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261225T020002Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "US Democrats Seek to Block Trump Military Action Against Cuba: What’s Next for the S&P 500",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWi1SMG9wOVU4MnlyM29WZ1kwR0k0YmlDSHBBQnZMRHVodHR3elJZVk5FN2N6a2JNZXVRUGZrdFlSLTBuYXJzb2xfdGpUb1Z2MFVlWjVObUtjdTRpeDcwcFl5c3pmaU96cWROcWRleFlPbUxsREZuOTdFV2hBQ2F1c3FIRkRZZlNvbWEyM0VyakNzVVl0VzJrRFdmbjc1eTRmcVFOVk9qTQ?oc=5",
         "domain": "tradingkey",
         "language": "",
         "tone": 0,
         "seendate": "20261229T013736Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "BIS Delays AI Chip Export Controls as China Smuggling Concerns Grow",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QWk9ZLVR3bC13UmtUajQ0RU54VXItbEVTV2JDT1ZDbU1OVWZUZDBKZ0VoOThhN3pLdkZEdWV5RFlWUEZRLTgyeHB0akxQckhtMWF3TF9YSWNNSEZH?oc=5",
+        "domain": "cwibc.co.id",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261223T103553Z",
         "source": "GoogleNews"
       },
       {
@@ -121300,15 +121318,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "ASX Santa Rally Gathers Steam Amid Year End Buying",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc0RFLTR4NDN5N29tVUw0VjZ1aGQtTXk3VHMxQ1JZSTh5Z1JNNnpxcWlLMldVRTdnMjR3Wk1mejhzeGc0RExGV2JXNGZNY1ZtVEwxeEw1NkNBemZQMFZMeklFSVRMNnYyQk1NMXJQUmk4SlVhaDBFVlRacm5oU2VoT19RM2g1U0JKV2dhUlVBT1hXTlJCWGc?oc=5",
-        "domain": "sharecafe",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261224T021653Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Nigeria freezes assets of seven people and four firms tied to Ansaru, IPOB and ISWAP",
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdWo0QV9IY0pCbEFwb2ZxaW9xYmhTYXpCR1l0VGE0c1FpWW1QdXdaNDBqU0RLZFFJUGxTQ3l4cFVqMTlWTTdGaHp3Y0pKNEQ5dzAwRXFqUVhSLW1zc1JDQkFWd3BPNWVuajNGU3NuOTRBaG1tcWFlSTBPOG1nVFNGdXBDU0MzdHpuWmVkXzZvMzlqaWs?oc=5",
         "domain": "3news",
@@ -121333,15 +121342,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20261224T120149Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Russia Moves to Restore US Flights After 5-Year Freeze, But Major Hurdles Remain",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRkxMTXljUXNqVXpDX0JVREZFSU5VdVBZTjVPR01ONUdUMjFmR3dVU0lUUzB6YXlOZUU2UTRDUjVJSjJMNGk2YkF1QUJWcmdGcDJlRnFwTHN5X3E2YzRSZzluZzVCVkJaVDN1ZVhSOENvMHBZYWU1b0Z3aHdsalJVbEhteWREOEQ5LWtOenNSRVZuLXRQc09nS1VxRkNCNUZ5a3VFc3I4QQ?oc=5",
-        "domain": "aviationa2z",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261228T233500Z",
         "source": "GoogleNews"
       }
     ]
