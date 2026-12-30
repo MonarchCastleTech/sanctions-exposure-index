@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2026-12-30T14:18:32.872946+00:00",
+    "generated": "2026-12-30T23:34:05.442471+00:00",
     "mode": "partial",
     "sources": [
       "OFAC Sanctions List Service",
@@ -14,7 +14,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-30T14:16:46.533379+00:00",
+    "issued_at": "2026-12-30T23:32:18.849870+00:00",
     "horizon": "0-30 days",
     "classification": "sanctions-expansion-pressure-not-designation-probability",
     "score": 5.0,
@@ -211,17 +211,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-18T04:24:11.241799+00:00",
-        "score": 30.7,
-        "level": "BASELINE",
-        "components": {
-          "ofac_action_velocity": 64.4,
-          "sdn_delta_breadth": 0.0,
-          "official_posture_shift": 12.6,
-          "energy_market_dislocation": 24.9
-        }
-      },
       {
         "timestamp": "2026-10-18T10:57:41.738635+00:00",
         "score": 30.7,
@@ -2182,6 +2171,17 @@
       },
       {
         "timestamp": "2026-12-30T14:16:46.533379+00:00",
+        "score": 5.0,
+        "level": "BASELINE",
+        "components": {
+          "ofac_action_velocity": 0.0,
+          "sdn_delta_breadth": 0.0,
+          "official_posture_shift": 0.0,
+          "energy_market_dislocation": 24.9
+        }
+      },
+      {
+        "timestamp": "2026-12-30T23:32:18.849870+00:00",
         "score": 5.0,
         "level": "BASELINE",
         "components": {
@@ -120904,30 +120904,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "What to know about how new US chip export curbs would impact China and the world",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcTQwa0FVWFBuR2tyZWNGYjlxSWNiaW8zTFJmbUprVkN3T3V0SFFZalhVNzBiMkt5c280U1BMdU1FZG1EUUNFLVNLYUR1ZWJVX21xc193MVBnTUN0UEhDZFE5WTRjT1FmUXEtVTlXekZWa3NYTU0tcjZsVzZhdWwwWTNiLWpKbVhfWUI3NmpoNHo4S0k?oc=5",
-        "domain": "apnews",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261228T183800Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "US and China Agree to Extend Trade Truce by Another Six Months",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcV91OW9PLWMyN3NkRWtnR1k0eUpBN3h6YkV4U1B1MDdCMXBtNW0tczYtYTR5eVJUd0xKLUJlUWlZaDR1RENoZ2YtWDNuRTNQQkpaaGVCdHpVXzlhTjl5dmNlZXdYbzhweEIzVFpia0JmNl9DSlphMkVMNFBWb204MmViR3pMdkE0aWlwRTA4Q3lnTkd5TDRyV1dJaG9Pck1ld1lYQlA1clpoSDVv?oc=5",
         "domain": "bloomberg",
         "language": "",
         "tone": 0,
         "seendate": "20261224T044500Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Nvidia’s $115.8B Quarter Meets Export-Control Scrutiny",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRktjZjZrSjlPR0xmZ3R0Y3ZsYy1UYUt3RG5xbWxHYU11ZndCRjhVQlZlMFY0QkdDVE83aFNaRDc2NHBUcmxMMTZBNDlvVVZjZnIyVDBVcXBDU1VQWGxObW5jcHFPemxPUVVpZFpmR05JLUdCay12WHpDVWZlS3JVc3lQaW5NbDlDWENoSnNkSU5iaFkz?oc=5",
-        "domain": "shattered.io",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261227T083846Z",
         "source": "GoogleNews"
       },
       {
@@ -120958,12 +120940,30 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Nvidia’s $115.8B Quarter Meets Export-Control Scrutiny",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRktjZjZrSjlPR0xmZ3R0Y3ZsYy1UYUt3RG5xbWxHYU11ZndCRjhVQlZlMFY0QkdDVE83aFNaRDc2NHBUcmxMMTZBNDlvVVZjZnIyVDBVcXBDU1VQWGxObW5jcHFPemxPUVVpZFpmR05JLUdCay12WHpDVWZlS3JVc3lQaW5NbDlDWENoSnNkSU5iaFkz?oc=5",
+        "domain": "shattered.io",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261227T083846Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Trump says he won’t sign chips export control bill but it will become law without him",
         "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPXzl2THJNN055ckplSmxGbnVVOGRJN0tQU0V5cDU4dDZIS0tMYjAtQmI3dmdIX3JCREp3TTJxZXBJYVo1VjIxTjV3bHgzRWcydlJuUElvU0dxenVaVTVyNWtXc2w3S0ZScE45Rkw0RHd1QlRnaUg4REY4VkFuanRXVVVHaVE0WHRFdndtNUNlYVdrZFBNazlybkk1bS1sRDY0dnZfRl9pSktXM2F6Nl9mS080c3pXVjBiRndUMGNnWmJpZUx5Ui05WlFVR3lKM3k5eUJUR0xn?oc=5",
         "domain": "click2houston",
         "language": "",
         "tone": 0,
         "seendate": "20261227T215410Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Why Stablecoin Winners Will Build Before Final Rules",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMTU3S1lZLXZrZzN5YmNFS3BDSXFzYXkwZU16UHU5WE80R2wySjFJbWxXMnkzejVLM1lZa3VPTkN0UGdRQTVtaFk0LWZuY2ZLMkpkNnQydFB1Z0NWVUE3ZWpseS1JUC1tQkVDUUZ6cUFPWk5oYXk1aU03RHZnV1hCUXlwNHlCeTNEczkzYk55aFZkeUZLVzNEV0E1dGJjWkRnOXJJSl9uTzBrZzRjUHJjblllZ2NaY2ROVENGRmlodTN0bktlMnc?oc=5",
+        "domain": "fticonsulting",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261228T080000Z",
         "source": "GoogleNews"
       },
       {
@@ -121021,12 +121021,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "US and China agree six-month extension of Busan trade pact",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT3llZ0FBamFnbjhrNGJJcE93bVk2ak8zbnlmNHNkMFEwZG1FQ19fbWIzbnRZUkc5UjRlMXBJckVneWdlTGpibGFyRzBPQXlWQlJsUlJEeXIwY1ZYeFR5X21qaHoyS2w4QlVtYl9NbG5rUGJtR2hzMnF6aVVwUXpuY0l1bkllejVrRDdsaDJyZjlPTnFhM1lqTERmLVJEbFpERjY3ckhCTDg4TjRjcFlfMXcyVTk?oc=5",
-        "domain": "afr",
+        "title": "Fridman keeps $16bn claim against Luxembourg alive despite EU court defeat",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdmk0b01qb1p1aDBUemQtSElKMm5VMlZMcVJLOHJGTDJPVGdHLXRLZ0ZNWENxeHF4T1dVeXQ0Y000MFNuLWw5QWUyQm9DeUROU20xQ0ZKbjFQOXJPZzI1ekJ5UHoxOG9KUWVRSjZtVXF6SmdlTWpZeEFtUklZRU10YWhwbE1pWENWLW51U2ZMczdtUjl5ZXpqMFFfWUdPZw?oc=5",
+        "domain": "yahoofinance",
         "language": "",
         "tone": 0,
-        "seendate": "20261223T233100Z",
+        "seendate": "20261226T130636Z",
         "source": "GoogleNews"
       },
       {
@@ -121039,21 +121039,30 @@
         "source": "GoogleNews"
       },
       {
+        "title": "What Is CAATSA? Section 231 and the Sanctions Menu",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5YYXp4cVRERjhOWV85NmNWZGxCNmRVZ1pRcGh6OTNzaDI4OS05YmpNQWE2OEpnM1hHd3hnVTRyRE5VVUhMZW5EUWlLU21RZnplOXVzdHdmZFVJdmZQQ0FkX3BGcEtOZ0FjaTBGR0xB?oc=5",
+        "domain": "envantermedya",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261225T094000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "“China Could Lose Computing Power, Southeast Asia Its Customers”: Tighter U.S. Controls Put AI Infrastructure Expansion Strategies on Alert, Shake Prospects for a Prolonged Semiconductor Boom",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5UUzk0Z2pGREZlTWZnNkN4dzVEOGxjbVRCX29wcnFkSnNGX1M2X2ktaVRiNmZFOWJDaEd6RGFHV3lndHNsTEVOOFFwWWEybVJMdkxsQWQ4VQ?oc=5",
+        "domain": "economy.ac",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261228T164012Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "The FCA Rewrites Its Sanctions Guidance: Is Your Business Ready?",
         "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb2xxRTRZc0lreGJQVjZ1LW0xbC15MDNoSjdSajVDYkl2MUpJNnVlNDhsODZqQ2pXNUVSSDF1S25PbFFKamxhRlBxOWVwT3FlbEl2a3NxeG5TTmVSZDhEbnBOTnMzZ2U4VFBxTm9oeGJCdlljZl8td3JULVQ4cGNfS2RXWGREd2VyWTVxQmxVNXVYc1NFV0hHcmI5dU5DdHVsWUw5RV9jTTRUUmJhbmtiQ29wMUVSNVNILUV0ZFdJTlM3ZndiMjNTV2hSazlyQQ?oc=5",
         "domain": "legal500",
         "language": "",
         "tone": 0,
         "seendate": "20261228T192228Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Fridman keeps $16bn claim against Luxembourg alive despite EU court defeat",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdmk0b01qb1p1aDBUemQtSElKMm5VMlZMcVJLOHJGTDJPVGdHLXRLZ0ZNWENxeHF4T1dVeXQ0Y000MFNuLWw5QWUyQm9DeUROU20xQ0ZKbjFQOXJPZzI1ekJ5UHoxOG9KUWVRSjZtVXF6SmdlTWpZeEFtUklZRU10YWhwbE1pWENWLW51U2ZMczdtUjl5ZXpqMFFfWUdPZw?oc=5",
-        "domain": "yahoofinance",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261226T130636Z",
         "source": "GoogleNews"
       },
       {
@@ -121066,12 +121075,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "What Is CAATSA? Section 231 and the Sanctions Menu",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5YYXp4cVRERjhOWV85NmNWZGxCNmRVZ1pRcGh6OTNzaDI4OS05YmpNQWE2OEpnM1hHd3hnVTRyRE5VVUhMZW5EUWlLU21RZnplOXVzdHdmZFVJdmZQQ0FkX3BGcEtOZ0FjaTBGR0xB?oc=5",
-        "domain": "envantermedya",
+        "title": "Crypto Sanctions Hit Record 73 in 2026 as Sanctioned Inflows Drop 32% to $59.9B",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1SWZYWVFBeWZmWUhWNGhscURPdXFQeENfOWRySm5OQTRmeGVlU0VTLS0xTHJHcTF2M1BwVHVpTDd5MTNYem1oa2IzLXZrb1J1WHhRRVlteWJGS2xDUjlkeWl5LTZudlZHMUJYLUFrN3JYR29MWXc?oc=5",
+        "domain": "biggofinance",
         "language": "",
         "tone": 0,
-        "seendate": "20261225T094000Z",
+        "seendate": "20261224T153500Z",
         "source": "GoogleNews"
       },
       {
@@ -121090,15 +121099,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20261228T221005Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Crypto Sanctions Hit Record 73 in 2026 as Sanctioned Inflows Drop 32% to $59.9B",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1SWZYWVFBeWZmWUhWNGhscURPdXFQeENfOWRySm5OQTRmeGVlU0VTLS0xTHJHcTF2M1BwVHVpTDd5MTNYem1oa2IzLXZrb1J1WHhRRVlteWJGS2xDUjlkeWl5LTZudlZHMUJYLUFrN3JYR29MWXc?oc=5",
-        "domain": "biggofinance",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261224T153500Z",
         "source": "GoogleNews"
       },
       {
@@ -121129,15 +121129,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Bahamian Sanctions: When will the Government Move to Freeze Assets?",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZlI3cW5iQnFmNC1CaGVwbjltRG44WUQ4ZV9UR0hJVGpiWVl6eE1uLTA4Um1sX2tTM09TZFB0VTUyTEdTeUxoYWtPTlV1TUV0TDExN2NzODJ3aEx4LUFWOU5nWHZzSENwODRrUjNwT2JVc1hvQ24tR1pCQXFaQWlSNzFZV2duXzU0S1FNMUVhWDJUSW1iemZIS0xFdHFQOUNHNURvaUw0ZkRJNHMyY29uODdaU2hOQdIBrAFBVV95cUxQLTFRcjBfWmZwbGhldVRvNDJ5eDltRnlaRlA2LWlVWGlGS1NYVk1ET1Vnd1FEdFYyY1RLbl91NFdMa1c5dXEwQUxJRTJCeElOdWpueGhnSmFGN2tHTzVPUWlOSUhlN1UzMVkzQWhEWHVMLTloQndqdUlrb1psVFJGLTNBX215WGstQ2FXeHA0VEpSR2p3UkpnWTJ0VHV4RVQ4SUVUdE9MR3VBRlM1?oc=5",
-        "domain": "magneticmedia",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261224T010958Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Syrian former Al-Nusrah Front leader remains on UN global sanctions list after fresh details update",
         "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQVkxUDBCemVmNktIVUVIMU5IaG80LTdNRXA5Q0NpSkR6clZKRVZCYnUtNUxIX0x1RTZXRXYwX25GZmhNVzJKTTAtZmZZTzctWmI5eTFQVnV6ZUpiTnFidWczVzNmRDBKdms3WXhPNTM5MnNwSnhodlkxQjdUX1ItcEdrajFVVkFsOFJRU2tqbEZ3QVFObDdvbWJIZnYwVW1wSTVneENnMGJGRnRRNmhnSUdiZlViUGJXODB6SzRfc01EdWYzeHJQeTBKVXA2Y3FfX2tpbEgtSkM?oc=5",
         "domain": "theeastleighvoice",
@@ -121147,21 +121138,21 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Bahamian Sanctions: When will the Government Move to Freeze Assets?",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZlI3cW5iQnFmNC1CaGVwbjltRG44WUQ4ZV9UR0hJVGpiWVl6eE1uLTA4Um1sX2tTM09TZFB0VTUyTEdTeUxoYWtPTlV1TUV0TDExN2NzODJ3aEx4LUFWOU5nWHZzSENwODRrUjNwT2JVc1hvQ24tR1pCQXFaQWlSNzFZV2duXzU0S1FNMUVhWDJUSW1iemZIS0xFdHFQOUNHNURvaUw0ZkRJNHMyY29uODdaU2hOQdIBrAFBVV95cUxQLTFRcjBfWmZwbGhldVRvNDJ5eDltRnlaRlA2LWlVWGlGS1NYVk1ET1Vnd1FEdFYyY1RLbl91NFdMa1c5dXEwQUxJRTJCeElOdWpueGhnSmFGN2tHTzVPUWlOSUhlN1UzMVkzQWhEWHVMLTloQndqdUlrb1psVFJGLTNBX215WGstQ2FXeHA0VEpSR2p3UkpnWTJ0VHV4RVQ4SUVUdE9MR3VBRlM1?oc=5",
+        "domain": "magneticmedia",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261224T010958Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Rare-Earth stocks retreat after US-China trade truce extension",
         "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMVV4U2JzVC1uV0xlZ2JhOWx5N0YzZTljbHAxczBjNUhsM1p6RFZ2Q3NkRS1YbmRGWU1mdkxENC1ndWJEU05qcDVMd3JTZWJHa2YydnZ4c3Bjb0xZRF9JWkU2azRVNUNWUHRXSFdFLVI0X1lpUmNtV21BVmRZdlllXzFzc3E1X3prZnBXTFpnQnkyUzNNNmJic3pLaUpFSGpIQ1lReTA5bVBSQ2NzekF6SzBUY19LbXlGLXZsX25oVV9mV0VyLTJlQXY5WDNUTllqcXh6c0Fn0gHcAUFVX3lxTE1mMkphTjRNZVc2YURvOEJybEVvT1MtY19XQ21pNnVHcGl1V2VHOVhlSmQzYWdCYmtzTHZfOUVRdFBBc3VjR1lkeklPX2o2OXYxSzJGNGFNTGE5WUh5aENGLWxTc2F2VWxzd2ZadUV2bGNfVk4wSDRYQlJkMWM3cjh1OUYtSVNtZ0lFa2MxOGMtbWhmejd6Uzd0d3EtaXZXSU5hb0hzak05Q0hJTEpBakltbjdoMU4tX0FRVE9mdy1XMFQ0ZjdvcDU0cWMxOEZkNjc5YV9DOE1YbkpIa1I?oc=5",
         "domain": "businessline",
         "language": "",
         "tone": 0,
         "seendate": "20261224T033543Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "UK-Sanctioned Persia International Bank Asks Court for Administration",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZUx4Y05seXdDVWdNbXJoMG11SFFLTmpyLUtCVXpmc0Jtc3ZVQnJVdXExQW9VR0ZfWDF3aEVDVTNZR0VRTzRsWTVUMFNRUXhvNGZPX0V2SDJHdFh4eEpLdnhJUUl4VzY2ZkVwS3hBVk9kRm1fMnFITVlDWnNybm1pMTBFaEJXVEZKQzlCZHJWZnk4eUN6RXpMQ1IyVDk1OExDWVczZjFzM3pfdw?oc=5",
-        "domain": "leaprate",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261223T164239Z",
         "source": "GoogleNews"
       },
       {
@@ -121306,24 +121297,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20261230T051800Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "US Seized $1.2B of Binance's Stolen Crypto as $2.7B Froze",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15c3BUZjhqcWxrUUIybDg1Sm1Gc25FTzhHRy1OdnotTmxsaG1GTnRONmk2M3V5ZkpsUDdYY0JDSDBGZGJObkcyd05SLUIyMnJpUk16RWhXdU9EZzAzT3NSVXJlM1VEZGxSRlFSeXZKNkpTV1QwOWc?oc=5",
-        "domain": "altcoinbuzz",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261226T153944Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "KuCoin EU Sanctions: Why Are Crypto Users Facing AML Flags?",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TUTRFbkRId1E2aU5qd1FIM2Q4TmkzdUZyQ3hEaWF5dExRdUFZS1h3MThZMDkwYzA3cExKMFhIVFZsNU9zemN4NVE2REZmelRCYjV2azRaVzQtenlUdVBzaGFGTktvWVQ1R0h0cEZ2SC1yYlRTM0RSemhwQ24?oc=5",
-        "domain": "coingabbar",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261229T063200Z",
         "source": "GoogleNews"
       },
       {
