@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2026-12-30T23:34:05.442471+00:00",
+    "generated": "2026-12-31T06:08:19.803513+00:00",
     "mode": "partial",
     "sources": [
       "OFAC Sanctions List Service",
@@ -14,7 +14,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-30T23:32:18.849870+00:00",
+    "issued_at": "2026-12-31T06:06:33.203587+00:00",
     "horizon": "0-30 days",
     "classification": "sanctions-expansion-pressure-not-designation-probability",
     "score": 5.0,
@@ -33,7 +33,7 @@
         "prior_7d_designation_releases": 4,
         "baseline_weeks": 12,
         "baseline_weekly_median": 4.0,
-        "anomaly_z": -2.7,
+        "anomaly_z": -1.35,
         "themes": [],
         "evidence": [],
         "retained": true
@@ -130,7 +130,7 @@
         "current_7d_releases": 0,
         "current_weighted_term_rate": 0.0,
         "baseline_weeks": 12,
-        "anomaly_z": -4.14,
+        "anomaly_z": -1.66,
         "matched_release_count": 0,
         "relief_release_count": 0,
         "evidence": [],
@@ -211,17 +211,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-18T10:57:41.738635+00:00",
-        "score": 30.7,
-        "level": "BASELINE",
-        "components": {
-          "ofac_action_velocity": 64.4,
-          "sdn_delta_breadth": 0.0,
-          "official_posture_shift": 12.6,
-          "energy_market_dislocation": 24.9
-        }
-      },
       {
         "timestamp": "2026-10-18T15:47:57.798714+00:00",
         "score": 30.7,
@@ -2182,6 +2171,17 @@
       },
       {
         "timestamp": "2026-12-30T23:32:18.849870+00:00",
+        "score": 5.0,
+        "level": "BASELINE",
+        "components": {
+          "ofac_action_velocity": 0.0,
+          "sdn_delta_breadth": 0.0,
+          "official_posture_shift": 0.0,
+          "energy_market_dislocation": 24.9
+        }
+      },
+      {
+        "timestamp": "2026-12-31T06:06:33.203587+00:00",
         "score": 5.0,
         "level": "BASELINE",
         "components": {
@@ -120904,15 +120904,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "US and China Agree to Extend Trade Truce by Another Six Months",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcV91OW9PLWMyN3NkRWtnR1k0eUpBN3h6YkV4U1B1MDdCMXBtNW0tczYtYTR5eVJUd0xKLUJlUWlZaDR1RENoZ2YtWDNuRTNQQkpaaGVCdHpVXzlhTjl5dmNlZXdYbzhweEIzVFpia0JmNl9DSlphMkVMNFBWb204MmViR3pMdkE0aWlwRTA4Q3lnTkd5TDRyV1dJaG9Pck1ld1lYQlA1clpoSDVv?oc=5",
-        "domain": "bloomberg",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261224T044500Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "U.S. and China Extend Trade Truce to July 2027 as Trump Says He Will Sign New Chip Curbs",
         "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1SM0tjUkZSN19Tclh4c2taNEo3d3pmeW5ld1gxbDlqeGYzNWRnNTNjcFZsajUtaVBkbC1BNjY5d1d2VklyOFRJdVNDMWE0ZjlFZjl1ckE0dGFnNE1jcFFQNWlsd1NuM2h5Q24yb2x4LUdnSWZCOU44ampRUHlXdw?oc=5",
         "domain": "latintimes",
@@ -120963,16 +120954,7 @@
         "domain": "fticonsulting",
         "language": "",
         "tone": 0,
-        "seendate": "20261228T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "US and China extend trade truce for further six months",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYXBOYlVEcUZOSDZXbWVFRndQV085cUFOTWJwNENoM0RqYzk3NllZcFpOLWlMWVVJeVJsbHhIWDFWN2o4ejRfS3FabkIwN1dBMUFHck5oQjlOYVFLRWJ5ZGZsUzZob19EZnMyR1dvaWtmcVBaVmtLcWthLXR0SzlySGFkSllmNmxZc0NFdmRGQmRqc09FdmJ5aHYwcldYekxUUGhwS2psVE9TdndNaHF6NWE5OXdXZw?oc=5",
-        "domain": "thenational",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261224T060137Z",
+        "seendate": "20261230T210454Z",
         "source": "GoogleNews"
       },
       {
@@ -120991,6 +120973,15 @@
         "language": "",
         "tone": 0,
         "seendate": "20261224T164437Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Japan sanctions 35 Russia-linked vessels in new crackdown on Moscow",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPajZzTGU1bjJ0V09zZENELWVzaUQyMHZQN2tRNGtTZGtxRC1xX0w5eHNqZ1pLRGxNRDZtLXhFUGhHUTNSbjV5Tk1DNkl0OGthOEJSLXVvVEx2TWEzSnFTcU0xX3d2TS0zSFRLcWpuWFZxOFROYmRxVFd0SVRrR1hsMi1kSmRuejgxYlk2aEw5UXNrQ1BCaTlCeWc5ejlhZk9qcEd1a2IwWHF3V002cFhkRGstbjIwRDB0NG5GM3o2UQ?oc=5",
+        "domain": "shippingtelegraph",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261228T080000Z",
         "source": "GoogleNews"
       },
       {
@@ -121030,15 +121021,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Nvidia Surges 4% as U.S.-China Trade Truce Extends",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOajd1bFVoX2NIMUZoQ1llejJUanZRaEQ3MS1wM0xydlV5WkNpSUV2dkJOdjZCOXI3a0ZFZ1R6Y3hBOEZoWlo2eTRlOENQN21NUk13Z0ZvazFvZ05lZ1VBbzlOWjl1aVd1aXNTRTRFN3RLYm1rRnBxekRLQkJxc0ZnVk5XYjBEbkNHNUhNMWR3?oc=5",
-        "domain": "news.google.com",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261223T234736Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "What Is CAATSA? Section 231 and the Sanctions Menu",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5YYXp4cVRERjhOWV85NmNWZGxCNmRVZ1pRcGh6OTNzaDI4OS05YmpNQWE2OEpnM1hHd3hnVTRyRE5VVUhMZW5EUWlLU21RZnplOXVzdHdmZFVJdmZQQ0FkX3BGcEtOZ0FjaTBGR0xB?oc=5",
         "domain": "envantermedya",
@@ -121057,39 +121039,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "The FCA Rewrites Its Sanctions Guidance: Is Your Business Ready?",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb2xxRTRZc0lreGJQVjZ1LW0xbC15MDNoSjdSajVDYkl2MUpJNnVlNDhsODZqQ2pXNUVSSDF1S25PbFFKamxhRlBxOWVwT3FlbEl2a3NxeG5TTmVSZDhEbnBOTnMzZ2U4VFBxTm9oeGJCdlljZl8td3JULVQ4cGNfS2RXWGREd2VyWTVxQmxVNXVYc1NFV0hHcmI5dU5DdHVsWUw5RV9jTTRUUmJhbmtiQ29wMUVSNVNILUV0ZFdJTlM3ZndiMjNTV2hSazlyQQ?oc=5",
-        "domain": "legal500",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261228T192228Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "EU Adopts 22nd Package Against Russia & Parallel Sanctions On Belarus",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZmFaM3NmSzNjUWhwMmlISDhtdlk5SDlYOHZuN3Fsb2VZb0FLSndmMzBGaWJhb3poUFJEcDJWRTJYSVYycnJaSFJqNlF4Ukg0azUwZXpZaWp0ZlY3SGpZajB1aUdxU2NqeHI3QjFkcy1CQmRkYUVWY0dhUy1DSDRrVWtOeldxY0JsRlpMWHkzOE9TX3I2OGxyYlJaNUpHc2p5cnhib20wTVJyZXJRVjFUREJTNUlsUG9ReW4wNm1CSkdRNzVPb2NLckIxazBvRlU?oc=5",
-        "domain": "legal500",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261228T152253Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Crypto Sanctions Hit Record 73 in 2026 as Sanctioned Inflows Drop 32% to $59.9B",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1SWZYWVFBeWZmWUhWNGhscURPdXFQeENfOWRySm5OQTRmeGVlU0VTLS0xTHJHcTF2M1BwVHVpTDd5MTNYem1oa2IzLXZrb1J1WHhRRVlteWJGS2xDUjlkeWl5LTZudlZHMUJYLUFrN3JYR29MWXc?oc=5",
         "domain": "biggofinance",
         "language": "",
         "tone": 0,
         "seendate": "20261224T153500Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Crypto Sanctions Jump 70% in 2026 as A7A5 Flows Drop 64%",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd0Z6MmFjaHFQN3JJMTdVWGpfaUpQMVBGOUsyNHJaWF9Oakk4MjBISGpMVE0ydjJjVS1saGVJaGZpMm53bEhucTRyaFA5SGlVcW5TRERjZVlrLXMyUmplVm1SSE94YW12U2RUY1BVY01ScEk2bW8yaDRMZTYwdEc0anpFcUl2cjl0UTAwa1ZaQ05hTWNHNWZsUjYtcUZkWW5UT29ncF8yYUJsT1FIblU1Tg?oc=5",
-        "domain": "financefeeds",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261224T150613Z",
         "source": "GoogleNews"
       },
       {
@@ -121102,21 +121057,30 @@
         "source": "GoogleNews"
       },
       {
+        "title": "EU Adopts 22nd Package Against Russia & Parallel Sanctions On Belarus",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZmFaM3NmSzNjUWhwMmlISDhtdlk5SDlYOHZuN3Fsb2VZb0FLSndmMzBGaWJhb3poUFJEcDJWRTJYSVYycnJaSFJqNlF4Ukg0azUwZXpZaWp0ZlY3SGpZajB1aUdxU2NqeHI3QjFkcy1CQmRkYUVWY0dhUy1DSDRrVWtOeldxY0JsRlpMWHkzOE9TX3I2OGxyYlJaNUpHc2p5cnhib20wTVJyZXJRVjFUREJTNUlsUG9ReW4wNm1CSkdRNzVPb2NLckIxazBvRlU?oc=5",
+        "domain": "legal500",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261228T152253Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "The FCA Rewrites Its Sanctions Guidance: Is Your Business Ready?",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb2xxRTRZc0lreGJQVjZ1LW0xbC15MDNoSjdSajVDYkl2MUpJNnVlNDhsODZqQ2pXNUVSSDF1S25PbFFKamxhRlBxOWVwT3FlbEl2a3NxeG5TTmVSZDhEbnBOTnMzZ2U4VFBxTm9oeGJCdlljZl8td3JULVQ4cGNfS2RXWGREd2VyWTVxQmxVNXVYc1NFV0hHcmI5dU5DdHVsWUw5RV9jTTRUUmJhbmtiQ29wMUVSNVNILUV0ZFdJTlM3ZndiMjNTV2hSazlyQQ?oc=5",
+        "domain": "legal500",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261228T192228Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Cardano's New Standard Lets Issuers Freeze and Seize Tokens: Is Your ADA Safe?",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ma0hkdGlfcmE5SmNBYm9BZEVpbTVfNHI1WU95VHNvRndCcktHQXBXUXl6b1YxUXdWNVhsUXRFN1BkREdSMVFoY2hXbzlIcEZfYzVqeVJ6ZjFFZEQ3UFFqbE9fRGNXdGhrVTlMcU5HTkZqa2pZ?oc=5",
         "domain": "beincrypto",
         "language": "",
         "tone": 0,
         "seendate": "20261224T124911Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "China Sheds US Treasuries, Builds Gold Buffer as Taiwan Strait Tensions Mount",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LUERUNkZ5eTJfSWRwcGNpWXdFMFVNak9tMlpyaHI3U1NsUWl1QnRPZEl4ZDdMNk9Bd204bG9BcjhGM2N6TEt2VTBOOXFnMDk1T3UzUl96LV9EMkZSZWJ4NGdRUWE3dDhobWFoeVNaM1pLbXhHV2c?oc=5",
-        "domain": "biggofinance",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261228T020600Z",
         "source": "GoogleNews"
       },
       {
@@ -121138,21 +121102,39 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Bahamian Sanctions: When will the Government Move to Freeze Assets?",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZlI3cW5iQnFmNC1CaGVwbjltRG44WUQ4ZV9UR0hJVGpiWVl6eE1uLTA4Um1sX2tTM09TZFB0VTUyTEdTeUxoYWtPTlV1TUV0TDExN2NzODJ3aEx4LUFWOU5nWHZzSENwODRrUjNwT2JVc1hvQ24tR1pCQXFaQWlSNzFZV2duXzU0S1FNMUVhWDJUSW1iemZIS0xFdHFQOUNHNURvaUw0ZkRJNHMyY29uODdaU2hOQdIBrAFBVV95cUxQLTFRcjBfWmZwbGhldVRvNDJ5eDltRnlaRlA2LWlVWGlGS1NYVk1ET1Vnd1FEdFYyY1RLbl91NFdMa1c5dXEwQUxJRTJCeElOdWpueGhnSmFGN2tHTzVPUWlOSUhlN1UzMVkzQWhEWHVMLTloQndqdUlrb1psVFJGLTNBX215WGstQ2FXeHA0VEpSR2p3UkpnWTJ0VHV4RVQ4SUVUdE9MR3VBRlM1?oc=5",
-        "domain": "magneticmedia",
+        "title": "China Sheds US Treasuries, Builds Gold Buffer as Taiwan Strait Tensions Mount",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LUERUNkZ5eTJfSWRwcGNpWXdFMFVNak9tMlpyaHI3U1NsUWl1QnRPZEl4ZDdMNk9Bd204bG9BcjhGM2N6TEt2VTBOOXFnMDk1T3UzUl96LV9EMkZSZWJ4NGdRUWE3dDhobWFoeVNaM1pLbXhHV2c?oc=5",
+        "domain": "biggofinance",
         "language": "",
         "tone": 0,
-        "seendate": "20261224T010958Z",
+        "seendate": "20261228T020600Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Rare-Earth stocks retreat after US-China trade truce extension",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMVV4U2JzVC1uV0xlZ2JhOWx5N0YzZTljbHAxczBjNUhsM1p6RFZ2Q3NkRS1YbmRGWU1mdkxENC1ndWJEU05qcDVMd3JTZWJHa2YydnZ4c3Bjb0xZRF9JWkU2azRVNUNWUHRXSFdFLVI0X1lpUmNtV21BVmRZdlllXzFzc3E1X3prZnBXTFpnQnkyUzNNNmJic3pLaUpFSGpIQ1lReTA5bVBSQ2NzekF6SzBUY19LbXlGLXZsX25oVV9mV0VyLTJlQXY5WDNUTllqcXh6c0Fn0gHcAUFVX3lxTE1mMkphTjRNZVc2YURvOEJybEVvT1MtY19XQ21pNnVHcGl1V2VHOVhlSmQzYWdCYmtzTHZfOUVRdFBBc3VjR1lkeklPX2o2OXYxSzJGNGFNTGE5WUh5aENGLWxTc2F2VWxzd2ZadUV2bGNfVk4wSDRYQlJkMWM3cjh1OUYtSVNtZ0lFa2MxOGMtbWhmejd6Uzd0d3EtaXZXSU5hb0hzak05Q0hJTEpBakltbjdoMU4tX0FRVE9mdy1XMFQ0ZjdvcDU0cWMxOEZkNjc5YV9DOE1YbkpIa1I?oc=5",
-        "domain": "businessline",
+        "title": "Rare earth stocks fall after US-China trade truce extension",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRlVCbFRFUl9jOXRzSmVTQXZjdXBBVHNneE1tcFpIdzZ3dzRFLWQyOE4yQ1Z3WEZQX19JcXVyZjFoT0ZHckxBQ25BMUp2M0l1XzgyRmVweVp5WWNuRUFGUFJ3MFVXZzY2Wk1SSkRjOVhiOS1jZ2Z4aUVveFJYNGo0eWdrcmptRUoweDNpek50cHBNbEh6WVNrMFlB0gGfAUFVX3lxTE1penhnT0JiSGkzX3RJYzFBRHEtMnBsdmRYOVVZdWFLZExlVEpOMTVEQnloU05VTlhOcEZtdlVUQVMwektOd0FmWmNXMkJneDZSSWhvWld4Sl8wYXdMX0ZzYlZMb2RITVN6LTFMT1lMR3hUaW13bFJnbktHNnlObFhfN0ZIZVJPWWZuMVNpU25PTldJdmRJa20wb1JvY2RSVQ?oc=5",
+        "domain": "theprint",
         "language": "",
         "tone": 0,
-        "seendate": "20261224T033543Z",
+        "seendate": "20261224T075542Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "US and China agree to extend trade truce by another six months",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNVpXNjA5eFBtOHh2SVRIR3hLRW5iWGI4TF9lTlVpaUZLT1RONjF5cmRjZEJ0dlZRRXlzTnMzZjZMZHh3U2pHN0hhV0oyOXJ4c3BhM09Uc1ltRlVEQ2NtVGxSTEQwUC1UbHdFeFBHVjNSQ1dielN0eU1rYzJJQjM3WWhzQ0tQMGgyYUNmUUhsR0xQNFdaSE9ycU9YNnNvYlliYjBqUjhGRTRWOTNzMkE?oc=5",
+        "domain": "moneyweb",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261224T073022Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "US and China extend trade truce to July 10, 2027",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM0t5WUF5b0xkb1h2a1Jsa0tyTXRpLXZZNk1SUW0zSXlydG9tYmtNNGxEQ1lYX1R3UnhJZnN2V19QekQ4N09FUFhFU0J5Tjk2OEVSYldoMi1XTzdHUDloS05aUGotdU84VnNPQUpqUzlMZkNvemNyQTRYRDI0Mkk4b0xGUWJhMzFG?oc=5",
+        "domain": "dailyvoiceofasia",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261224T113034Z",
         "source": "GoogleNews"
       },
       {
@@ -121171,15 +121153,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20261226T062313Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "British Intelligence Exposes Russian Cyber Offensive Against NATO Energy Infrastructure",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3k0SHNnRmxub2ZFczZnM1lsY0h1OUtWc3RDOC1xbVF1cHI5bFBzYVAtSEktcEdicHhWVUNyWjhjQWNVVjRkaUFjMlJPTXozNWhER1Y2SFBsUFRJVU5WSFJZVlBRVkhQekhrS2VJX3AwbFdxOG5Ba3gtdWZ2bldfc3lKWlhiTkRKd0NMdmpFbHpYdl9qUDNsQ2djamRQeFNScEQzeVI2MVh3U1Q2NFE?oc=5",
-        "domain": "usaherald",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261229T171448Z",
         "source": "GoogleNews"
       },
       {
