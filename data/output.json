@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2027-01-01T06:43:11.794528+00:00",
+    "generated": "2027-01-01T19:47:21.003122+00:00",
     "mode": "partial",
     "sources": [
       "OFAC Sanctions List Service",
@@ -14,7 +14,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2027-01-01T06:41:25.385002+00:00",
+    "issued_at": "2027-01-01T19:45:34.555428+00:00",
     "horizon": "0-30 days",
     "classification": "sanctions-expansion-pressure-not-designation-probability",
     "score": 5.0,
@@ -211,17 +211,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-19T13:01:48.957103+00:00",
-        "score": 33.6,
-        "level": "BASELINE",
-        "components": {
-          "ofac_action_velocity": 72.9,
-          "sdn_delta_breadth": 0.0,
-          "official_posture_shift": 12.6,
-          "energy_market_dislocation": 24.9
-        }
-      },
       {
         "timestamp": "2026-10-19T22:18:18.914218+00:00",
         "score": 37.2,
@@ -2182,6 +2171,17 @@
       },
       {
         "timestamp": "2027-01-01T06:41:25.385002+00:00",
+        "score": 5.0,
+        "level": "BASELINE",
+        "components": {
+          "ofac_action_velocity": 0.0,
+          "sdn_delta_breadth": 0.0,
+          "official_posture_shift": 0.0,
+          "energy_market_dislocation": 24.9
+        }
+      },
+      {
+        "timestamp": "2027-01-01T19:45:34.555428+00:00",
         "score": 5.0,
         "level": "BASELINE",
         "components": {
@@ -120922,6 +120922,24 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Trump says he won’t sign chips export control bill but it will become law without him",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPXzl2THJNN055ckplSmxGbnVVOGRJN0tQU0V5cDU4dDZIS0tMYjAtQmI3dmdIX3JCREp3TTJxZXBJYVo1VjIxTjV3bHgzRWcydlJuUElvU0dxenVaVTVyNWtXc2w3S0ZScE45Rkw0RHd1QlRnaUg4REY4VkFuanRXVVVHaVE0WHRFdndtNUNlYVdrZFBNazlybkk1bS1sRDY0dnZfRl9pSktXM2F6Nl9mS080c3pXVjBiRndUMGNnWmJpZUx5Ui05WlFVR3lKM3k5eUJUR0xn?oc=5",
+        "domain": "click2houston",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261227T215410Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Nvidia’s $115.8B Quarter Meets Export-Control Scrutiny",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRktjZjZrSjlPR0xmZ3R0Y3ZsYy1UYUt3RG5xbWxHYU11ZndCRjhVQlZlMFY0QkdDVE83aFNaRDc2NHBUcmxMMTZBNDlvVVZjZnIyVDBVcXBDU1VQWGxObW5jcHFPemxPUVVpZFpmR05JLUdCay12WHpDVWZlS3JVc3lQaW5NbDlDWENoSnNkSU5iaFkz?oc=5",
+        "domain": "shattered.io",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261227T083846Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Why Stablecoin Winners Will Build Before Final Rules",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMTU3S1lZLXZrZzN5YmNFS3BDSXFzYXkwZU16UHU5WE80R2wySjFJbWxXMnkzejVLM1lZa3VPTkN0UGdRQTVtaFk0LWZuY2ZLMkpkNnQydFB1Z0NWVUE3ZWpseS1JUC1tQkVDUUZ6cUFPWk5oYXk1aU03RHZnV1hCUXlwNHlCeTNEczkzYk55aFZkeUZLVzNEV0E1dGJjWkRnOXJJSl9uTzBrZzRjUHJjblllZ2NaY2ROVENGRmlodTN0bktlMnc?oc=5",
         "domain": "fticonsulting",
@@ -120949,21 +120967,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Nvidia’s $115.8B Quarter Meets Export-Control Scrutiny",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRktjZjZrSjlPR0xmZ3R0Y3ZsYy1UYUt3RG5xbWxHYU11ZndCRjhVQlZlMFY0QkdDVE83aFNaRDc2NHBUcmxMMTZBNDlvVVZjZnIyVDBVcXBDU1VQWGxObW5jcHFPemxPUVVpZFpmR05JLUdCay12WHpDVWZlS3JVc3lQaW5NbDlDWENoSnNkSU5iaFkz?oc=5",
-        "domain": "shattered.io",
+        "title": "A Chinese brand's clock parts help keep the electronics of Russia's Kh-69 missile in step, yet no sanctions list Euromaidan Press checked names the brand",
+        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPRTBQRVo5SGY0U1BjeERRUkstU29BbWlraDZtQzJuYXVsZG15VzE0c3VrNVFUdjdqZkFRRUZwS2ZWWUJpeVZWd25lY3lEanh2LVVJS2E5QUVKN2VwSzBzaTlPdTJvbU5rRm5kMXZGOEw1V2lDeERKNVhVaEFoN3hxUkIyS3U4VzNOdnowVTBDb1VsZkprTmZoNU9CcXZrSWF0SXlQblp4SDZCYW1CRExJMlA2VFBGYlZydGZzRC1ubGFDX2tiRW80VjdVYXRuSkRpLWFUeHpXWjdDYWJqMV91WU5lTHd2cFRRMmtUU3B5bHl1TWMwYWVXeVZWcXlGWWJBUkwzd1dnSjFKU3Vybmw5TFhFQXFpdlNkOFE?oc=5",
+        "domain": "euromaidanpress",
         "language": "",
         "tone": 0,
-        "seendate": "20261227T083846Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Trump says he won’t sign chips export control bill but it will become law without him",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPXzl2THJNN055ckplSmxGbnVVOGRJN0tQU0V5cDU4dDZIS0tMYjAtQmI3dmdIX3JCREp3TTJxZXBJYVo1VjIxTjV3bHgzRWcydlJuUElvU0dxenVaVTVyNWtXc2w3S0ZScE45Rkw0RHd1QlRnaUg4REY4VkFuanRXVVVHaVE0WHRFdndtNUNlYVdrZFBNazlybkk1bS1sRDY0dnZfRl9pSktXM2F6Nl9mS080c3pXVjBiRndUMGNnWmJpZUx5Ui05WlFVR3lKM3k5eUJUR0xn?oc=5",
-        "domain": "click2houston",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261227T215410Z",
+        "seendate": "20261231T153639Z",
         "source": "GoogleNews"
       },
       {
@@ -120976,48 +120985,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "A Chinese brand's clock parts help keep the electronics of Russia's Kh-69 missile in step, yet no sanctions list Euromaidan Press checked names the brand",
-        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPRTBQRVo5SGY0U1BjeERRUkstU29BbWlraDZtQzJuYXVsZG15VzE0c3VrNVFUdjdqZkFRRUZwS2ZWWUJpeVZWd25lY3lEanh2LVVJS2E5QUVKN2VwSzBzaTlPdTJvbU5rRm5kMXZGOEw1V2lDeERKNVhVaEFoN3hxUkIyS3U4VzNOdnowVTBDb1VsZkprTmZoNU9CcXZrSWF0SXlQblp4SDZCYW1CRExJMlA2VFBGYlZydGZzRC1ubGFDX2tiRW80VjdVYXRuSkRpLWFUeHpXWjdDYWJqMV91WU5lTHd2cFRRMmtUU3B5bHl1TWMwYWVXeVZWcXlGWWJBUkwzd1dnSjFKU3Vybmw5TFhFQXFpdlNkOFE?oc=5",
-        "domain": "euromaidanpress",
+        "title": "AI giants must rapidly report safety breaches under US states’ new laws",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSUN1X1hrTi00aTZTUnh3ZEkzUTR1SmpybUV1bk9keHpfWGRXbkM4cEN6Y2R1cUE5MlFicnRxMFlqZng4TXZtUlcxd2JwSlBIQkxSbUJSR2Q2cnBRbXVaS3JKeGZrV2hTdFJaZjFrWWgzSWpCNVYzaHlxaE5wM1d2OWwySmo?oc=5",
+        "domain": "financialtimes",
         "language": "",
         "tone": 0,
-        "seendate": "20261231T153639Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Mission Signal | Coinbase patches exploited deposit bug | Dec 28",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5PckJpaWE0Sy1RUHZRbkpmUU1NMEoxX3dzVzJKWXJlMDZRSjVXZTNoMVJqdXJIS1FMMVR4OGQ5RkRXRjRtRmtYZldPdVVRTGxELTN6b1A1R2c4NWtsc09QUU13cGhCTE1hcXQzSnJ3dHFkUVYxc3ZIRFlfYw?oc=5",
-        "domain": "buttondown",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261228T221005Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "China vows to retaliate against US chip export controls",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5LME01eUUxYnVzQzREbTNnQ3lacng2VnA4SjZKWnIxMEsyWjJrUWtaT0lOY2pCbkRZTFU2cWdxaFpyS1NnQ21tUw?oc=5",
-        "domain": "dawn",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261225T152040Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Gasoline Price Ceiling Lifted on New Year's Day, Diesel and Kerosene Controls Maintained",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTndLaHBBSDZRSHQ5VUlXRUFnMHJOS2NzR3pKQ3E4RjF3Z09kMVlpOG1Ldzhrczh4RnV3OWlUWTBpTE54QUl0bEt3YXV6ai1rY3lNS201anlVd1h0WkVWclpXMjhJUkpEMXJxM05UeXhERUtTYl9UVXFHbV92MVhYZGRLeE5IME9j?oc=5",
-        "domain": "news.google.com",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261231T091319Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Senate Says Iran Leans on Tether's USDT: Is Its $550 Million Freeze Record Enough?",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NY1pSWUlhUGJKUGc1VWxQelpNQS14WFZEQWNjcjJKcDZrQlVDNnp1QzNZZFN4NkFEbFBzVWdOZEpCV2k5NnJtaEh2bHVJUTU4Rk9CX2JsVENaV1NFZUpJSjZMQVhWRU9OTlBsMzhyV0lfemdw?oc=5",
-        "domain": "beincrypto",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261229T173049Z",
+        "seendate": "20270101T111708Z",
         "source": "GoogleNews"
       },
       {
@@ -121030,57 +121003,39 @@
         "source": "GoogleNews"
       },
       {
-        "title": "North Korean Held in $1.2B Scam and Money Laundering Case",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYWxsb3BaUTBxeGpiOVB0dVFyQWdtbTUtRXUtRjNIcjdMck9uX0ZIckpqX2NlTEdXR2xfSDY2Wl8zUTNLMkYxejNSRDJkMDhlcU85bktEUFZzbGZESkd6MG9jVldTZVBoTFUxd3JpM0FlMzVHbTVweDYzZjJFV1BZN0dXSFh2SzdGVnR5aUxMRnRJUQ?oc=5",
-        "domain": "cambodianess",
+        "title": "Mission Signal | Coinbase patches exploited deposit bug | Dec 28",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5PckJpaWE0Sy1RUHZRbkpmUU1NMEoxX3dzVzJKWXJlMDZRSjVXZTNoMVJqdXJIS1FMMVR4OGQ5RkRXRjRtRmtYZldPdVVRTGxELTN6b1A1R2c4NWtsc09QUU13cGhCTE1hcXQzSnJ3dHFkUVYxc3ZIRFlfYw?oc=5",
+        "domain": "buttondown",
         "language": "",
         "tone": 0,
-        "seendate": "20261231T092316Z",
+        "seendate": "20261228T221005Z",
         "source": "GoogleNews"
       },
       {
-        "title": "What Is CAATSA? Section 231 and the Sanctions Menu",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5YYXp4cVRERjhOWV85NmNWZGxCNmRVZ1pRcGh6OTNzaDI4OS05YmpNQWE2OEpnM1hHd3hnVTRyRE5VVUhMZW5EUWlLU21RZnplOXVzdHdmZFVJdmZQQ0FkX3BGcEtOZ0FjaTBGR0xB?oc=5",
-        "domain": "envantermedya",
+        "title": "EU 22nd Sanctions Package: KuCoin, Kyrgyzstan, Crypto",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLTdtUHFJM1hRQkJxVDdRbnI1T0J0YnE4RGtOa0JWN3NUSTZBV2VtM2x2bmFuRFU1YjlQeVFkeGlwMnR0WU9pQmZMQlNUZ0N4T1c3OWVldDBRV0lFSS12SFgtTV9OdURHcHFXd3VsR2paNVd2T2lDQzZOUUNvTVh5X0pOSG9OQmZTbHc?oc=5",
+        "domain": "kancelariaprawnaskarbiec",
         "language": "",
         "tone": 0,
-        "seendate": "20261225T094000Z",
+        "seendate": "20270101T105445Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Korea to lift gasoline price cap introduced in wake of US-Iran war",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNzRiQkRrMlFPY2xpRXBMcEtoOGk2UFQtQUg5YW16VXY0b09FQk12cGdaWGtuZ2swVDRnMjRqeFp0WWx0eG5pYnNGdnRqVllqTV9xWFB3cnBTWWNKck4tUldBdmlYeHRnV29BRW1CVjBSSGJrZ21GZUFFc3hPYWg3UEhjNA?oc=5",
-        "domain": "kedglobal",
+        "title": "Senate Says Iran Leans on Tether's USDT: Is Its $550 Million Freeze Record Enough?",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NY1pSWUlhUGJKUGc1VWxQelpNQS14WFZEQWNjcjJKcDZrQlVDNnp1QzNZZFN4NkFEbFBzVWdOZEpCV2k5NnJtaEh2bHVJUTU4Rk9CX2JsVENaV1NFZUpJSjZMQVhWRU9OTlBsMzhyV0lfemdw?oc=5",
+        "domain": "beincrypto",
         "language": "",
         "tone": 0,
-        "seendate": "20261231T090100Z",
+        "seendate": "20261229T173049Z",
         "source": "GoogleNews"
       },
       {
-        "title": "EU Adopts 22nd Package Against Russia & Parallel Sanctions On Belarus",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZmFaM3NmSzNjUWhwMmlISDhtdlk5SDlYOHZuN3Fsb2VZb0FLSndmMzBGaWJhb3poUFJEcDJWRTJYSVYycnJaSFJqNlF4Ukg0azUwZXpZaWp0ZlY3SGpZajB1aUdxU2NqeHI3QjFkcy1CQmRkYUVWY0dhUy1DSDRrVWtOeldxY0JsRlpMWHkzOE9TX3I2OGxyYlJaNUpHc2p5cnhib20wTVJyZXJRVjFUREJTNUlsUG9ReW4wNm1CSkdRNzVPb2NLckIxazBvRlU?oc=5",
-        "domain": "legal500",
+        "title": "Gasoline Price Ceiling Lifted on New Year's Day, Diesel and Kerosene Controls Maintained",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTndLaHBBSDZRSHQ5VUlXRUFnMHJOS2NzR3pKQ3E4RjF3Z09kMVlpOG1Ldzhrczh4RnV3OWlUWTBpTE54QUl0bEt3YXV6ai1rY3lNS201anlVd1h0WkVWclpXMjhJUkpEMXJxM05UeXhERUtTYl9UVXFHbV92MVhYZGRLeE5IME9j?oc=5",
+        "domain": "news.google.com",
         "language": "",
         "tone": 0,
-        "seendate": "20261228T152253Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "The FCA Rewrites Its Sanctions Guidance: Is Your Business Ready?",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb2xxRTRZc0lreGJQVjZ1LW0xbC15MDNoSjdSajVDYkl2MUpJNnVlNDhsODZqQ2pXNUVSSDF1S25PbFFKamxhRlBxOWVwT3FlbEl2a3NxeG5TTmVSZDhEbnBOTnMzZ2U4VFBxTm9oeGJCdlljZl8td3JULVQ4cGNfS2RXWGREd2VyWTVxQmxVNXVYc1NFV0hHcmI5dU5DdHVsWUw5RV9jTTRUUmJhbmtiQ29wMUVSNVNILUV0ZFdJTlM3ZndiMjNTV2hSazlyQQ?oc=5",
-        "domain": "legal500",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261228T192228Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Beijing threatens retaliation if Trump signs US chip bill",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15YVFpTkhZbUZoZWpVOXNSR2k1MVQ3QkJNS2tGV2JVQlp2RF83RHJTUFVSWjBIX09sTHRkLTJJT2NjVktJcWh2OGRKdzhDR1RUT2tMWmNJQjdJNE1XZmFfdTF3dkhuVnB5d0FBTy1BOVg2Y3c?oc=5",
-        "domain": "kursivmedia",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261225T070501Z",
+        "seendate": "20261231T091319Z",
         "source": "GoogleNews"
       },
       {
@@ -121093,30 +121048,57 @@
         "source": "GoogleNews"
       },
       {
+        "title": "The FCA Rewrites Its Sanctions Guidance: Is Your Business Ready?",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb2xxRTRZc0lreGJQVjZ1LW0xbC15MDNoSjdSajVDYkl2MUpJNnVlNDhsODZqQ2pXNUVSSDF1S25PbFFKamxhRlBxOWVwT3FlbEl2a3NxeG5TTmVSZDhEbnBOTnMzZ2U4VFBxTm9oeGJCdlljZl8td3JULVQ4cGNfS2RXWGREd2VyWTVxQmxVNXVYc1NFV0hHcmI5dU5DdHVsWUw5RV9jTTRUUmJhbmtiQ29wMUVSNVNILUV0ZFdJTlM3ZndiMjNTV2hSazlyQQ?oc=5",
+        "domain": "legal500",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261228T192228Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "EU Adopts 22nd Package Against Russia & Parallel Sanctions On Belarus",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZmFaM3NmSzNjUWhwMmlISDhtdlk5SDlYOHZuN3Fsb2VZb0FLSndmMzBGaWJhb3poUFJEcDJWRTJYSVYycnJaSFJqNlF4Ukg0azUwZXpZaWp0ZlY3SGpZajB1aUdxU2NqeHI3QjFkcy1CQmRkYUVWY0dhUy1DSDRrVWtOeldxY0JsRlpMWHkzOE9TX3I2OGxyYlJaNUpHc2p5cnhib20wTVJyZXJRVjFUREJTNUlsUG9ReW4wNm1CSkdRNzVPb2NLckIxazBvRlU?oc=5",
+        "domain": "legal500",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261228T152253Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "UK Sets Out Mandate For Trade Negotiations With USA",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdGhZbzNFb080V1lDTFBHbGlPWFVvTnlXbWlZVVB6OTVjS0dBbmpzTkhfT25xejMxYjV0dWZVVk9QdjRYaHVBRml2SkN6NjhPMEVYQnhUM3d5Q1pfNGszaVpWSkdjbTB0eWJSNHFsV0ZfaVlQdWVGcXEwd1lpTHI3Y0VFcnNmSWRzOGM3Q1FBeXhVam44N0NFRFBuakQ1U1hTQWN0VGljWi04aEdGeEVvR3VHSHZxam5tNURJbHk4SQ?oc=5",
+        "domain": "legal500",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261231T152247Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Syrian former Al-Nusrah Front leader remains on UN global sanctions list after fresh details update",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQVkxUDBCemVmNktIVUVIMU5IaG80LTdNRXA5Q0NpSkR6clZKRVZCYnUtNUxIX0x1RTZXRXYwX25GZmhNVzJKTTAtZmZZTzctWmI5eTFQVnV6ZUpiTnFidWczVzNmRDBKdms3WXhPNTM5MnNwSnhodlkxQjdUX1ItcEdrajFVVkFsOFJRU2tqbEZ3QVFObDdvbWJIZnYwVW1wSTVneENnMGJGRnRRNmhnSUdiZlViUGJXODB6SzRfc01EdWYzeHJQeTBKVXA2Y3FfX2tpbEgtSkM?oc=5",
+        "domain": "theeastleighvoice",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261230T083047Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Korea to lift gasoline price cap introduced in wake of US-Iran war",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNzRiQkRrMlFPY2xpRXBMcEtoOGk2UFQtQUg5YW16VXY0b09FQk12cGdaWGtuZ2swVDRnMjRqeFp0WWx0eG5pYnNGdnRqVllqTV9xWFB3cnBTWWNKck4tUldBdmlYeHRnV29BRW1CVjBSSGJrZ21GZUFFc3hPYWg3UEhjNA?oc=5",
+        "domain": "kedglobal",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261231T090100Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Bybit Freezes $604,095 Tied to Coinbase Hack",
         "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BZGhQUlZxM25zdS1HSXFMM3JfdERxbkdmMnVWWFpUQzJqRVpvcEtZVEtJUzFnNlpZYUZIcHlqbXQxQnZ5bFpQek1ZbWdnX1pjUVp0Zg?oc=5",
         "domain": "bloomingbit",
         "language": "",
         "tone": 0,
         "seendate": "20261226T062313Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Somali region rejects UN claim linking officer to Al-Shabaab",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLThFd1FqRnhIakFTWm16WDRGbW11U21nclJJaUNPT3AxeFZYaWgyUU5nOVNiaXQ5YXAwUXFZVV9DZnduMWpsV2w4dEFTMnZfUWFXcUdsSXAtQ0Q5Wl9vWkJGVXFLb01OVDhkRDVKTkhjdjQ3cDc1Wlhmdm1raFZOMEstdl9Sbm5vRENBcnIyYTF4bFNJSWFMUkgwdlpQR0lmcGRQck0zUHQ?oc=5",
-        "domain": "somaliatoday",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261225T152017Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "US, China agree to extend trade truce by six months",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTHJiTkNsdzNRaURUdG1LZ0RtQkViaDdvQmhfOG9BQnlZdUxBUmVQcF9pdHp1cFNEZ2dxQTJacnFQQ3ZncGhsaGpkUlNUbzM5UWU3cUowdnNwTjJzQlhDREpQZGRyOXdlcktuVVR3RW5BMWZLaFgtN05qVkdSNmppM0tibVAxQQ?oc=5",
-        "domain": "pressreader",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261225T162110Z",
         "source": "GoogleNews"
       },
       {
@@ -121129,15 +121111,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "World: EU sanctions Iran Guards over closure of Hormuz",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaWFTWTFZei1jVl9ORDN1LXpBUWlKWkFlUEVkZC1ad2Z0d2Vkd3ktOTZjNEoyU1g4Rm4zaFc2dDJwalhocVNMRC1tTXRNNF9XRmlhV0hrbnVMV1BJZC0yZ3ZhT2tpSTI3dGhYUW9ONW1JaVliY0hrUlRPbjhFUkJ6azZuUlhzYVIxSDVOOU14NGxWeWVmYXdrT1d1REFSV3Y3bDZpQkJwTng?oc=5",
-        "domain": "newvision.co.ug",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261228T130005Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "A year of fire, fury, fall and freeze",
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNLWdHeFV3QkZQcU9VWlFIdFpTNzlydDVaQldfMXJpekdEWkhMLTV4WUZPNmhmdGQxLWVfN2Q2YXBmdlFDRjhGdVZOYm9WNTJ4MnRLZkxESERvNEpIOThxWXhzYzJzaHFqWjQ1TFRIazc5aXd1ckFMWjM0QmRYSVBYcUtLd242RE9Yb0gzTFBxMENLTFpUbnVCeVpBb2UtVEZrS210ZXlXalZES0o2aDB3c2loUy1HcjBwSVNKcWg0MGotZms5V1F1RjJwS3poMmZnVnpaN3lyYl9nUVBYYXFnbmlTbw?oc=5",
         "domain": "visionias",
@@ -121147,12 +121120,30 @@
         "source": "GoogleNews"
       },
       {
+        "title": "World: EU sanctions Iran Guards over closure of Hormuz",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaWFTWTFZei1jVl9ORDN1LXpBUWlKWkFlUEVkZC1ad2Z0d2Vkd3ktOTZjNEoyU1g4Rm4zaFc2dDJwalhocVNMRC1tTXRNNF9XRmlhV0hrbnVMV1BJZC0yZ3ZhT2tpSTI3dGhYUW9ONW1JaVliY0hrUlRPbjhFUkJ6azZuUlhzYVIxSDVOOU14NGxWeWVmYXdrT1d1REFSV3Y3bDZpQkJwTng?oc=5",
+        "domain": "newvision.co.ug",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261228T130005Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "US Democrats Seek to Block Trump Military Action Against Cuba: What’s Next for the S&P 500",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWi1SMG9wOVU4MnlyM29WZ1kwR0k0YmlDSHBBQnZMRHVodHR3elJZVk5FN2N6a2JNZXVRUGZrdFlSLTBuYXJzb2xfdGpUb1Z2MFVlWjVObUtjdTRpeDcwcFl5c3pmaU96cWROcWRleFlPbUxsREZuOTdFV2hBQ2F1c3FIRkRZZlNvbWEyM0VyakNzVVl0VzJrRFdmbjc1eTRmcVFOVk9qTQ?oc=5",
         "domain": "tradingkey",
         "language": "",
         "tone": 0,
         "seendate": "20261229T013736Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Tesla reportedly passes 3,000 registered robotaxis in Texas, as Grok 5 not-nerfed claim draws Claude comparisons",
+        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE4wdWhfZTh5cnpjbVFTVFNJcWhvX00yUkk4dFZWbE9acXlRUEs2bUlFVlJQdkh3elVVM2hfVVl5SzlFNFNF?oc=5",
+        "domain": "digg",
+        "language": "",
+        "tone": 0,
+        "seendate": "20270101T154246Z",
         "source": "GoogleNews"
       },
       {
@@ -121183,12 +121174,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Russia Moves to Restore US Flights After 5-Year Freeze, But Major Hurdles Remain",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRkxMTXljUXNqVXpDX0JVREZFSU5VdVBZTjVPR01ONUdUMjFmR3dVU0lUUzB6YXlOZUU2UTRDUjVJSjJMNGk2YkF1QUJWcmdGcDJlRnFwTHN5X3E2YzRSZzluZzVCVkJaVDN1ZVhSOENvMHBZYWU1b0Z3aHdsalJVbEhteWREOEQ5LWtOenNSRVZuLXRQc09nS1VxRkNCNUZ5a3VFc3I4QQ?oc=5",
-        "domain": "aviationa2z",
+        "title": "What Happens to Russia’s Crypto Infrastructure if Sanctions Tighten Further?",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTXhPb3I4cHVGZ3dQLVNYR0NMaTRORU9vUHNZUGN4dkV5NzRGcnRzTk82V01uWGZGS1VYQm8tTllhclc5dHQ2d1Q2LTlfWFRqRE5BVV9FX3NHd3pOdnBfbm1qTnVENDhIR2RyTDl6NWh0LWZnYmEySjI5WjFLR3NiQkdiZ2ZFbzE3YWZpUlhGTi01UFN6V19DTlo1a3hRZmV6M25Lb0h6YkVqNFVm?oc=5",
+        "domain": "thecryptotimes",
         "language": "",
         "tone": 0,
-        "seendate": "20261228T233500Z",
+        "seendate": "20261230T051800Z",
         "source": "GoogleNews"
       },
       {
@@ -121198,15 +121189,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20261231T142812Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "What Happens to Russia’s Crypto Infrastructure if Sanctions Tighten Further?",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTXhPb3I4cHVGZ3dQLVNYR0NMaTRORU9vUHNZUGN4dkV5NzRGcnRzTk82V01uWGZGS1VYQm8tTllhclc5dHQ2d1Q2LTlfWFRqRE5BVV9FX3NHd3pOdnBfbm1qTnVENDhIR2RyTDl6NWh0LWZnYmEySjI5WjFLR3NiQkdiZ2ZFbzE3YWZpUlhGTi01UFN6V19DTlo1a3hRZmV6M25Lb0h6YkVqNFVm?oc=5",
-        "domain": "thecryptotimes",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261230T051800Z",
         "source": "GoogleNews"
       },
       {
@@ -121228,12 +121210,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Detaje rreth personave që Kosova i sanksionoi për lidhje me Hezbollahun?",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcWswNDBhRFNLMGJhZU1OWmlobG5oWnZwWnRVaDVFUEMxOW1wVWIydEVVMmlLdjRpSUk5LVRDWjZ0SlZtTXdmajFPOVlPdTZLbGtVZGZEX1htWVdLRmpudk4xcW9TLWZlZGlCUk05aVdkRnRnNldTcFlTVGlyejVtNnRYQTAwZDBUeGdxemVfdnM5TE12ckxBYXRsR3QyYzl0Vkw3dEhxWVdmazRPejd6cG1ZTFY4cjVSM2JJc21qYw?oc=5",
-        "domain": "botasot",
+        "title": "Where is Roman Abramovich now, and what happened to the Chelsea sale money?",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZUg3cUtUUDNqOVFTczF4WlhMWGRSVVlNMy1LdDFYdW1LLWQ2MndCdmdUY0Z1MnZfaTBwUk9wRzBLd3dJcVRpY0swNVl1WkEyalpTVmJpaUxSV2lJd2g0eUZldmRNc19KdjB3T0Q2UllMOG1BX0Y1aHVSN2dOUWNyMDBOVmlOS01fcDFnbA?oc=5",
+        "domain": "premierleaguenewsnow",
         "language": "",
         "tone": 0,
-        "seendate": "20261228T062136Z",
+        "seendate": "20270101T152427Z",
         "source": "GoogleNews"
       }
     ]
