@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2027-01-02T05:59:16.538207+00:00",
+    "generated": "2027-01-02T13:33:48.646497+00:00",
     "mode": "partial",
     "sources": [
       "OFAC Sanctions List Service",
@@ -14,7 +14,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2027-01-02T05:57:30.195862+00:00",
+    "issued_at": "2027-01-02T13:32:02.288406+00:00",
     "horizon": "0-30 days",
     "classification": "sanctions-expansion-pressure-not-designation-probability",
     "score": 5.0,
@@ -211,17 +211,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-20T04:42:14.228222+00:00",
-        "score": 26.8,
-        "level": "BASELINE",
-        "components": {
-          "ofac_action_velocity": 42.8,
-          "sdn_delta_breadth": 0.0,
-          "official_posture_shift": 27.2,
-          "energy_market_dislocation": 24.9
-        }
-      },
       {
         "timestamp": "2026-10-20T11:28:50.550200+00:00",
         "score": 26.8,
@@ -2182,6 +2171,17 @@
       },
       {
         "timestamp": "2027-01-02T05:57:30.195862+00:00",
+        "score": 5.0,
+        "level": "BASELINE",
+        "components": {
+          "ofac_action_velocity": 0.0,
+          "sdn_delta_breadth": 0.0,
+          "official_posture_shift": 0.0,
+          "energy_market_dislocation": 24.9
+        }
+      },
+      {
+        "timestamp": "2027-01-02T13:32:02.288406+00:00",
         "score": 5.0,
         "level": "BASELINE",
         "components": {
@@ -120895,15 +120895,6 @@
     },
     "news_articles": [
       {
-        "title": "Congress Passes Sweeping Export Controls Package, With Key Details To Follow In BIS Rulemaking",
-        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPRVpMdnAydDlBT2FuSWtEZ2VDemtNMlQxM2lTdlkzcGEzNjNGUm9kaF9KTmtTcEtNWGJQZnpwaVRvNWhlWnhkeDdPd0xVcXJVTXR1T2gtZVZhSDhXS3pNQWM4SV9qVUZXSjVkQi1IbGpYX2pHdnMzSUlYRTBPOWNHd2IzWFZ2RE03TjZCd25nalBPQnRFajVBRVBKLXVobVJ1dGtocU03eG9xYk5OODdjOGRUdllGcWYyLTFRTzlESnFMV0JzOVYwY1hzSDY4SGZuRUF2dTd1ckk0aHBwcXpnWUhLN1hEOEE0cXMxQld4cUJ0eXhlUnc?oc=5",
-        "domain": "legal500",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261226T082331Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "FIU issues 14-day asset freeze in U.S. sanctions investigation",
         "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaEJxa2xIVkFaUWxTekdyNVdUNUtwVlgwNEtGTGdWYTBEd2pGYzcyLWxBUUNlRVVPQjRRb25JZjhmZmM5ODFpMXp3RmJ2TjdrSGdQVEh2dUZSQzBtT1Rzd3JmTTBRSEFGaS1sMUpmaTBwc3k2UTNHY1BFd2kyS0Y4N2loeHVyeWt2LUVRSXRPcmFsd1g2dzlpU1FPbTNSVDh4cFdNRTBZSmJaTmF4aTBTZVZNZjR6WGxRQ2cyMm4zQWJNUzNYOUV2UjNlSHFKcVJDZVhhcUJLTjM4Nk1GbGgzckVHbF81U293Yjdneg?oc=5",
         "domain": "tribune242.com",
@@ -120963,7 +120954,16 @@
         "domain": "shippingtelegraph",
         "language": "",
         "tone": 0,
-        "seendate": "20261228T080000Z",
+        "seendate": "20261230T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "EU Adopts 22nd Package Against Russia & Parallel Sanctions On Belarus",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZmFaM3NmSzNjUWhwMmlISDhtdlk5SDlYOHZuN3Fsb2VZb0FLSndmMzBGaWJhb3poUFJEcDJWRTJYSVYycnJaSFJqNlF4Ukg0azUwZXpZaWp0ZlY3SGpZajB1aUdxU2NqeHI3QjFkcy1CQmRkYUVWY0dhUy1DSDRrVWtOeldxY0JsRlpMWHkzOE9TX3I2OGxyYlJaNUpHc2p5cnhib20wTVJyZXJRVjFUREJTNUlsUG9ReW4wNm1CSkdRNzVPb2NLckIxazBvRlU?oc=5",
+        "domain": "legal500",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261228T152253Z",
         "source": "GoogleNews"
       },
       {
@@ -120973,15 +120973,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20261231T153639Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Fridman keeps $16bn claim against Luxembourg alive despite EU court defeat",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdmk0b01qb1p1aDBUemQtSElKMm5VMlZMcVJLOHJGTDJPVGdHLXRLZ0ZNWENxeHF4T1dVeXQ0Y000MFNuLWw5QWUyQm9DeUROU20xQ0ZKbjFQOXJPZzI1ekJ5UHoxOG9KUWVRSjZtVXF6SmdlTWpZeEFtUklZRU10YWhwbE1pWENWLW51U2ZMczdtUjl5ZXpqMFFfWUdPZw?oc=5",
-        "domain": "yahoofinance",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261226T130636Z",
         "source": "GoogleNews"
       },
       {
@@ -121048,42 +121039,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "The FCA Rewrites Its Sanctions Guidance: Is Your Business Ready?",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb2xxRTRZc0lreGJQVjZ1LW0xbC15MDNoSjdSajVDYkl2MUpJNnVlNDhsODZqQ2pXNUVSSDF1S25PbFFKamxhRlBxOWVwT3FlbEl2a3NxeG5TTmVSZDhEbnBOTnMzZ2U4VFBxTm9oeGJCdlljZl8td3JULVQ4cGNfS2RXWGREd2VyWTVxQmxVNXVYc1NFV0hHcmI5dU5DdHVsWUw5RV9jTTRUUmJhbmtiQ29wMUVSNVNILUV0ZFdJTlM3ZndiMjNTV2hSazlyQQ?oc=5",
-        "domain": "legal500",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261228T192228Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "EU Adopts 22nd Package Against Russia & Parallel Sanctions On Belarus",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZmFaM3NmSzNjUWhwMmlISDhtdlk5SDlYOHZuN3Fsb2VZb0FLSndmMzBGaWJhb3poUFJEcDJWRTJYSVYycnJaSFJqNlF4Ukg0azUwZXpZaWp0ZlY3SGpZajB1aUdxU2NqeHI3QjFkcy1CQmRkYUVWY0dhUy1DSDRrVWtOeldxY0JsRlpMWHkzOE9TX3I2OGxyYlJaNUpHc2p5cnhib20wTVJyZXJRVjFUREJTNUlsUG9ReW4wNm1CSkdRNzVPb2NLckIxazBvRlU?oc=5",
-        "domain": "legal500",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261228T152253Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "UK Sets Out Mandate For Trade Negotiations With USA",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdGhZbzNFb080V1lDTFBHbGlPWFVvTnlXbWlZVVB6OTVjS0dBbmpzTkhfT25xejMxYjV0dWZVVk9QdjRYaHVBRml2SkN6NjhPMEVYQnhUM3d5Q1pfNGszaVpWSkdjbTB0eWJSNHFsV0ZfaVlQdWVGcXEwd1lpTHI3Y0VFcnNmSWRzOGM3Q1FBeXhVam44N0NFRFBuakQ1U1hTQWN0VGljWi04aEdGeEVvR3VHSHZxam5tNURJbHk4SQ?oc=5",
-        "domain": "legal500",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261231T152247Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Syrian former Al-Nusrah Front leader remains on UN global sanctions list after fresh details update",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQVkxUDBCemVmNktIVUVIMU5IaG80LTdNRXA5Q0NpSkR6clZKRVZCYnUtNUxIX0x1RTZXRXYwX25GZmhNVzJKTTAtZmZZTzctWmI5eTFQVnV6ZUpiTnFidWczVzNmRDBKdms3WXhPNTM5MnNwSnhodlkxQjdUX1ItcEdrajFVVkFsOFJRU2tqbEZ3QVFObDdvbWJIZnYwVW1wSTVneENnMGJGRnRRNmhnSUdiZlViUGJXODB6SzRfc01EdWYzeHJQeTBKVXA2Y3FfX2tpbEgtSkM?oc=5",
-        "domain": "theeastleighvoice",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261230T083047Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Korea to lift gasoline price cap introduced in wake of US-Iran war",
         "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNzRiQkRrMlFPY2xpRXBMcEtoOGk2UFQtQUg5YW16VXY0b09FQk12cGdaWGtuZ2swVDRnMjRqeFp0WWx0eG5pYnNGdnRqVllqTV9xWFB3cnBTWWNKck4tUldBdmlYeHRnV29BRW1CVjBSSGJrZ21GZUFFc3hPYWg3UEhjNA?oc=5",
         "domain": "kedglobal",
@@ -121093,21 +121048,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Bybit Freezes $604,095 Tied to Coinbase Hack",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BZGhQUlZxM25zdS1HSXFMM3JfdERxbkdmMnVWWFpUQzJqRVpvcEtZVEtJUzFnNlpZYUZIcHlqbXQxQnZ5bFpQek1ZbWdnX1pjUVp0Zg?oc=5",
-        "domain": "bloomingbit",
+        "title": "The FCA Rewrites Its Sanctions Guidance: Is Your Business Ready?",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb2xxRTRZc0lreGJQVjZ1LW0xbC15MDNoSjdSajVDYkl2MUpJNnVlNDhsODZqQ2pXNUVSSDF1S25PbFFKamxhRlBxOWVwT3FlbEl2a3NxeG5TTmVSZDhEbnBOTnMzZ2U4VFBxTm9oeGJCdlljZl8td3JULVQ4cGNfS2RXWGREd2VyWTVxQmxVNXVYc1NFV0hHcmI5dU5DdHVsWUw5RV9jTTRUUmJhbmtiQ29wMUVSNVNILUV0ZFdJTlM3ZndiMjNTV2hSazlyQQ?oc=5",
+        "domain": "legal500",
         "language": "",
         "tone": 0,
-        "seendate": "20261226T062313Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "French Customer Won't Pay Because of Sanctions or Its Bank's Compliance Checks: Contest the Refusal and Recover Your Invoice",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVGI3SURYNWRxZzM5X2xKMlo4cWJDUXJfZnhBR0xJNnBONVNxaEZXS0Y4V1dwNG5zcXdPQS1KSUJwYTJLYUg1d09pNkE2bnJEd3g5QXNRcHpqNUNRUk9MWVd5Uk9kYlpvaldfQXdCQXFOZzhmTEFYLW5pZm1vcGpkVE8zbS1nRklOcFR1aGEzU2NHN3ZoRmdTVHY4RVNHMldKeDZJOTZTY3NpTUM4cDJ6aE1ScmQ2WWJ3bzZ4ZWZoTUdwbmtPeXlR?oc=5",
-        "domain": "redakohen",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261231T090300Z",
+        "seendate": "20261228T192228Z",
         "source": "GoogleNews"
       },
       {
@@ -121117,6 +121063,15 @@
         "language": "",
         "tone": 0,
         "seendate": "20261226T183000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "UK Sets Out Mandate For Trade Negotiations With USA",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdGhZbzNFb080V1lDTFBHbGlPWFVvTnlXbWlZVVB6OTVjS0dBbmpzTkhfT25xejMxYjV0dWZVVk9QdjRYaHVBRml2SkN6NjhPMEVYQnhUM3d5Q1pfNGszaVpWSkdjbTB0eWJSNHFsV0ZfaVlQdWVGcXEwd1lpTHI3Y0VFcnNmSWRzOGM3Q1FBeXhVam44N0NFRFBuakQ1U1hTQWN0VGljWi04aEdGeEVvR3VHSHZxam5tNURJbHk4SQ?oc=5",
+        "domain": "legal500",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261231T152247Z",
         "source": "GoogleNews"
       },
       {
