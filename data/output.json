@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "sanctions-exposure-index",
-    "generated": "2027-01-01T19:47:21.003122+00:00",
+    "generated": "2027-01-02T05:59:16.538207+00:00",
     "mode": "partial",
     "sources": [
       "OFAC Sanctions List Service",
@@ -14,7 +14,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2027-01-01T19:45:34.555428+00:00",
+    "issued_at": "2027-01-02T05:57:30.195862+00:00",
     "horizon": "0-30 days",
     "classification": "sanctions-expansion-pressure-not-designation-probability",
     "score": 5.0,
@@ -211,17 +211,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-19T22:18:18.914218+00:00",
-        "score": 37.2,
-        "level": "WATCH",
-        "components": {
-          "ofac_action_velocity": 83.5,
-          "sdn_delta_breadth": 0.0,
-          "official_posture_shift": 11.8,
-          "energy_market_dislocation": 24.9
-        }
-      },
       {
         "timestamp": "2026-10-20T04:42:14.228222+00:00",
         "score": 26.8,
@@ -2182,6 +2171,17 @@
       },
       {
         "timestamp": "2027-01-01T19:45:34.555428+00:00",
+        "score": 5.0,
+        "level": "BASELINE",
+        "components": {
+          "ofac_action_velocity": 0.0,
+          "sdn_delta_breadth": 0.0,
+          "official_posture_shift": 0.0,
+          "energy_market_dislocation": 24.9
+        }
+      },
+      {
+        "timestamp": "2027-01-02T05:57:30.195862+00:00",
         "score": 5.0,
         "level": "BASELINE",
         "components": {
